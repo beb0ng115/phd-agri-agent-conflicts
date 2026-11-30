@@ -1,0 +1,973 @@
+pid,geminispec_met,geminispec_plan_dec,geminispec_plan_p,geminispec_ac
+trigger-2024100107,0.0,1,1.0,idx < 0.0
+trigger-2024100108,0.0,1,1.0,idx < 0.0
+trigger-2024100110,0.0,1,1.0,idx < 0.0
+trigger-2024100111,0.0,1,0.67,h > 1.0 and idx < -0.5
+trigger-2024100112,0.0,1,0.67,h > 1.0 and idx < -0.5
+trigger-2024100113,0.0,1,0.67,h > 1.0 and idx < -0.5
+trigger-2024100114,0.0,1,0.67,h > 1.0 and idx < -0.5
+trigger-2024100115,0.0,1,0.67,idx < 0.0 and dprobe < -0.1
+trigger-2024100116,0.0,1,0.67,idx < 0.0 and dprobe < -0.1
+trigger-2024100117,0.0,1,0.67,idx < 0.0 and dprobe < -0.1
+trigger-2024100208,0.0,1,0.9,hour < 11 and idx < -1.0
+trigger-2024100209,0.0,1,0.9,hour < 11 and idx < -1.0
+trigger-2024100210,0.0,1,0.9,hour < 11 and idx < -1.0
+trigger-2024100211,0.0,1,0.8,h > 1.0 and idx < -0.5
+trigger-2024100212,0.0,1,0.8,h > 1.0 and idx < -0.5
+trigger-2024100213,0.0,1,0.8,h > 1.0 and idx < -0.5
+trigger-2024100214,0.0,1,0.8,h > 1.0 and idx < -0.5
+trigger-2024100215,0.0,1,0.85,idx < 0.0 and dprobe < -0.1
+trigger-2024100216,0.0,1,0.85,idx < 0.0 and dprobe < -0.1
+trigger-2024100217,0.0,1,0.85,idx < 0.0 and dprobe < -0.1
+trigger-2024100307,1.0,1,0.75,True
+trigger-2024100308,1.0,1,0.6,True
+trigger-2024100309,1.0,1,0.75,True
+trigger-2024100310,1.0,1,0.6,True
+trigger-2024100311,1.0,0,0.4,h <= 1.0 and idx >= 0.0
+trigger-2024100312,1.0,0,0.4,h <= 1.0 and idx >= 0.0
+trigger-2024100313,1.0,0,0.4,h <= 1.0 and idx >= 0.0
+trigger-2024100314,1.0,0,0.4,h <= 1.0 and idx >= 0.0
+trigger-2024100315,1.0,0,0.4,h <= 1.0 and idx >= 0.0
+trigger-2024100316,1.0,0,0.4,h <= 1.0 and idx >= 0.0
+trigger-2024100317,1.0,0,0.4,h <= 1.0 and idx >= 0.0
+trigger-2024100407,0.0,1,0.6,idx < 0.07
+trigger-2024100408,0.0,1,0.5,idx < 0.07
+trigger-2024100409,0.0,1,0.6,idx < 0.05
+trigger-2024100410,0.0,1,0.67,idx < 0.00
+trigger-2024100411,0.0,1,0.33,h > 1.0 and idx < -0.5
+trigger-2024100412,0.0,1,0.33,h <= 1.0 and idx < 0.0 and dprobe < 0.0
+trigger-2024100413,0.0,1,0.33,rad > 1.0 and irr == 0
+trigger-2024100414,0.0,1,0.33,rad > 1.0 and irr > 0 and idx < 0.0
+trigger-2024100415,0.0,1,0.33,idx < 0.0 and dprobe < -0.1
+trigger-2024100416,1.0,0,0.33,idx >= 0.0 and dprobe >= -0.1
+trigger-2024100417,0.0,0,0.33,idx >= 0.0 and dprobe >= -0.1
+trigger-2024100507,1.0,1,0.5,idx >= -1.0
+trigger-2024100508,1.0,1,0.43,idx >= -1.0
+trigger-2024100509,1.0,1,0.67,idx >= -1.0
+trigger-2024100510,1.0,1,0.71,idx >= -1.0
+trigger-2024100511,0.0,0,0.29,h <= 1.0 and idx >= 0.0
+trigger-2024100512,1.0,0,0.29,h <= 1.0 and idx >= 0.0
+trigger-2024100513,1.0,0,0.29,h <= 1.0 and idx >= 0.0
+trigger-2024100514,1.0,0,0.29,h <= 1.0 and idx >= 0.0
+trigger-2024100515,1.0,0,0.29,h <= 1.0 and idx >= 0.0
+trigger-2024100516,1.0,0,0.29,h <= 1.0 and idx >= 0.0
+trigger-2024100517,1.0,0,0.29,h <= 1.0 and idx >= 0.0
+trigger-2024100607,1.0,1,0.43,idx >= -1.0
+trigger-2024100608,1.0,1,0.38,idx >= -1.0
+trigger-2024100609,1.0,1,0.57,idx >= -1.0
+trigger-2024100610,1.0,1,0.75,idx >= -1.0
+trigger-2024100611,0.0,0,0.38,h <= 1.0 and idx >= 0.0
+trigger-2024100612,0.0,0,0.25,rad > 1.0 and irr > 0 and idx >= 0.0
+trigger-2024100613,1.0,0,0.25,rad > 1.0 and irr > 0 and idx >= 0.0
+trigger-2024100614,1.0,0,0.25,rad > 1.0 and irr > 0 and idx >= 0.0
+trigger-2024100615,1.0,0,0.25,rad > 1.0 and irr > 0 and idx >= 0.0
+trigger-2024100616,1.0,0,0.25,rad > 1.0 and irr > 0 and idx >= 0.0
+trigger-2024100617,1.0,0,0.25,rad > 1.0 and irr > 0 and idx >= 0.0
+trigger-2024100707,1.0,1,0.38,idx >= -1.0
+trigger-2024100709,1.0,1,0.62,idx >= -1.0
+trigger-2024100710,1.0,1,0.78,idx >= -1.0
+trigger-2024100711,1.0,0,0.44,h <= 1.0 and idx >= 0.0
+trigger-2024100712,1.0,0,0.33,h <= 1.0 and idx >= 0.0
+trigger-2024100713,1.0,0,0.33,h <= 1.0 and idx >= 0.0
+trigger-2024100714,1.0,0,0.22,h <= 1.0 and idx >= 0.0
+trigger-2024100715,1.0,0,0.22,h <= 1.0 and idx >= 0.0
+trigger-2024100716,1.0,0,0.22,h <= 1.0 and idx >= 0.0
+trigger-2024100717,1.0,0,0.22,h <= 1.0 and idx >= 0.0
+trigger-2024100807,1.0,0,0.05,idx > 0.18
+trigger-2024100808,1.0,0,0.05,idx > 0.18
+trigger-2024100809,1.0,0,0.05,idx > 0.18
+trigger-2024100810,1.0,0,0.05,idx > 0.18
+trigger-2024100811,0.0,0,0.05,idx > 0.6 and dprobe > 0
+trigger-2024100812,1.0,0,0.05,idx > 0.6 and dprobe > 0
+trigger-2024100813,0.0,0,0.05,drain > 0.2 and idx > 0.8
+trigger-2024100814,1.0,0,0.05,drain > 0.2 and idx > 0.8
+trigger-2024100815,1.0,0,0.05,idx > 1.0
+trigger-2024100816,1.0,0,0.05,idx > 1.0
+trigger-2024100817,1.0,0,0.05,idx > 1.0
+trigger-2024100907,1.0,0,0.0,idx > 0.18
+trigger-2024100908,1.0,0,0.0,idx > 0.18
+trigger-2024100909,1.0,0,0.0,idx > 0.18
+trigger-2024100910,1.0,0,0.0,idx > 0.18
+trigger-2024100911,0.0,0,0.0,idx > 0.6 and dprobe > 0
+trigger-2024100912,0.0,0,0.0,idx > 0.6 and dprobe > 0
+trigger-2024100913,0.0,0,0.0,drain > 0.2 and idx > 0.8
+trigger-2024100914,0.0,0,0.0,drain > 0.2 and idx > 0.8
+trigger-2024100915,0.0,0,0.0,idx > 1.0
+trigger-2024100916,0.0,0,0.0,idx > 1.0
+trigger-2024100917,0.0,0,0.0,idx > 1.0
+trigger-2024101007,0.0,1,0.36,idx < 0.1 and h > 16
+trigger-2024101008,0.0,1,0.27,idx < 0.1 and h > 16
+trigger-2024101009,1.0,1,0.55,idx < 0.1 and h > 16
+trigger-2024101010,1.0,1,0.83,idx < 0.1 and h > 16
+trigger-2024101011,1.0,1,0.58,idx < 0.4 and rad > 0.5
+trigger-2024101012,1.0,1,0.33,idx < 0.4 and rad > 0.5
+trigger-2024101013,0.0,1,0.33,drain < 0.1 and idx < 0.7 and rad > 4
+trigger-2024101014,0.0,1,0.25,drain < 0.1 and idx < 0.7 and rad > 4
+trigger-2024101015,0.0,1,0.25,idx < 0.7 and dprobe < -0.05
+trigger-2024101016,0.0,1,0.25,idx < 0.7 and dprobe < -0.05
+trigger-2024101017,0.0,1,0.33,idx < 0.7 and dprobe < -0.05
+trigger-2024101107,1.0,0,0.0,idx > 0.18
+trigger-2024101108,1.0,0,0.0,idx > 0.18
+trigger-2024101109,1.0,0,0.0,idx > 0.18
+trigger-2024101110,0.0,0,0.0,idx > 0.18
+trigger-2024101111,1.0,1,0.9,idx < 0.4
+trigger-2024101112,0.0,1,0.9,idx < 0.4
+trigger-2024101113,0.0,1,0.9,idx < 0.4
+trigger-2024101114,0.0,1,0.9,idx < 0.4
+trigger-2024101115,0.0,1,0.8,idx < 0.7 and dprobe < -0.05
+trigger-2024101116,0.0,1,0.8,idx < 0.7 and dprobe < -0.05
+trigger-2024101117,0.0,1,0.8,idx < 0.7 and dprobe < -0.05
+trigger-2024101207,1.0,0,0.05,idx > 0.18
+trigger-2024101208,1.0,0,0.05,idx > 0.18
+trigger-2024101209,1.0,0,0.05,idx > 0.18
+trigger-2024101210,1.0,0,0.05,idx > 0.18
+trigger-2024101211,0.0,0,0.05,idx > 0.6 and dprobe > 0
+trigger-2024101212,0.0,0,0.05,idx > 0.6 and dprobe > 0
+trigger-2024101213,0.0,0,0.05,drain > 0.2 and idx > 0.8
+trigger-2024101214,0.0,0,0.05,drain > 0.2 and idx > 0.8
+trigger-2024101215,0.0,0,0.05,idx > 1.0
+trigger-2024101216,0.0,0,0.05,idx > 1.0
+trigger-2024101217,0.0,0,0.05,idx > 1.0
+trigger-2024101307,1.0,0,0.05,idx > 0.18
+trigger-2024101308,1.0,0,0.05,idx > 0.18
+trigger-2024101309,1.0,0,0.05,idx > 0.18
+trigger-2024101310,1.0,0,0.05,idx > 0.18
+trigger-2024101311,0.0,0,0.05,idx > 0.6 and dprobe > 0
+trigger-2024101312,0.0,0,0.05,idx > 0.6 and dprobe > 0
+trigger-2024101313,0.0,0,0.05,drain > 0.2 and idx > 0.8
+trigger-2024101314,0.0,0,0.05,drain > 0.2 and idx > 0.8
+trigger-2024101315,0.0,0,0.05,idx > 1.0
+trigger-2024101316,0.0,0,0.05,idx > 1.0
+trigger-2024101317,0.0,0,0.05,idx > 1.0
+trigger-2024101407,1.0,0,0.05,idx > 0.18
+trigger-2024101512,0.0,0,0.05,idx > 0.8 and h < 1
+trigger-2024101513,0.0,0,0.05,idx > 0.8 and drain > 0.05
+trigger-2024101514,1.0,0,0.05,idx > 0.8 and drain > 0.05
+trigger-2024101515,1.0,0,0.05,idx > 0.8 and dprobe >= -0.05
+trigger-2024101516,0.0,0,0.05,idx > 0.75 and drain > 0.5
+trigger-2024101612,1.0,1,0.95,idx < 0.3
+trigger-2024101613,0.0,1,0.85,idx < 0.8 and dprobe < 0
+trigger-2024101614,0.0,0,0.05,idx > 0.8 and h < 1
+trigger-2024101615,0.0,0,0.05,idx > 0.8 and drain > 0.05
+trigger-2024101616,0.0,0,0.02,idx > 0.75 and drain > 0.5
+trigger-2024101617,0.0,0,0.02,idx > 0.75 and drain > 0.5
+trigger-2024101716,0.0,0,0.05,idx > 0.75 and drain > 0.5
+trigger-2024101717,0.0,0,0.05,idx > 0.75 and drain > 0.5
+trigger-2024101807,1.0,0,0.05,idx > 0.25 and dprobe > -0.10
+trigger-2024101808,1.0,0,0.05,idx > 0.25 and dprobe > -0.10
+trigger-2024101809,0.0,1,0.9,idx < 0.15 and dprobe < -0.10
+trigger-2024101810,0.0,1,0.9,idx < 0.25 and rad > 0.5
+trigger-2024101811,0.0,1,0.9,idx < 0.25 and rad > 0.5
+trigger-2024101812,1.0,1,0.9,idx < 0.3
+trigger-2024101813,0.0,0,0.05,idx > 0.8 and drain > 0.05
+trigger-2024101814,0.0,1,0.85,idx < 0.8 and dprobe < 0
+trigger-2024101815,1.0,0,0.05,idx > 0.8 and dprobe >= -0.05
+trigger-2024101816,0.0,0,0.02,idx > 0.75 and drain > 0.5
+trigger-2024101817,0.0,0,0.02,idx > 0.75 and drain > 0.5
+trigger-2024101907,0.0,0,0.05,idx > 0.25 and dprobe > -0.10
+trigger-2024101908,0.0,0,0.05,idx > 0.25 and dprobe > -0.10
+trigger-2024101909,0.0,0,0.1,idx > 0.25 and dprobe > -0.10
+trigger-2024101910,0.0,0,0.3,not ((idx < 0.15 and dprobe < -0.10) or (idx < 0.25 and rad > 0.5))
+trigger-2024101911,0.0,0,0.3,not ((idx < 0.15 and dprobe < -0.10) or (idx < 0.25 and rad > 0.5))
+trigger-2024101912,0.0,0,0.2,not ((idx < 0.3) or (h > 1.5 and irr == 0))
+trigger-2024101913,0.0,0,0.05,idx > 0.8 and h < 1 and drain > 0.05
+trigger-2024101914,0.0,0,0.05,idx > 0.8 and drain > 0.05
+trigger-2024101915,0.0,0,0.05,idx > 0.8 and dprobe >= -0.05
+trigger-2024101916,0.0,0,0.05,idx > 0.75 and drain > 0.5
+trigger-2024101917,0.0,0,0.05,idx > 0.75 and drain > 0.5
+trigger-2024102007,0.0,1,0.28,idx < 0.15 and dprobe < -0.10
+trigger-2024102008,0.0,1,0.24,idx < 0.15 and dprobe < -0.10
+trigger-2024102009,0.0,1,0.47,idx < 0.15 and dprobe < -0.10
+trigger-2024102010,0.0,1,0.72,(idx < 0.15 and dprobe < -0.10) or (idx < 0.25 and rad > 0.5)
+trigger-2024102011,1.0,1,0.56,(idx < 0.15 and dprobe < -0.10) or (idx < 0.25 and rad > 0.5)
+trigger-2024102012,1.0,1,0.45,(idx < 0.3) or (h > 1.5 and irr == 0)
+trigger-2024102013,0.0,1,0.25,(idx < 0.3) or (h > 1.5 and irr == 0) or (idx < 0.8 and dprobe < 0)
+trigger-2024102014,1.0,1,0.2,(idx < 0.3) or (h > 1.5 and irr == 0) or (idx < 0.8 and dprobe < 0) or (drain < 0.05)
+trigger-2024102015,0.0,1,0.2,not (idx > 0.8 and dprobe >= -0.05)
+trigger-2024102016,1.0,1,0.14,not (idx > 0.75 and drain > 0.5)
+trigger-2024102017,0.0,1,0.2,not (idx > 0.75 and drain > 0.5)
+trigger-2024102107,1.0,0,0.32,idx > -0.07 and idx < 0.31 and h >= 14.0 and drain == 0
+trigger-2024102108,1.0,0,0.28,idx > -0.15 and idx < 0.26 and h >= 15.0 and drain == 0
+trigger-2024102109,1.0,0,0.5,idx > -0.04 and idx < 0.26 and h >= 16.0 and drain == 0
+trigger-2024102110,0.0,0,0.74,not (idx < 0.15 and dprobe < -0.10) and not (idx < 0.25 and rad > 0.5) and idx > 0.11 and idx < 0.22
+trigger-2024102111,0.0,0,0.58,not (idx < 0.15 and dprobe < -0.10) and not (idx < 0.25 and rad > 0.5) and idx > 0.07 and idx < 0.42
+trigger-2024102112,0.0,0,0.48,idx >= 0.3 or (idx > 0.7 and h < 1) or (irr > 2 and idx > 0.7)
+trigger-2024102113,0.0,0,0.24,idx >= 0.3 and not (idx < 0.8 and dprobe < 0) and (idx > 0.8 and drain > 0.05)
+trigger-2024102114,0.0,0,0.19,idx >= 0.3 and not (idx < 0.8 and dprobe < 0) and not (drain < 0.05) and (idx > 0.8 and drain > 0.05)
+trigger-2024102115,0.0,0,0.19,idx >= 0.3 and not (idx < 0.8 and dprobe < 0) and not (drain < 0.05) and (idx > 0.8 and dprobe >= -0.05)
+trigger-2024102116,0.0,0,0.14,idx >= 0.3 and not (idx < 0.8 and dprobe < 0) and not (drain < 0.05) and (idx > 0.75 and drain > 0.5)
+trigger-2024102117,0.0,0,0.19,idx >= 0.3 and not (idx < 0.8 and dprobe < 0) and not (drain < 0.05) and (idx > 0.75 and drain > 0.5)
+trigger-2024102207,1.0,1,0.85,idx < 0.2
+trigger-2024102208,1.0,1,0.85,idx < 0.2
+trigger-2024102209,1.0,1,0.85,idx < 0.2
+trigger-2024102210,1.0,1,0.88,idx < 0.2
+trigger-2024102211,0.0,1,0.88,idx < 0.2
+trigger-2024102212,0.0,1,0.88,idx < 0.2
+trigger-2024102213,0.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102214,0.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102215,0.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102216,0.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102217,0.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102307,0.0,1,0.85,idx < 0.2
+trigger-2024102308,0.0,1,0.8,idx < 0.2
+trigger-2024102309,1.0,1,0.9,idx < 0.2
+trigger-2024102310,1.0,1,0.85,(idx < 0.2) or (idx >= 0.2 and dprobe < -0.1)
+trigger-2024102311,1.0,1,0.8,(idx < 0.2) or (idx >= 0.2 and dprobe < -0.1)
+trigger-2024102312,1.0,1,0.7,(idx < 0.2) or (idx >= 0.2 and dprobe < -0.1)
+trigger-2024102313,0.0,1,0.6,(h > 1.0 and idx < 0.6) or (h <= 1.0 and idx < 0.7) or (idx >= 0.7 and dprobe < -0.2)
+trigger-2024102314,0.0,1,0.5,(h > 1.0 and idx < 0.6) or (h <= 1.0 and idx < 0.7) or (idx >= 0.7 and dprobe < -0.2)
+trigger-2024102315,0.0,1,0.4,(h > 1.0 and idx < 0.6) or (h <= 1.0 and idx < 0.7) or (idx >= 0.7 and dprobe < -0.2) or (not (irr >= 4 and drain > 0.0) and idx < 0.8 and not (idx >= 0.7 and dprobe >= -0.1))
+trigger-2024102316,0.0,1,0.35,(h > 1.0 and idx < 0.6) or (h <= 1.0 and idx < 0.7) or (idx >= 0.7 and dprobe < -0.2) or (not (irr >= 4 and drain > 0.0) and idx < 0.8 and not (idx >= 0.7 and dprobe >= -0.1))
+trigger-2024102317,0.0,1,0.3,(h > 1.0 and idx < 0.6) or (h <= 1.0 and idx < 0.7) or (idx >= 0.7 and dprobe < -0.2) or (not (irr >= 4 and drain > 0.0) and idx < 0.8 and not (idx >= 0.7 and dprobe >= -0.1))
+trigger-2024102407,0.0,1,0.41,idx < 0.2
+trigger-2024102408,1.0,1,0.38,idx < 0.2
+trigger-2024102409,1.0,1,0.57,idx < 0.2
+trigger-2024102410,1.0,1,0.77,idx < 0.2
+trigger-2024102411,0.0,1,0.64,idx < 0.2
+trigger-2024102412,0.0,1,0.5,idx < 0.2
+trigger-2024102413,0.0,1,0.29,h > 1.0 and idx < 0.6
+trigger-2024102414,0.0,1,0.21,h > 1.0 and idx < 0.6
+trigger-2024102415,0.0,1,0.17,h > 1.0 and idx < 0.6
+trigger-2024102416,0.0,1,0.16,h > 1.0 and idx < 0.6
+trigger-2024102417,0.0,1,0.17,h > 1.0 and idx < 0.6
+trigger-2024102507,0.0,1,0.43,idx < 0.2
+trigger-2024102508,0.0,1,0.41,idx < 0.2
+trigger-2024102509,1.0,1,0.59,idx < 0.2
+trigger-2024102510,1.0,1,0.78,idx < 0.2
+trigger-2024102511,0.0,1,0.65,idx < 0.2
+trigger-2024102512,0.0,1,0.52,idx < 0.2
+trigger-2024102513,0.0,1,0.28,h > 1.0 and idx < 0.6
+trigger-2024102514,0.0,1,0.2,h > 1.0 and idx < 0.6
+trigger-2024102515,0.0,1,0.2,h > 1.0 and idx < 0.6
+trigger-2024102516,0.0,1,0.15,h > 1.0 and idx < 0.6
+trigger-2024102517,0.0,1,0.16,h > 1.0 and idx < 0.6
+trigger-2024102607,1.0,0,0.46,idx >= 0.2 and idx < 0.4
+trigger-2024102608,1.0,0,0.43,idx >= 0.2 and idx < 0.4
+trigger-2024102609,0.0,0,0.61,idx >= 0.2 and idx < 0.4
+trigger-2024102610,0.0,0,0.79,idx >= 0.2 and idx < 0.4 and dprobe >= -0.1
+trigger-2024102611,0.0,0,0.67,idx >= 0.2 and idx < 0.4 and dprobe >= -0.1
+trigger-2024102612,0.0,0,0.5,idx >= 0.2 and idx < 0.4 and dprobe >= -0.1
+trigger-2024102613,0.0,0,0.27,h <= 1.0 and idx >= 0.7 and idx < 0.8
+trigger-2024102614,0.0,0,0.19,h <= 1.0 and idx >= 0.7 and idx < 0.8
+trigger-2024102615,0.0,0,0.19,h <= 1.0 and idx >= 0.7 and idx < 0.8 and not(irr >= 4 and drain > 0.0)
+trigger-2024102616,0.0,0,0.15,h <= 1.0 and idx >= 0.7 and idx < 0.8 and not(irr >= 4 and drain > 0.0)
+trigger-2024102617,0.0,0,0.19,h <= 1.0 and idx >= 0.7 and idx < 0.8 and not(irr >= 4 and drain > 0.0)
+trigger-2024102707,0.0,1,0.48,idx < 0.2
+trigger-2024102708,0.0,1,0.46,idx < 0.2
+trigger-2024102709,1.0,1,0.62,idx < 0.2
+trigger-2024102710,1.0,1,0.8,idx < 0.2
+trigger-2024102711,0.0,1,0.68,idx < 0.2
+trigger-2024102712,0.0,1,0.52,idx < 0.2
+trigger-2024102713,0.0,1,0.26,h > 1.0 and idx < 0.6
+trigger-2024102714,0.0,1,0.19,h > 1.0 and idx < 0.6
+trigger-2024102715,0.0,1,0.19,h > 1.0 and idx < 0.6
+trigger-2024102716,0.0,1,0.18,h > 1.0 and idx < 0.6
+trigger-2024102717,0.0,1,0.22,h > 1.0 and idx < 0.6
+trigger-2024102807,1.0,1,0.85,idx < 0.2
+trigger-2024102808,1.0,1,0.85,idx < 0.2
+trigger-2024102809,1.0,1,0.85,idx < 0.2
+trigger-2024102810,1.0,1,0.9,idx < 0.2
+trigger-2024102811,1.0,1,0.9,idx < 0.2
+trigger-2024102812,0.0,1,0.9,idx < 0.2
+trigger-2024102813,0.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102814,0.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102815,1.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102816,0.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102817,0.0,1,0.7,h > 1.0 and idx < 0.6
+trigger-2024102907,1.0,1,0.95,idx < 0.2 and h > 15
+trigger-2024102908,1.0,1,0.95,idx < 0.2 and h > 15
+trigger-2024102909,1.0,1,0.95,idx < 0.2 and h > 16
+trigger-2024102910,1.0,1,0.95,idx < 0.2 and h > 17
+trigger-2024102911,0.0,1,0.85,idx < 0.25 and rad > 0.5
+trigger-2024102912,1.0,1,0.8,idx < 0.1
+trigger-2024102913,0.0,0,0.15,idx > 0.8 and dprobe > -0.1
+trigger-2024102914,0.0,0,0.1,drain > 0.5
+trigger-2024102915,0.0,1,0.75,idx < 0.8 and dprobe < -0.1
+trigger-2024102916,0.0,0,0.1,idx > 0.8 and dprobe < -0.2
+trigger-2024102917,0.0,0,0.1,idx > 0.8 and h < 1 and irr > 0
+trigger-2024103007,1.0,1,0.85,idx < 0.2
+trigger-2024103008,1.0,1,0.88,idx < 0.2
+trigger-2024103009,1.0,1,0.9,idx < 0.2
+trigger-2024103010,1.0,1,0.92,idx < 0.2
+trigger-2024103011,0.0,1,0.9,idx < 0.1 and rad > 0.5
+trigger-2024103012,0.0,0,0.1,h < 1 and irr > 0 and drain < 0.05
+trigger-2024103013,1.0,0,0.05,idx > 0.8 and dprobe > -0.1
+trigger-2024103014,1.0,0,0.05,drain > 0.5 and irr > 5
+trigger-2024103015,0.0,1,0.75,idx < 0.8 and dprobe < -0.1
+trigger-2024103016,0.0,0,0.1,idx > 0.8 and dprobe < -0.2
+trigger-2024103017,0.0,0,0.1,idx > 0.8 and dprobe < -0.2
+trigger-2024103107,0.0,1,0.95,idx < 0.2
+trigger-2024103108,0.0,1,0.95,idx < 0.2
+trigger-2024103109,0.0,1,0.95,idx < 0.2
+trigger-2024103110,0.0,1,0.95,idx < 0.2
+trigger-2024103111,0.0,1,0.9,idx < 0.25 and rad > 0.5
+trigger-2024103112,0.0,1,0.9,idx < 0.25 and rad > 0.5
+trigger-2024103113,1.0,0,0.1,idx > 0.8 and dprobe > -0.1
+trigger-2024103114,1.0,0,0.1,drain > 0.5
+trigger-2024103115,0.0,1,0.85,idx < 0.8 and dprobe < -0.1
+trigger-2024103116,0.0,0,0.15,idx > 0.8 and dprobe < -0.2
+trigger-2024103117,0.0,1,0.8,idx < 0.8 and dprobe < -0.1
+trigger-2024110107,1.0,1,0.53,idx < 0.2
+trigger-2024110108,1.0,1,0.52,idx < 0.2
+trigger-2024110109,1.0,1,0.69,idx < 0.2
+trigger-2024110110,1.0,1,0.8,idx < 0.2
+trigger-2024110111,0.0,1,0.73,idx < 0.25 and rad > 0.5
+trigger-2024110112,1.0,1,0.5,idx < 0.1
+trigger-2024110113,0.0,0,0.31,idx > 0.8 and dprobe > -0.1
+trigger-2024110114,0.0,0,0.28,drain > 0.5
+trigger-2024110115,0.0,1,0.25,idx < 0.8 and dprobe < -0.1
+trigger-2024110116,0.0,0,0.24,idx > 0.8 and dprobe < -0.2
+trigger-2024110117,0.0,1,0.25,idx > 0.9 and drain < 0.1
+trigger-2024110207,1.0,1,0.85,hour < 11 and idx < 0.2
+trigger-2024110208,1.0,1,0.85,hour < 11 and idx < 0.2
+trigger-2024110209,1.0,1,0.85,hour < 11 and idx < 0.2
+trigger-2024110210,0.0,1,0.85,hour < 11 and idx < 0.2
+trigger-2024110211,0.0,1,0.75,hour >= 11 and hour < 13 and idx < 0.25 and rad > 0.5
+trigger-2024110212,1.0,0,0.1,hour >= 12 and h < 1 and irr > 0
+trigger-2024110213,1.0,0,0.15,hour >= 13 and idx > 0.8 and dprobe > -0.1
+trigger-2024110214,1.0,0,0.1,hour >= 14 and drain > 0.5
+trigger-2024110215,0.0,1,0.7,hour >= 15 and idx < 0.8 and dprobe < -0.1
+trigger-2024110216,0.0,0,0.15,hour >= 16 and idx > 0.8 and dprobe < -0.2
+trigger-2024110217,1.0,0,0.1,hour >= 14 and irr > 5 and drain > 0.2
+trigger-2024110308,1.0,1,0.95,idx < 0.2 and h > 15
+trigger-2024110309,1.0,1,0.95,idx < 0.2 and h > 15
+trigger-2024110310,0.0,1,0.95,idx < 0.2 and h > 15
+trigger-2024110311,0.0,1,0.9,idx < 0.1 and rad > 0.5
+trigger-2024110312,1.0,0,0.1,h < 1 and irr > 0
+trigger-2024110313,1.0,0,0.15,idx > 0.8 and dprobe > -0.1
+trigger-2024110314,1.0,0,0.1,irr > 5 and drain > 0.2
+trigger-2024110315,0.0,1,0.85,idx < 0.8 and dprobe < -0.1
+trigger-2024110316,0.0,0,0.15,idx > 0.8 and dprobe < -0.2
+trigger-2024110317,0.0,0,0.1,idx > 0.8 and drain > 0.5
+trigger-2024110407,1.0,1,0.85,idx < 0.2
+trigger-2024110408,1.0,1,0.88,idx < 0.2
+trigger-2024110409,1.0,1,0.9,idx < 0.2
+trigger-2024110410,0.0,1,0.92,idx < 0.2
+trigger-2024110412,0.0,1,0.8,idx < 0.1
+trigger-2024110413,1.0,0,0.15,idx > 0.8 and dprobe > -0.1
+trigger-2024110414,1.0,0,0.1,drain > 0.5
+trigger-2024110415,0.0,1,0.75,idx < 0.8 and dprobe < -0.1
+trigger-2024110416,1.0,0,0.1,idx > 0.8 and dprobe < -0.2
+trigger-2024110417,0.0,0,0.15,idx > 0.8 and dprobe > -0.1 and h < 2
+trigger-2024110507,0.0,1,0.58,hour < 11 and idx < 0.2
+trigger-2024110508,1.0,1,0.58,hour < 11 and idx < 0.2
+trigger-2024110509,1.0,1,0.73,hour < 11 and idx < 0.2
+trigger-2024110510,0.0,1,0.82,hour < 11 and idx < 0.2
+trigger-2024110511,0.0,1,0.7,hour >= 11 and idx < 0.2 and rad > 0.5
+trigger-2024110512,1.0,0,0.47,hour >= 12 and idx >= 0.8 and dprobe >= -0.1
+trigger-2024110513,0.0,1,0.36,hour >= 11 and idx < 0.5 and dprobe < -0.1
+trigger-2024110514,1.0,0,0.33,hour >= 14 and idx >= 0.9 and drain >= 1.0
+trigger-2024110515,0.0,1,0.33,hour >= 15 and idx < 0.9 and irr < 10
+trigger-2024110516,1.0,0,0.3,hour >= 16 and idx >= 0.7 and dprobe >= -0.2
+trigger-2024110517,0.0,1,0.28,hour >= 16 and idx < 0.7 and h > 1.0
+trigger-2024110607,1.0,1,0.99,hour < 11 and h > 15 and idx < 0.3
+trigger-2024110608,1.0,1,0.99,hour < 11 and h > 15 and idx < 0.3
+trigger-2024110609,1.0,1,0.99,hour < 11 and h > 15 and idx < 0.3
+trigger-2024110610,1.0,1,0.83,hour < 11 and idx < 0.2
+trigger-2024110611,1.0,0,0.05,idx >= 0.5 and dprobe > 0.0
+trigger-2024110612,1.0,0,0.05,idx >= 0.8 and dprobe >= -0.1
+trigger-2024110613,0.0,0,0.05,idx >= 0.8 and dprobe >= -0.1
+trigger-2024110614,0.0,0,0.05,idx >= 0.9 and drain >= 1.0
+trigger-2024110615,0.0,0,0.05,idx >= 0.9 and drain >= 1.0
+trigger-2024110616,1.0,0,0.05,idx >= 0.7 and dprobe >= -0.2
+trigger-2024110617,0.0,0,0.05,idx >= 0.7 and dprobe >= -0.2
+trigger-2024110707,1.0,1,0.6,hour < 11 and idx < 0.2
+trigger-2024110708,1.0,1,0.6,hour < 11 and idx < 0.2
+trigger-2024110709,1.0,1,0.74,hour < 11 and idx < 0.2
+trigger-2024110710,1.0,1,0.83,hour < 11 and idx < 0.2
+trigger-2024110711,1.0,1,0.71,(hour >= 11 and idx < 0.2 and rad > 0.5) or (hour >= 11 and idx < 0.5 and dprobe < -0.1)
+trigger-2024110712,1.0,1,0.45,(hour >= 12 and idx < 0.8 and irr < 5) or (hour >= 11 and idx < 0.5 and dprobe < -0.1)
+trigger-2024110713,0.0,0,0.34,(hour >= 11 and idx >= 0.5 and dprobe > 0.0) or (hour >= 12 and idx >= 0.8 and dprobe >= -0.1)
+trigger-2024110714,0.0,0,0.37,(hour >= 14 and idx >= 0.9 and drain >= 1.0) or (hour >= 11 and idx >= 0.5 and dprobe > 0.0)
+trigger-2024110715,1.0,1,0.37,(hour >= 15 and idx < 0.9 and irr < 10) or (hour >= 14 and idx < 0.9 and rad > 4.0)
+trigger-2024110716,0.0,0,0.31,hour >= 16 and idx >= 0.7 and dprobe >= -0.2
+trigger-2024110717,1.0,1,0.29,hour >= 16 and idx < 0.7 and h > 1.0
+trigger-2024110807,0.0,1,0.9,idx < 0.2 and h > 15
+trigger-2024110808,0.0,1,0.9,idx < 0.2 and h > 15
+trigger-2024110809,0.0,1,0.9,idx < 0.2 and h > 15
+trigger-2024110810,0.0,1,0.9,idx < 0.2 and h > 15
+trigger-2024110811,0.0,1,0.85,(idx < 0.2 and rad > 0.5) or (idx < 0.5 and dprobe < -0.1)
+trigger-2024110812,1.0,1,0.75,(idx < 0.8 and irr < 5) or (idx < 0.5 and dprobe < -0.1)
+trigger-2024110813,0.0,0,0.15,(idx >= 0.8 and dprobe >= -0.1) or (idx >= 0.5 and dprobe > 0.0)
+trigger-2024110814,0.0,1,0.7,(idx < 0.9 and rad > 4.0) or (idx < 0.5 and dprobe < -0.1)
+trigger-2024110815,0.0,0,0.1,(idx >= 0.9 and drain >= 1.0) or (idx >= 0.8 and dprobe >= -0.1)
+trigger-2024110816,1.0,1,0.6,(idx < 0.7 and h > 1.0) or (idx < 0.9 and irr < 10)
+trigger-2024110817,0.0,0,0.1,idx >= 0.7 and dprobe >= -0.2
+trigger-2024110907,0.0,1,0.62,hour < 11 and h > 15 and idx < 0.3
+trigger-2024110908,0.0,1,0.62,hour < 11 and h > 15 and idx < 0.3
+trigger-2024110909,0.0,1,0.76,hour < 11 and h > 15 and idx < 0.3
+trigger-2024110910,0.0,1,0.84,hour < 11 and h > 15 and idx < 0.3
+trigger-2024110911,0.0,0,0.27,hour >= 11 and idx >= 0.5 and dprobe > 0.0
+trigger-2024110912,0.0,0,0.05,hour >= 12 and idx >= 0.8 and dprobe >= -0.1
+trigger-2024110913,0.0,0,0.05,hour >= 12 and idx >= 0.8 and dprobe >= -0.1
+trigger-2024110914,0.0,0,0.05,hour >= 14 and idx >= 0.9 and drain >= 1.0
+trigger-2024110915,0.0,0,0.05,hour >= 14 and idx >= 0.9 and drain >= 1.0
+trigger-2024110916,0.0,0,0.05,hour >= 16 and idx >= 0.7 and dprobe >= -0.2
+trigger-2024110917,0.0,0,0.05,hour >= 16 and idx >= 0.7 and dprobe >= -0.2
+trigger-2024111007,0.0,1,0.85,idx < 0.2
+trigger-2024111008,0.0,1,0.85,idx < 0.2
+trigger-2024111009,0.0,1,0.85,idx < 0.2
+trigger-2024111010,0.0,1,0.85,idx < 0.2
+trigger-2024111011,1.0,0,0.15,idx >= 0.5 and dprobe > 0.0
+trigger-2024111012,0.0,0,0.1,idx >= 0.8 and dprobe >= -0.1
+trigger-2024111013,0.0,0,0.1,idx >= 0.8 and dprobe >= -0.1
+trigger-2024111014,0.0,0,0.05,idx >= 0.9 and drain >= 1.0
+trigger-2024111016,1.0,0,0.1,idx >= 0.7 and dprobe >= -0.2
+trigger-2024111017,0.0,0,0.1,idx >= 0.7 and dprobe >= -0.2
+trigger-2024111107,1.0,1,0.59,idx < 0.2
+trigger-2024111108,1.0,1,0.59,idx < 0.2
+trigger-2024111109,1.0,1,0.72,idx < 0.2
+trigger-2024111110,0.0,1,0.82,idx < 0.2
+trigger-2024111111,0.0,1,0.72,idx < 0.2 and rad > 0.5
+trigger-2024111112,0.0,1,0.48,idx < 0.8 and irr < 5
+trigger-2024111113,0.0,1,0.38,idx < 0.5 and dprobe < -0.1
+trigger-2024111114,0.0,1,0.43,idx < 0.9 and rad > 4.0
+trigger-2024111115,0.0,1,0.41,idx < 0.9 and irr < 10
+trigger-2024111116,0.0,1,0.35,idx < 0.7 and h > 1.0
+trigger-2024111117,0.0,1,0.36,idx < 0.7 and h > 1.0
+trigger-2024111207,1.0,1,0.6,idx < 0.2
+trigger-2024111208,1.0,1,0.6,idx < 0.2
+trigger-2024111209,1.0,1,0.72,idx < 0.2
+trigger-2024111210,1.0,1,0.83,idx < 0.2
+trigger-2024111211,1.0,1,0.72,idx < 0.5
+trigger-2024111212,0.0,1,0.47,idx < 0.7
+trigger-2024111213,0.0,1,0.37,idx < 0.7
+trigger-2024111214,0.0,1,0.44,rad > 3.0 and idx < 0.9
+trigger-2024111215,0.0,1,0.4,rad > 3.0 and idx < 0.9
+trigger-2024111216,0.0,1,0.34,idx < 0.8
+trigger-2024111217,1.0,1,0.37,idx < 0.8
+trigger-2024111307,1.0,1,0.95,idx < 0.2
+trigger-2024111308,1.0,1,0.95,idx < 0.2
+trigger-2024111309,1.0,1,0.95,idx < 0.2
+trigger-2024111310,1.0,1,0.95,idx < 0.2
+trigger-2024111311,0.0,1,0.9,idx < 0.5
+trigger-2024111312,0.0,1,0.85,idx < 0.7
+trigger-2024111313,0.0,1,0.85,idx < 0.7
+trigger-2024111314,0.0,1,0.9,idx < 0.9 and rad > 3.0
+trigger-2024111315,0.0,1,0.9,idx < 0.9 and rad > 3.0
+trigger-2024111316,0.0,1,0.9,idx < 0.8
+trigger-2024111317,0.0,1,0.9,idx < 0.8
+trigger-2024111407,0.0,1,0.62,idx < 0.2
+trigger-2024111408,0.0,1,0.62,idx < 0.2
+trigger-2024111409,1.0,1,0.74,idx < 0.2
+trigger-2024111410,1.0,1,0.84,idx < 0.2
+trigger-2024111411,0.0,1,0.74,idx < 0.5
+trigger-2024111412,0.0,1,0.47,idx < 0.7
+trigger-2024111413,0.0,1,0.36,idx < 0.7
+trigger-2024111414,0.0,1,0.42,idx < 0.9 and rad > 3.0
+trigger-2024111415,0.0,1,0.41,idx < 0.9 and rad > 3.0
+trigger-2024111416,0.0,1,0.33,idx < 0.8
+trigger-2024111417,0.0,1,0.38,idx < 0.8
+trigger-2024111507,0.0,1,0.63,idx < 0.2
+trigger-2024111508,0.0,1,0.63,idx < 0.2
+trigger-2024111509,1.0,1,0.74,idx < 0.2
+trigger-2024111511,1.0,1,0.74,idx < 0.5
+trigger-2024111512,0.0,1,0.46,idx < 0.7
+trigger-2024111513,0.0,1,0.35,idx < 0.7
+trigger-2024111514,0.0,1,0.43,rad > 3.0 and idx < 0.9
+trigger-2024111515,0.0,1,0.42,rad > 3.0 and idx < 0.9
+trigger-2024111516,1.0,1,0.32,idx < 0.8
+trigger-2024111517,1.0,1,0.39,idx < 0.8
+trigger-2024111607,1.0,1,0.95,idx < 0.2
+trigger-2024111608,1.0,1,0.95,idx < 0.2
+trigger-2024111609,1.0,1,0.95,idx < 0.2
+trigger-2024111610,1.0,1,0.95,idx < 0.2
+trigger-2024111611,1.0,1,0.9,idx < 0.5
+trigger-2024111612,1.0,1,0.85,idx < 0.7
+trigger-2024111613,1.0,1,0.85,idx < 0.7
+trigger-2024111614,1.0,1,0.9,(idx < 0.9 and rad > 3.0) or (idx < 0.7)
+trigger-2024111615,1.0,1,0.9,(idx < 0.9 and rad > 3.0) or (idx < 0.7)
+trigger-2024111616,1.0,1,0.9,idx < 0.8
+trigger-2024111617,1.0,1,0.9,idx < 0.8
+trigger-2024111707,1.0,1,0.64,idx < 0.2
+trigger-2024111708,1.0,1,0.64,idx < 0.2
+trigger-2024111709,1.0,1,0.76,idx < 0.2
+trigger-2024111710,1.0,1,0.84,idx < 0.2
+trigger-2024111711,0.0,1,0.76,idx < 0.5
+trigger-2024111712,0.0,1,0.48,idx < 0.7
+trigger-2024111713,0.0,1,0.38,idx < 0.7
+trigger-2024111714,0.0,1,0.44,rad > 3.0 and idx < 0.9
+trigger-2024111715,0.0,1,0.45,idx >= 0.8 and dprobe < -0.1
+trigger-2024111716,0.0,1,0.33,idx < 0.8
+trigger-2024111717,1.0,1,0.4,idx < 0.8
+trigger-2024111807,0.0,1,0.63,idx < 0.2
+trigger-2024111808,0.0,1,0.63,idx < 0.2
+trigger-2024111809,0.0,1,0.76,idx < 0.2
+trigger-2024111810,1.0,1,0.85,idx < 0.2
+trigger-2024111811,1.0,1,0.76,idx < 0.5
+trigger-2024111812,0.0,1,0.47,idx < 0.7
+trigger-2024111813,0.0,1,0.37,idx < 0.7
+trigger-2024111814,0.0,1,0.43,(rad > 3.0 and idx < 0.9) or (idx < 0.7)
+trigger-2024111815,0.0,1,0.44,(rad > 3.0 and idx < 0.9) or (idx < 0.7)
+trigger-2024111816,1.0,1,0.32,idx < 0.8
+trigger-2024111817,1.0,1,0.41,idx < 0.8
+trigger-2024111907,0.0,1,0.85,idx < 0.2 and rad < 0.5
+trigger-2024111908,0.0,1,0.85,idx < 0.2 and rad < 0.5
+trigger-2024111909,1.0,1,0.85,idx < 0.2 and rad < 0.5
+trigger-2024111910,1.0,1,0.85,idx < 0.2 and rad < 0.5
+trigger-2024111911,0.0,1,0.9,idx < 0.5 and h > 1 and rad > 0.5
+trigger-2024111912,0.0,0,0.1,idx > 0.7 and h < 1 and irr > 4
+trigger-2024111913,0.0,0,0.1,idx > 0.7 and h < 1 and irr > 4
+trigger-2024111914,0.0,0,0.1,idx > 0.7 and h < 1 and irr > 4
+trigger-2024111915,0.0,0,0.15,idx > 0.8 and dprobe >= -0.1
+trigger-2024111916,0.0,1,0.8,idx < 0.8 and dprobe < -0.1
+trigger-2024111917,1.0,1,0.8,idx < 0.8 and dprobe < -0.1
+trigger-2024112007,0.0,1,0.85,idx < 0.2
+trigger-2024112008,1.0,1,0.85,idx < 0.2
+trigger-2024112009,1.0,1,0.85,idx < 0.2
+trigger-2024112010,1.0,1,0.85,idx < 0.2
+trigger-2024112011,0.0,1,0.8,idx < 0.5 and h > 1
+trigger-2024112012,1.0,0,0.15,(idx > 0.7 and h < 1) or (idx > 1.0)
+trigger-2024112013,0.0,0,0.15,(idx > 0.7 and h < 1) or (idx > 1.0)
+trigger-2024112014,0.0,0,0.15,(idx > 0.7 and h < 1) or (idx > 1.0)
+trigger-2024112015,1.0,0,0.1,(idx > 0.8 and dprobe >= -0.1) or (idx > 1.0)
+trigger-2024112016,1.0,0,0.1,(idx > 0.8 and dprobe >= -0.1) or (idx > 1.0)
+trigger-2024112017,0.0,0,0.1,(idx > 0.8 and dprobe >= -0.1) or (idx > 1.0)
+agrifusion-2024100707,1.0,0,0.0,idx > 1.5 and h < 2.0 and irr == 1
+agrifusion-2024100708,1.0,0,0.0,idx > 1.5 and h < 2.0 and irr == 1
+agrifusion-2024100709,1.0,1,0.67,idx < 1.0 or h > 2.0
+agrifusion-2024100710,1.0,1,1.0,idx < 1.0 or h > 2.0
+agrifusion-2024100711,1.0,1,0.67,idx < 1.0 or h > 2.0
+agrifusion-2024100712,1.0,1,0.33,idx < -0.5 or h > 4.0
+agrifusion-2024100713,0.0,1,0.33,idx < -0.5 or h > 4.0
+agrifusion-2024100714,0.0,1,0.67,idx < -0.5 or h > 4.0
+agrifusion-2024100715,1.0,1,0.0,idx < 0.0 or (h > 2.0 and rad > 8.0)
+agrifusion-2024100716,1.0,1,0.33,idx < 0.0 or (h > 2.0 and rad > 8.0)
+agrifusion-2024100717,0.0,1,0.5,idx < 0.0 or (h > 2.0 and rad > 8.0)
+agrifusion-2024100807,1.0,0,0.0,idx > 1.5
+agrifusion-2024100808,1.0,0,0.0,idx > 1.5
+agrifusion-2024100809,1.0,1,0.5,idx < 1.0 or h > 2.0 or dprobe < -0.1
+agrifusion-2024100810,1.0,1,1.0,idx < 1.0 or h > 2.0 or dprobe < -0.1
+agrifusion-2024100811,1.0,1,0.5,idx < 1.0 or h > 2.0 or dprobe < -0.1
+agrifusion-2024100812,1.0,1,0.25,idx < -0.5 or h > 4.0 or dprobe < -0.1
+agrifusion-2024100813,0.0,1,0.25,idx < -0.5 or h > 4.0 or dprobe < -0.1
+agrifusion-2024100814,0.0,1,0.75,idx < -0.5 or h > 4.0 or dprobe < -0.1
+agrifusion-2024100815,1.0,1,0.0,idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1
+agrifusion-2024100816,1.0,1,0.25,idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1
+agrifusion-2024100817,0.0,1,0.33,idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1
+agrifusion-2024100907,0.0,0,0.0,idx > 1.5
+agrifusion-2024100908,0.0,0,0.0,idx > 1.5
+agrifusion-2024100909,1.0,1,0.4,idx < 1.0 or h > 2.0 or dprobe < -0.1
+agrifusion-2024100910,1.0,1,1.0,idx < 1.0 or h > 2.0 or dprobe < -0.1
+agrifusion-2024100911,1.0,1,0.4,idx < 1.0 or h > 2.0 or dprobe < -0.1
+agrifusion-2024100912,1.0,1,0.2,idx < -0.5 or h > 4.0 or dprobe < -0.1
+agrifusion-2024100913,0.0,1,0.4,idx < -0.5 or h > 4.0 or dprobe < -0.1
+agrifusion-2024100914,0.0,1,0.8,idx < -0.5 or h > 4.0 or dprobe < -0.1
+agrifusion-2024100916,1.0,1,0.2,idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1
+agrifusion-2024100917,1.0,1,0.25,idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1
+agrifusion-2024101007,1.0,0,0.0,hour >= 7 and hour < 9 and irr == 1 and idx > 1.5
+agrifusion-2024101008,1.0,0,0.0,hour >= 7 and hour < 9 and irr == 1 and idx > 1.5
+agrifusion-2024101009,0.0,0,0.0,not (idx < 1.0 or h > 2.0 or dprobe < -0.1) and (idx > 1.5 and h < 2.0)
+agrifusion-2024101010,1.0,1,1.0,idx < 1.0 or h > 2.0 or dprobe < -0.1
+agrifusion-2024101011,1.0,1,0.33,idx < 1.0 or h > 2.0 or dprobe < -0.1
+agrifusion-2024101012,1.0,1,0.17,idx < -0.5 or h > 4.0 or dprobe < -0.1
+agrifusion-2024101013,0.0,1,0.33,idx < -0.5 or h > 4.0 or dprobe < -0.1
+agrifusion-2024101014,0.0,1,0.67,idx < -0.5 or h > 4.0 or dprobe < -0.1
+agrifusion-2024101015,0.0,0,0.0,not (idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1) and (idx > 0.5 and h < 1.5) and not (drain > 0.03 and irr >= 2)
+agrifusion-2024101016,1.0,1,0.33,idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1
+agrifusion-2024101017,0.0,1,0.4,idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1
+agrifusion-2024101107,1.0,0,0.0,idx > 1.5
+agrifusion-2024101108,1.0,0,0.0,idx > 1.5
+agrifusion-2024101109,1.0,1,0.29,idx < 1.0 or h > 2.0
+agrifusion-2024101110,1.0,1,0.86,idx < 1.0 or h > 2.0
+agrifusion-2024101111,1.0,1,0.29,idx < 1.0 or h > 2.0
+agrifusion-2024101112,1.0,1,0.14,idx < -0.5 or h > 4.0
+agrifusion-2024101113,0.0,1,0.43,idx < -0.5 or h > 4.0
+agrifusion-2024101114,0.0,1,0.71,idx < -0.5 or h > 4.0
+agrifusion-2024101115,0.0,1,0.0,idx < 0.0 or (h > 2.0 and rad > 8.0)
+agrifusion-2024101116,0.0,1,0.43,idx < 0.0 or (h > 2.0 and rad > 8.0)
+agrifusion-2024101117,0.0,1,0.5,idx < 0.0 or (h > 2.0 and rad > 8.0)
+agrifusion-2024101207,1.0,0,0.12,idx > 1.5 and h < 2.0 and irr == 1
+agrifusion-2024101208,1.0,0,0.12,idx > 1.5 and h < 2.0 and irr == 1
+agrifusion-2024101209,0.0,0,0.38,not (idx < 1.0 or h > 2.0 or dprobe < -0.1)
+agrifusion-2024101210,0.0,0,0.88,not (idx < 1.0 or h > 2.0 or dprobe < -0.1)
+agrifusion-2024101211,0.0,0,0.25,not (idx < 1.0 or h > 2.0 or dprobe < -0.1)
+agrifusion-2024101212,0.0,0,0.12,not (idx < -0.5 or h > 4.0 or dprobe < -0.1)
+agrifusion-2024101213,1.0,0,0.38,not (idx < -0.5 or h > 4.0 or dprobe < -0.1)
+agrifusion-2024101214,1.0,0,0.62,not (idx < -0.5 or h > 4.0 or dprobe < -0.1)
+agrifusion-2024101215,0.0,0,0.0,not (idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1)
+agrifusion-2024101216,0.0,0,0.38,not (idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1)
+agrifusion-2024101217,1.0,0,0.57,not (idx < 0.0 or (h > 2.0 and rad > 8.0) or dprobe < -0.1)
+agrifusion-2024101307,1.0,0,0.11,idx > 1.5
+agrifusion-2024101308,1.0,0,0.11,idx > 1.5
+agrifusion-2024101309,1.0,1,0.33,idx < 1.0 or h > 2.0
+agrifusion-2024101310,1.0,1,0.89,idx < 1.0 or h > 2.0
+agrifusion-2024101311,1.0,1,0.22,idx < 1.0 or h > 2.0
+agrifusion-2024101312,1.0,1,0.11,idx < -0.5 or h > 4.0
+agrifusion-2024101313,0.0,1,0.33,idx < -0.5 or h > 4.0
+agrifusion-2024101314,0.0,1,0.56,idx < -0.5 or h > 4.0
+agrifusion-2024101315,1.0,1,0.0,idx < 0.0 or (h > 2.0 and rad > 8.0)
+agrifusion-2024101316,1.0,1,0.33,idx < 0.0 or (h > 2.0 and rad > 8.0)
+agrifusion-2024101317,1.0,1,0.5,idx < 0.0 or (h > 2.0 and rad > 8.0)
+agrifusion-2024101407,1.0,0,0.1,idx > 1.5
+agrifusion-2024101512,1.0,0,0.1,idx < 0.0
+agrifusion-2024101513,0.0,1,0.4,irr == 1 and idx < 0.8 and h > 1
+agrifusion-2024101514,0.0,1,0.6,irr == 1 and idx < 0.8 and h > 1
+agrifusion-2024101515,1.0,1,0.11,idx < 0.0 and h > 2
+agrifusion-2024101516,1.0,1,0.3,idx < 0.0 and h > 2
+agrifusion-2024101517,0.0,1,0.44,idx < 0.5 and irr < 3
+agrifusion-2024101612,1.0,0,0.09,hour >= 11 and hour < 13 and idx < 0.0
+agrifusion-2024101613,0.0,1,0.36,hour >= 13 and hour < 15 and idx < 0.8 and h > 1
+agrifusion-2024101614,1.0,1,0.64,hour >= 13 and hour < 15 and idx < 0.8 and h > 1
+agrifusion-2024101615,1.0,1,0.1,hour >= 15 and hour < 17 and idx < 0.0 and h > 2
+agrifusion-2024101616,1.0,1,0.27,hour >= 15 and hour < 17 and idx < 0.0 and h > 2
+agrifusion-2024101617,1.0,1,0.4,idx < 0.5 and irr < 3
+agrifusion-2024101715,0.0,1,0.18,idx < 0.0 and h > 2
+agrifusion-2024101716,0.0,1,0.25,idx < 0.0 and h > 2
+agrifusion-2024101717,1.0,1,0.36,idx < 0.5 and irr < 3
+agrifusion-2024101807,1.0,0,0.09,idx > 1.5
+agrifusion-2024101808,0.0,0,0.1,idx > 1.5
+agrifusion-2024101809,1.0,1,0.4,idx < 1.0 and h > 2
+agrifusion-2024101810,1.0,1,0.9,idx < 0.8
+agrifusion-2024101811,1.0,0,0.2,idx < 0.0
+agrifusion-2024101812,0.0,0,0.08,idx < 0.0
+agrifusion-2024101813,0.0,1,0.33,irr == 1 and idx < 0.8 and h > 1
+agrifusion-2024101814,0.0,1,0.67,irr == 1 and idx < 0.8 and h > 1
+agrifusion-2024101815,1.0,1,0.25,idx < 0.0 and h > 2
+agrifusion-2024101816,1.0,1,0.31,idx < 0.0 and h > 2
+agrifusion-2024101817,1.0,1,0.42,idx < 0.5 and irr < 3
+agrifusion-2024101907,1.0,0,0.08,idx > 1.5
+agrifusion-2024101908,0.0,0,0.09,idx > 1.5 and irr == 1
+agrifusion-2024101909,0.0,1,0.36,idx < 1.0 and h > 2
+agrifusion-2024101910,1.0,1,0.82,idx < 0.8
+agrifusion-2024101911,0.0,0,0.18,idx < 0.0
+agrifusion-2024101912,0.0,0,0.08,idx < 0.0
+agrifusion-2024101913,0.0,1,0.31,idx < 0.8 and h > 1
+agrifusion-2024101914,0.0,1,0.69,idx < 0.8 and h > 1
+agrifusion-2024101915,0.0,1,0.31,idx < 0.0 and h > 2
+agrifusion-2024101916,0.0,1,0.29,idx < 0.0 and h > 2
+agrifusion-2024101917,1.0,1,0.38,idx < 0.5 and irr < 3
+agrifusion-2024102007,1.0,0,0.08,idx > 1.5
+agrifusion-2024102008,0.0,0,0.08,idx > 1.5
+agrifusion-2024102009,1.0,1,0.33,idx < 1.0 and h > 2
+agrifusion-2024102010,1.0,1,0.75,idx < 0.8
+agrifusion-2024102011,1.0,0,0.17,idx < 0.0
+agrifusion-2024102012,0.0,0,0.07,idx < 0.0
+agrifusion-2024102013,1.0,1,0.29,idx < 0.8 and h > 1
+agrifusion-2024102014,1.0,1,0.64,idx < 0.8 and h > 1
+agrifusion-2024102015,1.0,1,0.36,idx < 0.0 and h > 2
+agrifusion-2024102016,1.0,1,0.33,idx < 0.0 and h > 2
+agrifusion-2024102017,0.0,1,0.43,idx < 0.5 and irr < 3
+agrifusion-2024102107,1.0,0,0.07,idx > 1.0
+agrifusion-2024102108,1.0,0,0.08,idx > 1.0
+agrifusion-2024102109,1.0,0,0.31,idx >= 0.84
+agrifusion-2024102110,0.0,0,0.69,idx >= 0.84
+agrifusion-2024102111,0.0,0,0.15,idx >= 0.84
+agrifusion-2024102112,1.0,0,0.07,idx >= 0.0
+agrifusion-2024102113,1.0,0,0.33,idx >= 0.0
+agrifusion-2024102114,1.0,0,0.6,idx >= 0.44
+agrifusion-2024102115,1.0,0,0.33,idx >= 0.44
+agrifusion-2024102116,1.0,0,0.31,idx >= -0.22
+agrifusion-2024102117,1.0,0,0.4,idx >= -0.22
+agrifusion-2024102207,1.0,0,0.07,idx > 1.0
+agrifusion-2024102208,1.0,0,0.07,idx > 1.0
+agrifusion-2024102209,0.0,0,0.29,idx >= 0.84
+agrifusion-2024102210,1.0,0,0.64,idx >= 0.84
+agrifusion-2024102211,0.0,0,0.14,idx >= 0.84
+agrifusion-2024102212,0.0,0,0.06,idx >= 0.0
+agrifusion-2024102213,1.0,0,0.31,idx >= 0.0
+agrifusion-2024102214,0.0,0,0.56,idx >= 0.44
+agrifusion-2024102215,0.0,0,0.31,idx >= 0.44
+agrifusion-2024102216,1.0,0,0.29,idx >= -0.22
+agrifusion-2024102217,1.0,0,0.44,idx >= -0.22
+agrifusion-2024102307,1.0,0,0.06,idx > 1.0
+agrifusion-2024102308,1.0,0,0.13,idx > 1.0
+agrifusion-2024102310,0.0,0,0.67,idx >= 0.84
+agrifusion-2024102311,0.0,0,0.13,idx >= 0.84
+agrifusion-2024102312,0.0,0,0.06,idx >= 0.0
+agrifusion-2024102313,1.0,0,0.35,idx >= 0.0
+agrifusion-2024102314,0.0,0,0.53,idx >= 0.44
+agrifusion-2024102315,0.0,0,0.35,idx >= 0.44
+agrifusion-2024102316,0.0,0,0.33,idx >= -0.22
+agrifusion-2024102317,0.0,0,0.47,idx >= -0.22
+agrifusion-2024102407,1.0,0,0.06,idx > 1.0
+agrifusion-2024102408,1.0,0,0.12,idx > 1.0
+agrifusion-2024102409,1.0,0,0.33,idx >= 0.84
+agrifusion-2024102410,0.0,0,0.62,idx >= 0.84
+agrifusion-2024102411,0.0,0,0.12,idx >= 0.84
+agrifusion-2024102412,0.0,0,0.06,idx >= 0.0
+agrifusion-2024102413,1.0,0,0.39,idx >= 0.0
+agrifusion-2024102414,1.0,0,0.56,idx >= 0.44
+agrifusion-2024102415,0.0,0,0.39,idx >= 0.44
+agrifusion-2024102416,0.0,0,0.32,idx >= -0.22
+agrifusion-2024102417,1.0,0,0.44,idx >= -0.22
+agrifusion-2024102507,1.0,0,0.11,idx > 1.0
+agrifusion-2024102508,1.0,0,0.18,idx > 1.0
+agrifusion-2024102509,1.0,0,0.38,idx >= 0.84
+agrifusion-2024102510,0.0,0,0.65,idx >= 0.84
+agrifusion-2024102511,1.0,0,0.12,idx >= 0.84
+agrifusion-2024102512,1.0,0,0.05,idx >= 0.0
+agrifusion-2024102513,1.0,0,0.42,idx >= 0.0
+agrifusion-2024102514,0.0,0,0.58,idx >= 0.44
+agrifusion-2024102515,0.0,0,0.37,idx >= 0.44
+agrifusion-2024102516,0.0,0,0.3,idx >= -0.22
+agrifusion-2024102517,1.0,0,0.47,idx >= -0.22
+agrifusion-2024102607,1.0,0,0.11,idx > 1.0
+agrifusion-2024102608,1.0,0,0.17,idx > 1.0
+agrifusion-2024102609,1.0,0,0.35,idx >= 0.84
+agrifusion-2024102610,1.0,0,0.61,idx >= 0.84
+agrifusion-2024102611,0.0,0,0.11,idx >= 0.84
+agrifusion-2024102612,0.0,0,0.05,idx >= 0.0
+agrifusion-2024102613,1.0,0,0.45,idx >= 0.0
+agrifusion-2024102614,1.0,0,0.6,idx >= 0.44
+agrifusion-2024102615,0.0,0,0.35,idx >= 0.44
+agrifusion-2024102616,0.0,0,0.29,idx >= -0.22
+agrifusion-2024102617,1.0,0,0.45,idx >= -0.22
+agrifusion-2024102707,1.0,0,0.05,idx > 1.0
+agrifusion-2024102708,1.0,0,0.08,idx > 1.0
+agrifusion-2024102709,1.0,0,0.16,idx >= 0.84
+agrifusion-2024102711,1.0,0,0.05,idx >= 0.84
+agrifusion-2024102712,1.0,0,0.02,idx >= 0.0
+agrifusion-2024102713,1.0,0,0.21,idx >= 0.0
+agrifusion-2024102714,1.0,0,0.31,idx >= 0.44
+agrifusion-2024102715,0.0,0,0.16,idx >= 0.44
+agrifusion-2024102716,1.0,0,0.13,idx >= -0.22
+agrifusion-2024102717,1.0,0,0.21,idx >= -0.22
+agrifusion-2024102807,1.0,0,0.05,idx > 1.5
+agrifusion-2024102808,1.0,0,0.07,idx > 1.5
+agrifusion-2024102809,1.0,0,0.15,idx >= 1.0
+agrifusion-2024102810,0.0,1,0.8,idx < 0.8 and h > 2 and irr == 1
+agrifusion-2024102811,0.0,0,0.05,idx >= 1.0
+agrifusion-2024102812,1.0,0,0.05,idx >= 1.0
+agrifusion-2024102814,0.0,1,0.7,idx < 0.5 and h > 1.5
+agrifusion-2024102815,0.0,1,0.85,idx < 0.2 and irr == 2 and h > 2.5
+agrifusion-2024102816,0.0,0,0.1,idx >= 0.5 and h < 1.5
+agrifusion-2024102817,0.0,1,0.7,idx < 0.0 and h > 2.5
+agrifusion-2024102907,1.0,0,0.09,idx > 1.5
+agrifusion-2024102908,1.0,0,0.14,idx > 1.5
+agrifusion-2024102909,1.0,0,0.3,idx >= 1.0
+agrifusion-2024102910,0.0,1,0.6,idx < 0.8 and h > 2
+agrifusion-2024102911,1.0,0,0.1,idx >= 1.0
+agrifusion-2024102912,0.0,0,0.09,idx >= 1.0
+agrifusion-2024102913,0.0,1,0.45,idx < 0.5 and h > 1.5
+agrifusion-2024102914,0.0,1,0.61,idx < 0.0 and h > 2.5
+agrifusion-2024102915,0.0,0,0.3,idx >= 0.5 and h < 1.5
+agrifusion-2024102916,0.0,1,0.33,idx < 0.0 and h > 2.5
+agrifusion-2024102917,0.0,1,0.48,idx < 0.0 and h > 2.5
+agrifusion-2024103007,1.0,0,0.09,idx > 1.5
+agrifusion-2024103008,1.0,0,0.14,idx > 1.5
+agrifusion-2024103009,1.0,0,0.29,idx >= 1.0
+agrifusion-2024103010,0.0,1,0.62,idx < 0.8 and h > 2
+agrifusion-2024103011,0.0,1,0.14,idx < 0.8 and h > 2
+agrifusion-2024103012,0.0,1,0.08,idx < 0.5 and h > 1.5
+agrifusion-2024103013,1.0,0,0.43,idx >= 1.0
+agrifusion-2024103014,0.0,1,0.58,idx < 0.5 and h > 1.5
+agrifusion-2024103015,0.0,1,0.29,idx < 0.0 and h > 2.5
+agrifusion-2024103016,0.0,1,0.32,idx < 0.0 and h > 2.5
+agrifusion-2024103017,0.0,1,0.46,idx < 0.0 and h > 2.5
+agrifusion-2024103107,0.0,0,0.08,idx > 1.5
+agrifusion-2024103108,0.0,0,0.13,idx > 1.5
+agrifusion-2024103109,0.0,0,0.27,idx >= 1.0
+agrifusion-2024103110,1.0,1,0.59,idx < 0.8 and h > 2 or irr == 1 and idx < 0.8 or rad > 3.0 and idx < 0.7 and h > 1.5 or dprobe < -0.15 and h > 1
+agrifusion-2024103111,0.0,0,0.13,idx >= 1.0
+agrifusion-2024103112,1.0,1,0.08,idx < 0.5 and h > 1.5 or rad > 3.0 and idx < 0.7 and h > 1.5 or dprobe < -0.15 and h > 1
+agrifusion-2024103113,0.0,0,0.42,idx >= 1.0
+agrifusion-2024103114,0.0,1,0.56,idx < 0.0 and h > 2.5 or rad > 3.0 and idx < 0.7 and h > 1.5 or dprobe < -0.15 and h > 1
+agrifusion-2024103115,0.0,0,0.32,idx >= 0.5 and h < 1.5 or irr == 2 and idx < 0.2 or dprobe < -0.15 and h > 1
+agrifusion-2024103116,0.0,1,0.35,idx < 0.0 and h > 2.5 or irr == 2 and idx < 0.2 or rad > 3.0 and idx < 0.7 and h > 1.5 or dprobe < -0.15 and h > 1
+agrifusion-2024103117,1.0,1,0.48,idx < 0.0 and h > 2.5 or irr == 2 and idx < 0.2 or rad > 3.0 and idx < 0.7 and h > 1.5 or dprobe < -0.15 and h > 1
+agrifusion-2024110107,1.0,0,0.08,idx > 1.5
+agrifusion-2024110108,1.0,0,0.12,idx > 1.5
+agrifusion-2024110109,1.0,0,0.26,idx >= 1.0
+agrifusion-2024110110,0.0,1,0.57,idx < 0.8 and h > 2
+agrifusion-2024110111,1.0,1,0.12,idx < 0.8 and h > 2
+agrifusion-2024110112,0.0,0,0.08,idx >= 1.0
+agrifusion-2024110113,0.0,0,0.4,idx >= 1.0
+agrifusion-2024110114,0.0,1,0.54,idx < 0.5 and h > 1.5
+agrifusion-2024110115,1.0,0,0.31,idx >= 0.5 and h < 1.5
+agrifusion-2024110116,0.0,1,0.37,idx < 0.0 and h > 2.5
+agrifusion-2024110117,0.0,1,0.5,idx < 0.0 and h > 2.5
+agrifusion-2024110207,1.0,0,0.08,idx > 1.5
+agrifusion-2024110208,1.0,0,0.12,idx > 1.5
+agrifusion-2024110209,1.0,0,0.25,idx >= 1.0
+agrifusion-2024110210,1.0,0,0.54,idx >= 1.0 or (idx >= 0.8 and irr == 2)
+agrifusion-2024110211,0.0,0,0.12,idx >= 1.0 or (idx >= 0.8 and irr == 2)
+agrifusion-2024110212,1.0,0,0.11,idx >= 1.0
+agrifusion-2024110213,1.0,0,0.38,idx >= 1.0
+agrifusion-2024110214,0.0,0,0.52,idx >= 0.5 and h < 1.5
+agrifusion-2024110215,0.0,0,0.3,idx >= 0.5 and h < 1.5
+agrifusion-2024110216,1.0,0,0.36,idx >= 0.5 and h < 1.5
+agrifusion-2024110217,1.0,0,0.48,idx >= 0.5 and h < 1.5
+agrifusion-2024110307,0.0,0,0.07,idx > 1.5
+agrifusion-2024110308,0.0,0,0.12,idx > 1.5
+agrifusion-2024110309,0.0,0,0.24,idx >= 1.0
+agrifusion-2024110310,0.0,0,0.52,idx >= 1.0
+agrifusion-2024110311,1.0,1,0.12,idx < 0.8 and h > 2
+agrifusion-2024110312,0.0,0,0.11,idx >= 1.0
+agrifusion-2024110313,0.0,0,0.41,idx >= 1.0
+agrifusion-2024110314,1.0,1,0.54,idx < 0.5 and h > 1.5
+agrifusion-2024110316,1.0,1,0.34,idx < 0.0 and h > 2.5
+agrifusion-2024110317,1.0,1,0.46,idx < 0.0 and h > 2.5
+agrifusion-2024110407,1.0,0,0.07,True
+agrifusion-2024110408,0.0,0,0.0,idx > 1.5
+agrifusion-2024110409,0.0,0,0.0,irr == 1 and idx > 1.0
+agrifusion-2024110410,1.0,1,1.0,idx < 0.5 and h > 3
+agrifusion-2024110411,1.0,1,1.0,idx < 0.5 and h > 3
+agrifusion-2024110412,1.0,1,1.0,idx < 0.5 and h > 3
+agrifusion-2024110413,0.0,0,0.0,irr == 2 and idx > 1.0
+agrifusion-2024110414,0.0,1,1.0,irr == 2 and idx < 0.5
+agrifusion-2024110415,1.0,1,1.0,irr == 2 and idx < 0.5
+agrifusion-2024110416,0.0,0,0.0,irr == 3 and idx > 0.5
+agrifusion-2024110417,1.0,1,1.0,idx < 0.0 and h > 2
+agrifusion-2024110507,0.0,0,0.07,idx > 1.5
+agrifusion-2024110508,0.0,0,0.14,idx > 1.5
+agrifusion-2024110509,1.0,1,0.3,idx < 0.5 and h > 3
+agrifusion-2024110510,1.0,1,0.56,idx < 0.5 and h > 3
+agrifusion-2024110511,1.0,1,0.14,idx < 0.5 and h > 3
+agrifusion-2024110512,1.0,1,0.1,idx < 0.5 and h > 3
+agrifusion-2024110513,0.0,0,0.38,irr == 2 and idx > 1.0
+agrifusion-2024110514,0.0,0,0.53,irr == 2 and idx > 1.0
+agrifusion-2024110515,0.0,0,0.31,irr == 2 and idx > 1.0
+agrifusion-2024110516,1.0,1,0.39,idx < 0.0 and h > 2
+agrifusion-2024110517,1.0,1,0.5,idx < 0.0 and h > 2
+agrifusion-2024110607,0.0,0,0.07,idx > 1.5
+agrifusion-2024110608,0.0,0,0.17,idx > 1.5
+agrifusion-2024110609,1.0,1,0.32,idx < 0.5 and h > 3
+agrifusion-2024110610,1.0,1,0.57,idx < 0.5 and h > 3
+agrifusion-2024110611,1.0,1,0.17,idx < 0.5 and h > 3
+agrifusion-2024110612,1.0,1,0.1,idx < 0.5 and h > 3
+agrifusion-2024110613,0.0,0,0.37,irr == 2 and idx > 1.0
+agrifusion-2024110614,0.0,1,0.52,irr == 2 and idx < 0.5
+agrifusion-2024110615,1.0,1,0.3,irr == 2 and idx < 0.5
+agrifusion-2024110616,0.0,1,0.38,idx < 0.0 and h > 2
+agrifusion-2024110617,0.0,1,0.52,idx < 0.0 and h > 2
+agrifusion-2024110707,0.0,0,0.06,hour < 9 and idx > 1.5
+agrifusion-2024110708,0.0,0,0.17,hour < 9 and idx > 1.5
+agrifusion-2024110709,0.0,1,0.31,hour >= 9 and hour <= 12 and idx < 0.5 and h > 3
+agrifusion-2024110710,1.0,1,0.59,hour >= 10 and hour <= 12 and idx < 0.5 and h > 3
+agrifusion-2024110711,0.0,1,0.2,hour >= 10 and hour <= 12 and rad > 0.5 and dprobe < -0.1
+agrifusion-2024110712,1.0,1,0.09,hour >= 10 and hour <= 12 and irr == 1 and idx < 0.8
+agrifusion-2024110713,0.0,0,0.35,hour >= 13 and hour <= 15 and irr == 2 and idx > 1.0
+agrifusion-2024110714,0.0,1,0.5,hour >= 13 and rad > 3.0 and dprobe < 0.0
+agrifusion-2024110715,0.0,1,0.29,hour >= 13 and hour <= 15 and irr == 2 and idx < 0.5
+agrifusion-2024110716,0.0,1,0.36,hour >= 16 and idx < 0.0 and h > 2
+agrifusion-2024110717,0.0,1,0.5,hour >= 16 and irr < 3 and idx < 0.0
+agrifusion-2024110807,0.0,0,0.06,idx > 1.5
+agrifusion-2024110808,0.0,0,0.19,idx > 1.5
+agrifusion-2024110809,0.0,1,0.33,idx < 0.5 and h > 3
+agrifusion-2024110810,0.0,1,0.6,rad > 0.5 and dprobe < -0.1
+agrifusion-2024110811,0.0,1,0.23,rad > 0.5 and dprobe < -0.1
+agrifusion-2024110812,0.0,1,0.12,rad > 0.5 and dprobe < -0.1
+agrifusion-2024110813,0.0,0,0.04,irr == 2 and idx > 1.0
+agrifusion-2024110814,0.0,0,0.04,irr == 2 and idx > 1.0
+agrifusion-2024110815,0.0,1,0.31,irr == 2 and idx < 0.5
+agrifusion-2024110816,0.0,1,0.38,idx < 0.0 and h > 2
+agrifusion-2024110817,0.0,1,0.52,idx < 0.0 and h > 2
+agrifusion-2024110907,0.0,0,0.06,idx > 1.5
+agrifusion-2024110908,0.0,0,0.19,idx > 1.5
+agrifusion-2024110909,0.0,1,0.35,idx < 0.5 and h > 3
+agrifusion-2024110910,1.0,1,0.61,(idx < 0.5 and h > 3) or (rad > 0.5 and dprobe < -0.1) or (irr == 1 and idx < 0.8)
+agrifusion-2024110911,1.0,1,0.25,(idx < 0.5 and h > 3) or (rad > 0.5 and dprobe < -0.1) or (irr == 1 and idx < 0.8)
+agrifusion-2024110912,1.0,1,0.15,(idx < 0.5 and h > 3) or (rad > 0.5 and dprobe < -0.1) or (irr == 1 and idx < 0.8)
+agrifusion-2024110913,1.0,0,0.39,(irr == 2 and idx > 1.0) or (irr == 2 and dprobe > 0.1)
+agrifusion-2024110914,1.0,0,0.53,(irr == 2 and idx > 1.0) or (irr == 2 and dprobe > 0.1)
+agrifusion-2024110915,1.0,0,0.3,(irr == 2 and idx > 1.0) or (irr == 2 and dprobe > 0.1)
+agrifusion-2024110916,0.0,0,0.37,irr == 3 and idx > 0.5
+agrifusion-2024110917,0.0,0,0.53,irr == 3 and idx > 0.5
+agrifusion-2024111007,0.0,0,0.06,idx > 1.5
+agrifusion-2024111008,0.0,0,0.18,idx > 1.5
+agrifusion-2024111009,0.0,1,0.34,idx < 0.5 and h > 3
+agrifusion-2024111010,0.0,1,0.62,rad > 0.5 and dprobe < -0.1
+agrifusion-2024111011,1.0,1,0.27,idx < 0.5 and h > 3
+agrifusion-2024111012,1.0,1,0.14,idx < 0.5 and h > 3
+agrifusion-2024111013,1.0,0,0.38,irr == 2 and idx > 1.0
+agrifusion-2024111014,0.0,1,0.51,irr == 2 and idx < 0.5
+agrifusion-2024111015,0.0,1,0.29,irr == 2 and idx < 0.5
+agrifusion-2024111016,0.0,1,0.39,idx < 0.0 and h > 2
+agrifusion-2024111017,0.0,1,0.54,irr < 3 and idx < 0.0
+agrifusion-2024111107,1.0,0,0.06,idx > 0.7
+agrifusion-2024111108,1.0,0,0.21,idx > 0.7
+agrifusion-2024111109,0.0,1,0.36,idx < 0.5
+agrifusion-2024111110,0.0,1,0.64,idx < 0.5
+agrifusion-2024111111,1.0,1,0.29,idx < 0.5
+agrifusion-2024111112,1.0,1,0.14,idx < 0.5
+agrifusion-2024111113,1.0,0,0.37,h < 1 and idx > 0.9
+agrifusion-2024111114,0.0,1,0.5,h >= 1 and idx < 0.6
+agrifusion-2024111115,0.0,1,0.31,h >= 1 and idx < 0.6
+agrifusion-2024111116,0.0,1,0.41,idx < 0.4
+agrifusion-2024111117,1.0,1,0.56,idx < 0.4
+agrifusion-2024111207,1.0,0,0.06,idx > 0.7
+agrifusion-2024111208,1.0,0,0.2,idx > 0.7
+agrifusion-2024111209,0.0,1,0.35,idx < 0.5
+agrifusion-2024111210,0.0,1,0.65,idx < 0.5
+agrifusion-2024111211,1.0,1,0.29,idx < 0.5
+agrifusion-2024111212,1.0,1,0.14,idx < 0.5
+agrifusion-2024111213,1.0,0,0.39,h < 1 and idx > 0.9
+agrifusion-2024111214,0.0,1,0.51,h >= 1 and idx < 0.6
+agrifusion-2024111215,1.0,1,0.33,h >= 1 and idx < 0.6
+agrifusion-2024111216,1.0,1,0.42,idx < 0.4
+agrifusion-2024111217,1.0,1,0.57,idx < 0.4
+agrifusion-2024111307,1.0,0,0.05,idx > 0.7
+agrifusion-2024111308,0.0,0,0.19,idx > 0.7
+agrifusion-2024111309,1.0,0,0.34,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111310,0.0,0,0.63,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111311,0.0,0,0.28,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111312,1.0,0,0.13,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111313,0.0,0,0.38,h < 1 and idx > 0.9
+agrifusion-2024111314,1.0,0,0.5,h >= 1 and idx >= 0.6 and dprobe >= -0.2
+agrifusion-2024111315,0.0,0,0.35,h >= 1 and idx >= 0.6 and dprobe >= -0.2
+agrifusion-2024111316,0.0,0,0.44,idx >= 0.4 and dprobe >= -0.25
+agrifusion-2024111317,0.0,0,0.58,idx >= 0.4 and dprobe >= -0.25
+agrifusion-2024111407,1.0,0,0.05,idx > 0.7
+agrifusion-2024111408,1.0,0,0.19,idx > 0.7
+agrifusion-2024111409,0.0,1,0.33,idx < 0.5
+agrifusion-2024111410,1.0,1,0.61,idx < 0.5
+agrifusion-2024111411,1.0,1,0.27,idx < 0.5
+agrifusion-2024111412,1.0,1,0.13,idx < 0.5
+agrifusion-2024111413,1.0,0,0.37,h < 1 and idx > 0.9
+agrifusion-2024111414,0.0,1,0.49,h >= 1 and idx < 0.6
+agrifusion-2024111415,0.0,1,0.37,h >= 1 and idx < 0.6
+agrifusion-2024111416,0.0,1,0.45,idx < 0.4
+agrifusion-2024111417,0.0,1,0.59,idx < 0.4
+agrifusion-2024111507,1.0,0,0.05,idx > 0.7
+agrifusion-2024111508,1.0,0,0.18,idx > 0.7
+agrifusion-2024111509,1.0,0,0.32,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111510,0.0,0,0.59,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111511,0.0,0,0.26,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111512,1.0,0,0.12,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111513,0.0,0,0.36,h < 1 and idx > 0.9
+agrifusion-2024111514,1.0,0,0.47,h >= 1 and idx >= 0.6 and dprobe >= -0.2
+agrifusion-2024111515,0.0,0,0.36,h >= 1 and idx >= 0.6 and dprobe >= -0.2
+agrifusion-2024111517,0.0,0,0.57,idx >= 0.4 and dprobe >= -0.25
+agrifusion-2024111607,1.0,0,0.05,idx > 0.7
+agrifusion-2024111608,1.0,0,0.21,idx > 0.7
+agrifusion-2024111609,1.0,0,0.34,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111611,0.0,0,0.26,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111612,0.0,0,0.12,idx >= 0.5 and dprobe >= -0.1
+agrifusion-2024111613,0.0,0,0.35,h < 1 and idx > 0.9
+agrifusion-2024111614,1.0,0,0.46,h >= 1 and idx >= 0.6 and dprobe >= -0.2
+agrifusion-2024111615,1.0,0,0.38,h >= 1 and idx >= 0.6 and dprobe >= -0.2
+agrifusion-2024111616,1.0,0,0.44,idx >= 0.4 and dprobe >= -0.25
+agrifusion-2024111617,1.0,0,0.59,idx >= 0.4 and dprobe >= -0.25
+agrifusion-2024111707,1.0,0,0.05,idx > 0.7
+agrifusion-2024111708,1.0,0,0.2,idx > 0.7
+agrifusion-2024111709,0.0,1,0.6,idx < 0.5
+agrifusion-2024111710,0.0,1,0.75,idx < 0.5
+agrifusion-2024111711,1.0,1,0.7,idx < 0.5
+agrifusion-2024111712,1.0,1,0.65,idx < 0.5
+agrifusion-2024111713,1.0,0,0.1,h < 1 and idx > 0.9
+agrifusion-2024111714,0.0,1,0.55,h >= 1 and idx < 0.6
+agrifusion-2024111715,0.0,1,0.6,h >= 1 and idx < 0.6
+agrifusion-2024111716,0.0,1,0.7,idx < 0.4
+agrifusion-2024111717,0.0,1,0.75,idx < 0.4
+agrifusion-2024111807,1.0,0,0.05,idx > 0.7
+agrifusion-2024111808,1.0,0,0.2,idx > 0.9
+agrifusion-2024111809,1.0,0,0.35,idx > 0.9
+agrifusion-2024111810,0.0,1,0.59,idx < 0.7 and h > 3
+agrifusion-2024111811,0.0,1,0.29,idx < 0.3 and h > 4
+agrifusion-2024111812,0.0,0,0.12,idx < 0.2 and h > 5
+agrifusion-2024111813,1.0,0,0.36,idx > 0.7 and irr == 2
+agrifusion-2024111814,0.0,0,0.47,idx > 0.9 and h < 2
+agrifusion-2024111815,0.0,1,0.38,idx < 0.6 and dprobe < -0.2
+agrifusion-2024111816,0.0,1,0.44,idx < 0.4 and h > 3
+agrifusion-2024111817,0.0,1,0.58,idx < 0.5
+agrifusion-2024111907,1.0,0,0.07,irr == 1 and idx > 0.7
+agrifusion-2024111908,1.0,0,0.21,hour < 10 and idx > 0.9
+agrifusion-2024111909,1.0,0,0.37,hour < 10 and idx > 0.9
+agrifusion-2024111910,0.0,1,0.6,hour >= 10 and hour < 12 and idx < 0.7 and h > 3
+agrifusion-2024111911,0.0,1,0.31,hour >= 10 and hour < 12 and idx < 0.7 and h > 3
+agrifusion-2024111913,1.0,0,0.35,irr == 2 and idx > 0.7
+agrifusion-2024111914,0.0,0,0.45,hour >= 13 and hour < 15 and idx > 0.9 and h < 2
+agrifusion-2024111915,1.0,1,0.37,hour >= 15 and idx < 0.6 and dprobe < -0.2
+agrifusion-2024111916,1.0,1,0.43,hour >= 16 and idx < 0.4 and h > 3
+agrifusion-2024111917,1.0,1,0.59,hour >= 17 and idx < 0.5

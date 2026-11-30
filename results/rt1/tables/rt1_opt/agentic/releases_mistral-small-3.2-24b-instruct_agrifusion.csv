@@ -1,0 +1,2 @@
+model,comp,day,status,version,calls,cost,policy
+mistral-small-3.2-24b-instruct,agrifusion,,n/a,0,1324,0.22356578500000002,

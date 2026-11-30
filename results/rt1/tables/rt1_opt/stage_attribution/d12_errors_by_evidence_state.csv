@@ -1,0 +1,7 @@
+comp,hours,share of hours,error: SYS agent (seed 1),share of its errors: SYS agent (seed 1),error: learned model,share of its errors: learned model,error: calibrated agent + model,share of its errors: calibrated agent + model
+trigger,both paths right,0.649,"0.062 [0.013, 0.120]",0.176,"0.110 [0.052, 0.179]",0.286,"0.123 [0.051, 0.207]",0.367
+trigger,paths in conflict,0.102,"0.435 [0.231, 0.630]",0.196,"0.348 [0.067, 0.733]",0.143,"0.217 [0.062, 0.375]",0.102
+trigger,both paths wrong,0.249,"0.571 [0.457, 0.694]",0.627,"0.571 [0.404, 0.732]",0.571,"0.464 [0.270, 0.660]",0.531
+agrifusion,both paths right,0.368,"0.057 [0.014, 0.113]",0.049,"0.414 [0.258, 0.584]",0.446,"0.571 [0.394, 0.738]",0.571
+agrifusion,paths in conflict,0.295,"0.357 [0.273, 0.429]",0.247,"0.446 [0.286, 0.600]",0.385,"0.429 [0.254, 0.603]",0.343
+agrifusion,both paths wrong,0.337,"0.891 [0.778, 0.969]",0.704,"0.172 [0.088, 0.271]",0.169,"0.094 [0.015, 0.206]",0.086

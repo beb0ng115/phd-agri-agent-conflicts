@@ -1,0 +1,12 @@
+row,decider,test,coverage,accuracy on covered,published,published what
+"accuracy, never ask",gradient boosting,0.6452,,,,
+"accuracy, never ask",logistic regression,0.5645,,,,
+"accuracy, never ask",k-NN k=4,0.5,,,,
+"accuracy, never ask",k-NN k=8,0.5161,,,,
+"accuracy, never ask","mean of GB, logistic, k-NN 8",0.5806,,,,
+"accuracy, never ask",null: majority class of training days,0.4194,,,,
+"accuracy, never ask",null: same direction as yesterday,0.4032,,,,
+"accuracy, never ask",null: opposite direction to yesterday,0.5806,,,,
+cost at d=0.2,"mean of GB, logistic, k-NN 8, ask below 0.8",0.2129,0.419,0.7692,0.1742,best published gate (MSP)
+cost at d=0.35,"mean of GB, logistic, k-NN 8, ask below 0.78",0.3145,0.516,0.7188,0.2565,published conflict gate
+cost at d=0.5,"k-NN k=8, ask below 0.38",0.4677,0.935,0.5345,0.3387,best published gate (Jousselme)

@@ -1,0 +1,7 @@
+model,n,error,AUROC,Brier,vs base
+"gradient boosting, base features",459,0.285,0.799,0.1987,"+0.000 [+0.000, +0.000]"
++ agent features (Mistral),459,0.29,0.803,0.195,"+0.004 [-0.025, +0.034]"
++ agent features (Qwen),459,0.279,0.798,0.1963,"-0.007 [-0.033, +0.021]"
++ random features (seed 1),459,0.261,0.812,0.1908,"-0.024 [-0.055, +0.009]"
++ random features (seed 2),459,0.294,0.786,0.2066,"+0.009 [-0.031, +0.049]"
++ random features (seed 3),459,0.298,0.791,0.2029,"+0.013 [-0.019, +0.043]"

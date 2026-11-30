@@ -1,0 +1,11 @@
+backlog,gate,settled,error there,SYS error there,flow (else SYS),vs SYS all hours
+Mistral solo planner,"G0 original gate (>=85%, >=5 hits)",0.29,0.148,0.296,0.281,"-0.044 [-0.071, -0.018]"
+Mistral solo planner,"PLACEBO: same gate, shuffled outcome labels",0.17,0.038,0.231,0.292,"-0.033 [-0.048, -0.017]"
+Mistral solo planner,G1 precision >= base rate + 0.10,0.21,0.143,0.265,0.298,"-0.026 [-0.049, -0.004]"
+Mistral solo planner,G2 Wilson lower bound > base rate,0.12,0.091,0.164,0.316,"-0.009 [-0.019, +0.002]"
+Mistral solo planner,"G3 original, criterion holds on <= 90% of past days",0.29,0.15,0.286,0.285,"-0.039 [-0.067, -0.013]"
+Qwen solo planner,"G0 original gate (>=85%, >=5 hits)",0.43,0.186,0.266,0.29,"-0.035 [-0.075, -0.002]"
+Qwen solo planner,"PLACEBO: same gate, shuffled outcome labels",0.23,0.144,0.317,0.285,"-0.039 [-0.061, -0.018]"
+Qwen solo planner,G1 precision >= base rate + 0.10,0.32,0.199,0.24,0.312,"-0.013 [-0.040, +0.013]"
+Qwen solo planner,G2 Wilson lower bound > base rate,0.15,0.224,0.224,0.325,"+0.000 [-0.015, +0.016]"
+Qwen solo planner,"G3 original, criterion holds on <= 90% of past days",0.42,0.188,0.26,0.294,"-0.031 [-0.068, +0.006]"

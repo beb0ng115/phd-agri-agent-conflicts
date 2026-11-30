@@ -1,0 +1,2 @@
+model,comp,day,status,version,calls,cost,policy
+mistral-small-3.2-24b-instruct,trigger,,n/a,0,1508,0.26169355499999997,

@@ -1,0 +1,31 @@
+comp,stream,detector,days,alarms
+agrifusion,probe index,CP,21,0
+agrifusion,probe index,FIXED,21,0
+agrifusion,probe index,ROLL,21,0
+agrifusion,hours since shot,CP,21,1
+agrifusion,hours since shot,FIXED,21,0
+agrifusion,hours since shot,ROLL,21,0
+agrifusion,drain,CP,21,0
+agrifusion,drain,FIXED,21,0
+agrifusion,drain,ROLL,21,1
+agrifusion,irrigation,CP,21,0
+agrifusion,irrigation,FIXED,21,0
+agrifusion,irrigation,ROLL,21,0
+agrifusion,advice rate,CP,21,0
+agrifusion,advice rate,FIXED,21,0
+agrifusion,advice rate,ROLL,21,0
+trigger,probe index,CP,24,0
+trigger,probe index,FIXED,24,0
+trigger,probe index,ROLL,24,0
+trigger,hours since shot,CP,24,0
+trigger,hours since shot,FIXED,24,0
+trigger,hours since shot,ROLL,24,1
+trigger,drain,CP,24,0
+trigger,drain,FIXED,24,0
+trigger,drain,ROLL,24,0
+trigger,irrigation,CP,24,0
+trigger,irrigation,FIXED,24,0
+trigger,irrigation,ROLL,24,0
+trigger,advice rate,CP,24,1
+trigger,advice rate,FIXED,24,5
+trigger,advice rate,ROLL,24,0

@@ -1,0 +1,8 @@
+system,error,LLM calls,USD
+rule: water-balance path,0.397,0.0,0.00000
+rule: probe path,0.383,0.0,0.00000
+learned model (gradient boosting),0.285,0.0,0.00000
+agent SYS on every hour,0.325,2.9,0.00137
+"orchestrator: model when confident, else SYS",0.277,0.66,0.00031
+"sprint flow: agent-written backlog, else SYS",0.281,2.14,0.00101
+"sprint flow: agent-written backlog, else model",0.279,0.09,0.00004

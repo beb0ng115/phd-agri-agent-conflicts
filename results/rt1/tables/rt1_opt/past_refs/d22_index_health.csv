@@ -1,0 +1,3 @@
+compartment,scored hours,index quantiles 1/25/50/75/99%,share |index| > 5,days with |index| > 5,development days among them,"span wet-dry, median per probe",share of hours with a span <= 0.2 on some probe,share with a span <= 0 on some probe,share with a missing reference
+agrifusion,426,"[-32501.47, 0.28, 0.7, 1.24, 29167.64]",0.096,4,1,"[1.56, 0.25, 0.1]",1.0,0.103,0.0
+trigger,504,"[-0.37, 0.15, 0.64, 0.94, 1.42]",0.0,0,0,"[0.75, 0.97, 0.65]",0.0,0.0,0.0

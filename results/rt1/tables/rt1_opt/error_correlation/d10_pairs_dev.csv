@@ -1,0 +1,22 @@
+A,B,P(B wrong | A wrong),B base error,P(both wrong),if independent
+mistral,qwen,0.831,0.359,0.29,0.125
+mistral,llama33,0.806,0.34,0.281,0.118
+mistral,gemma27,0.738,0.381,0.257,0.133
+mistral,gemini,0.75,0.346,0.261,0.121
+mistral,gpt41mini,0.781,0.336,0.272,0.117
+mistral,learned model,0.4,0.285,0.139,0.099
+qwen,llama33,0.8,0.34,0.288,0.122
+qwen,gemma27,0.715,0.381,0.257,0.137
+qwen,gemini,0.727,0.346,0.261,0.125
+qwen,gpt41mini,0.776,0.336,0.279,0.121
+qwen,learned model,0.364,0.285,0.131,0.103
+llama33,gemma27,0.756,0.381,0.257,0.13
+llama33,gemini,0.744,0.346,0.253,0.118
+llama33,gpt41mini,0.808,0.336,0.275,0.114
+llama33,learned model,0.397,0.285,0.135,0.097
+gemma27,gemini,0.611,0.346,0.233,0.132
+gemma27,gpt41mini,0.72,0.336,0.275,0.128
+gemma27,learned model,0.486,0.285,0.185,0.109
+gemini,gpt41mini,0.711,0.336,0.246,0.116
+gemini,learned model,0.421,0.285,0.146,0.099
+gpt41mini,learned model,0.455,0.285,0.153,0.096

@@ -1,0 +1,16 @@
+budget (missed dry share),decider,n,achieved missed dry,false water,says water,error
+0.05,calibrated agent + model tool,403,0.014,0.782,0.89,0.372
+0.05,calibrated model tool,403,0.023,0.83,0.91,0.4
+0.05,calibrated agent,403,0.051,0.755,0.86,0.38
+0.05,raw model tool,403,0.0,0.92,0.96,0.429
+0.05,raw agent (mean p_dry),403,0.033,0.814,0.9,0.397
+0.1,calibrated agent + model tool,403,0.037,0.66,0.82,0.328
+0.1,calibrated model tool,403,0.051,0.777,0.87,0.39
+0.1,calibrated agent,403,0.074,0.691,0.82,0.362
+0.1,raw model tool,403,0.06,0.755,0.85,0.385
+0.1,raw agent (mean p_dry),403,0.079,0.702,0.82,0.37
+0.2,calibrated agent + model tool,403,0.135,0.505,0.7,0.308
+0.2,calibrated model tool,403,0.121,0.564,0.73,0.328
+0.2,calibrated agent,403,0.126,0.606,0.75,0.35
+0.2,raw model tool,403,0.13,0.511,0.7,0.308
+0.2,raw agent (mean p_dry),403,0.13,0.585,0.74,0.342

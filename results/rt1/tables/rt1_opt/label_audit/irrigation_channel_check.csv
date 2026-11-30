@@ -1,0 +1,7 @@
+compartment,days,first day,last day,mean daily minutes,x 20 mL,paper mL per pot per day,ratio channel / paper,median step of the counter (min),rows with a step per day,"water_supply_interval_vip (median, min-max)","water_supply_interval_setpoint (median, min-max)"
+agrifusion,79,2024-09-03,2024-11-20,3.61,72.2,36.5,1.98,1.0,3.5,"1440, 4-1440","1440, 4-1440"
+ideas,71,2024-09-03,2024-11-12,5.28,105.6,65.8,1.61,1.0,4.0,"240, 80-1440","840, 80-1440"
+mugrow,70,2024-09-03,2024-11-11,4.19,83.7,50.2,1.67,1.0,3.6,"2880, 30-4320","2880, 30-4320"
+reference,74,2024-09-03,2024-11-15,4.72,94.3,55.2,1.71,1.0,4.4,"1440, 45-1440","1440, 80-1440"
+tomatonuts,80,2024-09-03,2024-11-21,7.54,150.8,73.6,2.05,1.0,6.7,"2000, 15-2000","2000, 15-2000"
+trigger,80,2024-09-03,2024-11-21,10.55,211.0,92.7,2.28,1.0,8.0,"1440, 0-1440","20, 0-1440"

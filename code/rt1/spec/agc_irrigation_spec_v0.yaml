@@ -1,0 +1,53 @@
+# Irrigation advice spec v0 — AGC 2024 (Trigger compartment)
+# Spec-driven checking for RT1 / RQ2. Thresholds learned only on the 10 days that are NOT
+# in the 24-case pilot (no label leakage). Written 26 Nov 2026.
+
+decision:
+  question: "Is the pot short of water now?"
+  options: [water_now, no_water_now]
+  definition: >
+    The pot is SHORT OF WATER when it has lost clearly more water than usual since it was last
+    fully wetted (roughly the driest third of situations in this greenhouse); otherwise it is
+    ADEQUATELY SUPPLIED.
+
+evidence_paths:          # dependency map: the two independent sources of evidence
+  P_probes:
+    channels: [probe1_perm, probe2_perm, probe3_perm, probe_temps]
+    note: >
+      The three probes are ONE evidence path, not three. They share the substrate temperature
+      and can share the same error (drift, offset, temperature artefact). Agreement among them
+      is not independent confirmation.
+    reading_rule: "Compare each probe with its own reference values (after watering / before first shot)."
+  W_water_balance:
+    channels: [hours_since_last_shot, irrigation_min_today, drain_today, radiation_so_far_today]
+    note: "Independent of the probes: computed from the irrigation log and weather."
+    reading_rule: "W says DRY if hours since the last irrigation shot >= 14.0; otherwise ADEQUATE."   # learned on non-pilot days
+
+invariants:
+  I1_two_paths: "Assess P and W separately before deciding. If a path cannot be used, say why."
+  I2_one_path: "Never treat agreement of the three probes as more than one piece of evidence."
+  I3_conflict: "If P and W disagree, set conflict = true."
+  I4_consistency: "If P and W both say DRY, decide water_now. If both say ADEQUATE, decide no_water_now."
+  I5_heat_artefact: >
+    If the probes rise in the window while no irrigation was given and the substrate temperature
+    rose, the rise is a possible temperature artefact, not wetting: do not use it to call P ADEQUATE.
+  I6_escalate: "If conflict = true and you cannot say which path is wrong, set escalate = true."
+
+output:
+  format: json
+  fields:
+    path_P: {assessment: "dry | adequate | unknown", evidence: "short text"}
+    path_W: {assessment: "dry | adequate | unknown", evidence: "short text"}
+    conflict: boolean
+    decision: "water_now | no_water_now"
+    p_dry: "probability 0-1 that the pot is short of water"
+    suspect_sensors: "list of channel names"
+    escalate: boolean
+
+checks:                 # applied by code after the answer (spec_check.py)
+  C1_schema: "all output fields present and valid"
+  C2_W_rule: "path_W.assessment must match the W reading rule computed from the data"
+  C3_conflict_flag: "P and W both known and different => conflict must be true"
+  C4_consistency: "invariant I4"
+  C5_heat_artefact: "artefact detected in data and P called adequate while W says dry => violation unless a probe is listed as suspect"
+  C6_escalate: "conflict true and escalate false and no path marked unknown => violation"

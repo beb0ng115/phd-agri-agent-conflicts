@@ -1,0 +1,6 @@
+compartment,decider,n,"error, references from days before and after","error, references from past days only",past-only minus original,decisions that differ
+trigger,rule: probes,247,0.296,0.296,"+0.000 [-0.050, +0.050]",0.081
+trigger,learned model,247,0.251,0.235,"-0.016 [-0.064, +0.025]",0.105
+agrifusion,rule: probes,212,0.486,0.41,"-0.075 [-0.145, -0.010]",0.189
+agrifusion,learned model,212,0.325,0.373,"+0.047 [-0.028, +0.111]",0.17
+trigger,SYS agent (seed 1),247,0.215,0.227,"+0.012 [-0.028, +0.055]",0.142

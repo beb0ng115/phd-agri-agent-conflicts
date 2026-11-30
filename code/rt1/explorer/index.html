@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RT1 – xem từng giờ quyết định</title>
+<style>
+  :root {
+    --ink:#1b2430; --mute:#5b6878; --faint:#8a94a3; --line:#dde2e8; --bg:#f4f6f8; --card:#ffffff; --head:#eceff3;
+    --ok:#0b6e69; --okbg:#e2f3f0; --bad:#b4391f; --badbg:#fbe7e1; --ask:#8a5a00; --askbg:#fdf1d3;
+    --accent:#1d5fa8; --accentbg:#e6f0fa; --scale:#fff4dc; --scaleline:#d9982b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e6eaef; --mute:#a3adba; --faint:#7d8795; --line:#333c47; --bg:#14181d; --card:#1c2128; --head:#232a33;
+      --ok:#5cc7bd; --okbg:#143330; --bad:#f08a70; --badbg:#3c1d16; --ask:#f0c060; --askbg:#3a2e12;
+      --accent:#7db4ee; --accentbg:#1a2c40; --scale:#3a2e12; --scaleline:#a07a2a; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:16px 24px 0; background:var(--card); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; }
+  h1 { font-size:20px; margin:0; letter-spacing:-.01em; }
+  .sub { color:var(--mute); font-size:13.5px; margin-top:2px; }
+  nav { display:flex; gap:4px; margin-top:12px; flex-wrap:wrap; }
+  nav button { font:inherit; font-weight:600; color:var(--mute); background:none; border:0; border-bottom:3px solid transparent; padding:8px 14px; cursor:pointer; }
+  nav button:hover { color:var(--ink); }
+  nav button.on { color:var(--accent); border-bottom-color:var(--accent); }
+  .tab { display:none; } .tab.on { display:block; }
+  .page { max-width:1320px; margin:0 auto; padding:20px 24px 70px; }
+  #tab-hours .page { max-width:1760px; }
+  h2 { font-size:19px; margin:0 0 6px; letter-spacing:-.01em; }
+  h3 { font-size:13px; margin:26px 0 8px; text-transform:uppercase; letter-spacing:.06em; color:var(--mute); }
+  p { margin:6px 0; }
+  .lead { color:var(--mute); max-width:900px; }
+  .note { font-size:13px; color:var(--mute); margin-top:6px; max-width:1000px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:12px; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:12px; }
+  .step b { display:block; margin-bottom:4px; }
+  .step .num { display:inline-block; width:24px; height:24px; line-height:24px; text-align:center; border-radius:50%; background:var(--accent); color:var(--card); font-weight:700; font-size:13px; margin-right:6px; }
+  .scroll { overflow:auto; border:1px solid var(--line); border-radius:10px; background:var(--card); }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  td, th { padding:5px 10px; border-bottom:1px solid var(--line); text-align:left; white-space:nowrap; }
+  tr:last-child td { border-bottom:0; }
+  thead th { background:var(--head); font-size:12.5px; color:var(--mute); vertical-align:bottom; position:sticky; top:0; z-index:1; }
+  thead th small { display:block; font-weight:400; color:var(--faint); }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  td.c, th.c { text-align:center; }
+  td.wrap { white-space:normal; min-width:220px; }
+  td.best { font-weight:700; color:var(--ok); }
+  td.r { background:var(--okbg); color:var(--ok); font-weight:600; } td.w { background:var(--badbg); color:var(--bad); font-weight:600; }
+  td.a { background:var(--askbg); color:var(--ask); font-weight:600; }
+  td.na { color:var(--faint); }
+  .tag { font-size:12px; padding:1px 8px; border-radius:10px; color:#fff; }
+  .tag.short { background:#b4391f; } .tag.fine { background:#0b6e69; }
+  #bar { display:flex; gap:14px; align-items:center; flex-wrap:wrap; margin-bottom:10px; }
+  select, input[type=range] { font:inherit; }
+  select { padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--ink); }
+  .key { font-size:12.5px; color:var(--mute); margin-left:auto; }
+  .key i { display:inline-block; width:13px; height:13px; border-radius:3px; vertical-align:-2px; margin:0 4px 0 12px; }
+  #tablewrap { max-height:46vh; min-height:240px; }
+  #grid thead th { cursor:pointer; user-select:none; }
+  #grid thead th.sorted { color:var(--accent); }
+  #grid tbody tr { cursor:pointer; }
+  #grid tbody tr:hover td { filter:brightness(.96); }
+  #grid tbody tr.on td { box-shadow:inset 0 2px 0 var(--accent), inset 0 -2px 0 var(--accent); }
+  #grid tbody tr.newday td { border-top:2px solid var(--faint); }
+  #detail { margin-top:18px; }
+  .truth { display:inline-block; padding:3px 12px; border-radius:14px; color:#fff; font-weight:600; }
+  .grid2 { display:grid; grid-template-columns:minmax(260px, 380px) 1fr; gap:18px; align-items:start; }
+  .dcard { border-left:5px solid var(--line); } .dcard.right { border-left-color:var(--ok); } .dcard.wrong { border-left-color:var(--bad); } .dcard.asked { border-left-color:var(--scaleline); }
+  .chead { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .chead .name { font-weight:700; font-size:16px; }
+  .pill { padding:2px 10px; border-radius:12px; font-size:13px; font-weight:600; border:1.5px solid; }
+  .pill.water { color:var(--accent); border-color:var(--accent); } .pill.no { color:var(--mute); border-color:var(--mute); } .pill.ask { color:var(--ask); border-color:var(--ask); }
+  .verdict { margin-left:auto; font-weight:700; } .verdict.r { color:var(--ok); } .verdict.w { color:var(--bad); } .verdict.a { color:var(--ask); }
+  .uses { font-size:12px; color:var(--mute); }
+  details { margin-top:8px; } summary { cursor:pointer; color:var(--accent); font-size:14px; }
+  pre, .blk { white-space:pre-wrap; word-break:break-word; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:9px 10px; font:12.5px/1.45 ui-monospace, Menlo, Consolas, monospace; margin:5px 0; overflow:auto; }
+  .blk.scale { background:var(--scale); border-color:var(--scaleline); }
+  .blk .lab { display:block; font:600 11.5px/1.2 -apple-system, "Segoe UI", sans-serif; color:var(--mute); margin-bottom:4px; text-transform:uppercase; letter-spacing:.03em; }
+  .legend { font-size:12.5px; color:var(--mute); }
+  .legend span { display:inline-block; width:14px; height:14px; vertical-align:-2px; border:1px solid var(--scaleline); background:var(--scale); margin-right:4px; }
+  .formula { font:13px/1.6 ui-monospace, Menlo, Consolas, monospace; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:8px 10px; margin:6px 0; overflow:auto; }
+  .sliders { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; margin:10px 0; }
+  .sliders label { display:block; font-weight:600; } .sliders input { width:100%; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:10px; margin-top:8px; }
+  .stat { background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:8px 12px; }
+  .stat b { display:block; font-size:22px; font-variant-numeric:tabular-nums; } .stat span { font-size:12.5px; color:var(--mute); }
+  .gloss { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:6px 22px; font-size:13.5px; }
+  .gloss b { color:var(--ink); }
+  svg text { font:11px -apple-system, "Segoe UI", sans-serif; fill:var(--mute); }
+  @media (max-width:900px) { .grid2 { grid-template-columns:1fr; } .key { margin-left:0; } .page { padding:16px 14px 60px; } header { padding:14px 14px 0; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>RT1 – xem từng giờ quyết định</h1>
+  <div class="sub">Trigger, AGC 2024 · 247 giờ trên 24 ngày phát triển · kết quả thăm dò · mọi con số trên trang được tính từ data.json</div>
+  <nav id="nav">
+    <button data-tab="hours" class="on">Từng giờ</button>
+    <button data-tab="ask">Hỏi người &amp; hiệu chỉnh</button>
+    <button data-tab="metrics">Độ đúng &amp; độ sai</button>
+    <button data-tab="tables">Các bảng thí nghiệm</button>
+  </nav>
+</header>
+
+<section class="tab on" id="tab-hours"><div class="page">
+  <div id="bar">
+    <select id="filter">
+      <option value="all">Tất cả các giờ</option>
+      <option value="split">Các cách cho kết luận khác nhau</option>
+      <option value="syswrong">Agent SYS sai</option>
+      <option value="sysvsknn">Agent SYS khác bỏ phiếu láng giềng</option>
+      <option value="allwrong">Cả bảy cách đều sai</option>
+      <option value="conflict">Hai đường bằng chứng mâu thuẫn</option>
+      <option value="asked">Giờ hệ hiệu chỉnh hỏi người</option>
+      <option value="short">Giờ thiếu nước thật</option>
+    </select>
+    <span id="count" class="note"></span>
+    <span class="key"><i style="background:var(--okbg);border:1px solid var(--ok)"></i>đúng<i style="background:var(--badbg);border:1px solid var(--bad)"></i>sai<i style="background:var(--askbg);border:1px solid var(--ask)"></i>hỏi người · chữ trong ô là điều cách đó nói</span>
+  </div>
+  <div class="scroll" id="tablewrap"><table id="grid"><thead></thead><tbody></tbody></table></div>
+  <div class="note">Bấm một dòng để xem chi tiết bên dưới; bấm tiêu đề cột để sắp xếp; phím ↑ ↓ để chuyển giờ.</div>
+  <div id="detail"></div>
+</div></section>
+
+<section class="tab" id="tab-ask"><div class="page" id="askpage"></div></section>
+<section class="tab" id="tab-metrics"><div class="page" id="metricspage"></div></section>
+<section class="tab" id="tab-tables"><div class="page" id="tablespage"></div></section>
+
+<script src="data.js"></script>
+<script>
+"use strict";
+const DATA = window.RT1_DATA, HOURS = DATA.hours;
+const METHODS = [
+  { key: "null_hour", name: "1. Mốc: đoán theo giờ", short: "1 Mốc theo giờ", uses: "kết quả cân", score: h => h.deciders.null_hour.share_short_at_this_hour },
+  { key: "rule_learned", name: "2. Luật đầu dò, ngưỡng học", short: "2 Luật, ngưỡng học", uses: "cảm biến + kết quả cân", score: h => -h.features.idx },
+  { key: "rule_half", name: "3. Luật “chỉ số < 0.5”", short: "3 Luật < 0.5", uses: "cảm biến", score: h => -h.features.idx },
+  { key: "agent_no_scale", name: "4. Agent LLM, không dùng cân", short: "4 Agent, không cân", uses: "cảm biến + LLM", score: h => meanP(h.deciders.agent_no_scale) },
+  { key: "knn4", name: "5. Bỏ phiếu 4 láng giềng", short: "5 Láng giềng", uses: "cảm biến + kết quả cân", score: h => h.deciders.knn4.share_short },
+  { key: "model", name: "6. Mô hình học máy", short: "6 Mô hình", uses: "cảm biến + kết quả cân", score: h => h.deciders.model.p_short },
+  { key: "agent_sys", name: "7. Agent SYS đầy đủ", short: "7 Agent SYS", uses: "cảm biến + kết quả cân + LLM", score: h => meanP(h.deciders.agent_sys) },
+];
+function meanP(d) { const ps = d.calls.filter(c => c.part !== "primary" || !d.calls.some(x => x.part === "revise")).map(c => c.p_dry).filter(v => v != null); return ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : 0.5; }
+const el = (tag, attrs, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else e.setAttribute(k, v); }
+  for (const k of kids) if (k != null) e.append(k);
+  return e;
+};
+const right = (h, key) => h.deciders[key].water === h.short;
+const nRight = h => METHODS.filter(m => right(h, m.key)).length;
+const say = w => (w ? "Tưới" : "Chưa tưới");
+const pct = (x, d = 1) => (x == null || isNaN(x) ? "–" : (100 * x).toFixed(d) + "%");
+const num = (x, d = 3) => (x == null || isNaN(x) ? "–" : x.toFixed(d));
+const mean = a => (a.length ? a.reduce((s, v) => s + v, 0) / a.length : NaN);
+HOURS.forEach((h, i) => { h.order = i; });
+const D0 = 0.2;                                           // price of a question used in the per-hour view
+const asked = (h, d = D0) => h.ask && Math.abs(h.ask.p_cal - 0.5) < h.ask.band[String(d)];
+const calWater = h => h.ask.p_cal >= 0.5;
+
+function simpleTable(cols, rows, opts = {}) {
+  const t = el("table"), th = el("tr");
+  cols.forEach(c => th.append(el("th", { class: c.cls || "", title: c.title || "" }, c.label, c.sub ? el("small", { text: c.sub }) : null)));
+  t.append(el("thead", {}, th));
+  const tb = el("tbody");
+  rows.forEach(r => { const tr = el("tr"); cols.forEach(c => { const v = c.get(r); tr.append(v instanceof Node ? v : el("td", { class: (c.cls || "") + (c.mark && c.mark(r) ? " " + c.mark(r) : ""), text: v })); }); tb.append(tr); });
+  t.append(tb);
+  return el("div", { class: "scroll", style: opts.maxh ? "max-height:" + opts.maxh : "" }, t);
+}
+
+/* ------------------------------------------------------------------ tab 1: hours */
+const FILTERS = {
+  all: () => true,
+  split: h => new Set(METHODS.map(m => h.deciders[m.key].water)).size > 1,
+  syswrong: h => !right(h, "agent_sys"),
+  sysvsknn: h => h.deciders.agent_sys.water !== h.deciders.knn4.water,
+  allwrong: h => METHODS.every(m => !right(h, m.key)),
+  conflict: h => h.paths.probe_says_short !== h.paths.gap_says_short,
+  asked: h => asked(h),
+  short: h => h.short,
+};
+const COLS = [
+  { id: "when", label: "Ngày", val: h => h.order, cell: h => el("td", { text: h.day }) },
+  { id: "hour", label: "Giờ", num: 1, val: h => h.hour, cell: h => el("td", { class: "n", text: h.hour + "h" }) },
+  { id: "truth", label: "Cân nói", val: h => +h.short, cell: h => el("td", {}, el("span", { class: "tag " + (h.short ? "short" : "fine"), text: h.short ? "thiếu nước" : "đủ nước" })) },
+  { id: "def", label: "Hụt (g)", num: 1, val: h => h.deficit_g, cell: h => el("td", { class: "n", text: h.deficit_g.toFixed(0) }) },
+  { id: "idx", label: "Chỉ số đầu dò", num: 1, val: h => h.features.idx, cell: h => el("td", { class: "n", text: h.features.idx.toFixed(2) }) },
+  { id: "gap", label: "Giờ từ lần tưới", num: 1, val: h => h.features.h, cell: h => el("td", { class: "n", text: h.features.h.toFixed(1) }) },
+  { id: "paths", label: "Hai đường", val: h => +(h.paths.probe_says_short !== h.paths.gap_says_short), cell: h => el("td", { text: h.paths.probe_says_short !== h.paths.gap_says_short ? "mâu thuẫn" : "đồng thuận" }) },
+  ...METHODS.map(m => ({ id: m.key, label: m.short, method: m, val: h => +right(h, m.key),
+    cell: h => el("td", { class: "c " + (right(h, m.key) ? "r" : "w"), text: h.deciders[m.key].water ? "Tưới" : "Chưa" }) })),
+  { id: "nright", label: "Số cách đúng", num: 1, val: nRight, cell: h => el("td", { class: "n", text: nRight(h) + "/7" }) },
+  { id: "pcal", label: "p hiệu chỉnh", num: 1, title: "Xác suất thiếu nước sau hiệu chỉnh (thẻ Hỏi người & hiệu chỉnh)", val: h => (h.ask ? h.ask.p_cal : -1),
+    cell: h => el("td", { class: "n" + (h.ask ? "" : " na"), text: h.ask ? h.ask.p_cal.toFixed(2) : "–" }) },
+  { id: "askcol", label: "Hệ hiệu chỉnh", title: "Hỏi người, hay tự quyết, với giá một câu hỏi d = 0.2", val: h => (h.ask ? (asked(h) ? 2 : +(calWater(h) === h.short)) : -1),
+    cell: h => !h.ask ? el("td", { class: "c na", text: "chưa có" }) : asked(h) ? el("td", { class: "c a", text: "Hỏi người" })
+      : el("td", { class: "c " + (calWater(h) === h.short ? "r" : "w"), text: calWater(h) ? "Tưới" : "Chưa" }) },
+];
+let shown = [], current = null, sort = { id: "when", dir: 1 };
+
+function renderTable() {
+  const tr = el("tr");
+  for (const c of COLS) {
+    const th = el("th", { class: (c.num ? "n " : c.method || c.id === "askcol" ? "c " : "") + (sort.id === c.id ? "sorted" : ""), title: c.method ? c.method.name + " · dùng: " + c.method.uses : c.title || "" },
+      c.label + (sort.id === c.id ? (sort.dir > 0 ? " ▲" : " ▼") : ""));
+    if (c.method) th.append(el("small", { text: pct(mean(HOURS.map(h => +right(h, c.id)))) + " đúng" }));
+    th.addEventListener("click", () => { sort = { id: c.id, dir: sort.id === c.id ? -sort.dir : 1 }; renderTable(); });
+    tr.append(th);
+  }
+  document.querySelector("#grid thead").replaceChildren(tr);
+  const f = FILTERS[document.getElementById("filter").value], col = COLS.find(c => c.id === sort.id);
+  shown = HOURS.filter(f).sort((a, b) => sort.dir * (col.val(a) - col.val(b)) || a.order - b.order);
+  const body = document.querySelector("#grid tbody");
+  body.replaceChildren();
+  let day = null;
+  for (const h of shown) {
+    const r = el("tr", { "data-pid": h.pid });
+    if (sort.id === "when" && day !== null && h.day !== day) r.className = "newday";
+    day = h.day;
+    for (const c of COLS) r.append(c.cell(h));
+    r.addEventListener("click", () => show(h.pid, false));
+    body.append(r);
+  }
+  document.getElementById("count").textContent = shown.length + " / " + HOURS.length + " giờ";
+  if (shown.length) show((shown.find(h => h.pid === current) || shown[0]).pid, true);
+  else document.getElementById("detail").replaceChildren(el("p", { text: "Không có giờ nào khớp bộ lọc." }));
+}
+
+function probeChart(w) {
+  const W = 560, H = 74, pad = 66, RM = 100, NS = "http://www.w3.org/2000/svg", wrap = el("div");
+  ["p1", "p2", "p3"].forEach((p, i) => {
+    const ys = w[p], lo = Math.min(...ys, w.dry[i]) - 0.15, hi = Math.max(...ys, w.wet[i]) + 0.15;
+    const X = k => pad + (W - pad - RM) * k / Math.max(ys.length - 1, 1), Y = v => H - 8 - (H - 16) * (v - lo) / (hi - lo);
+    const s = document.createElementNS(NS, "svg");
+    s.setAttribute("viewBox", `0 0 ${W} ${H}`); s.setAttribute("width", "100%"); s.style.maxWidth = W + "px"; s.style.display = "block";
+    const add = (tag, a, txt) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(a)) n.setAttribute(k, v); if (txt) n.textContent = txt; s.append(n); };
+    [["wet", "#1d5fa8", "mức ướt"], ["dry", "#b4391f", "mức khô"]].forEach(([k, col, lab]) => {
+      add("line", { x1: pad, x2: W - RM, y1: Y(w[k][i]), y2: Y(w[k][i]), stroke: col, "stroke-dasharray": "5 4", "stroke-width": 1.2 });
+      add("text", { x: W - RM + 5, y: Y(w[k][i]) + 4 }, lab + " " + w[k][i]);
+    });
+    add("polyline", { points: ys.map((v, k) => X(k) + "," + Y(v)).join(" "), fill: "none", stroke: "currentColor", "stroke-width": 2 });
+    ys.forEach((v, k) => add("circle", { cx: X(k), cy: Y(v), r: 2.6, fill: "currentColor" }));
+    add("text", { x: 0, y: H / 2 + 2, "font-weight": 600 }, "Đầu dò " + (i + 1));
+    if (i === 2) w.t.forEach((t, k) => add("text", { x: X(k) - 13, y: H }, t));
+    wrap.append(s);
+  });
+  return wrap;
+}
+
+// number line 0..1 with the ask band shaded and a marker at p
+function bandLine(p, band, extra, W = 560) {
+  const H = 58, L = 14, R = 14, NS = "http://www.w3.org/2000/svg", X = v => L + (W - L - R) * v;
+  const s = document.createElementNS(NS, "svg");
+  s.setAttribute("viewBox", `0 0 ${W} ${H}`); s.setAttribute("width", "100%"); s.style.maxWidth = W + "px"; s.style.display = "block"; s.style.margin = "8px 0";
+  const add = (tag, a, txt) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(a)) n.setAttribute(k, v); if (txt) n.textContent = txt; s.append(n); return n; };
+  add("rect", { x: X(0), y: 20, width: X(1) - X(0), height: 14, rx: 3, fill: "var(--head)" });
+  if (band > 0) add("rect", { x: X(0.5 - band), y: 20, width: X(0.5 + band) - X(0.5 - band), height: 14, fill: "var(--askbg)", stroke: "var(--scaleline)" });
+  add("line", { x1: X(0.5), x2: X(0.5), y1: 16, y2: 38, stroke: "var(--faint)", "stroke-dasharray": "3 3" });
+  [0, 0.25, 0.5, 0.75, 1].forEach(v => add("text", { x: X(v), y: 52, "text-anchor": "middle" }, v.toFixed(2)));
+  add("text", { x: X(0.02), y: 12 }, "← chắc là đủ nước");
+  add("text", { x: X(0.98), y: 12, "text-anchor": "end" }, "chắc là thiếu nước →");
+  if (band > 0) add("text", { x: X(0.5), y: 12, "text-anchor": "middle", fill: "var(--ask)" }, "vùng hỏi người");
+  (extra || []).forEach((e, i) => add("circle", { cx: X(e.p), cy: 22 + (i % 5) * 2.5, r: 2.6, fill: e.col, opacity: .7 }));
+  if (p != null) { add("line", { x1: X(p), x2: X(p), y1: 15, y2: 39, stroke: "var(--accent)", "stroke-width": 3 }); add("circle", { cx: X(p), cy: 27, r: 5, fill: "var(--accent)" }); }
+  return s;
+}
+
+function promptBlocks(user) {
+  const box = el("div");
+  const names = [
+    [/^Context:/, "Bối cảnh", false], [/^Definition/, "Định nghĩa “thiếu nước”", false], [/^Time:/, "Thời điểm", false],
+    [/^Reference values/, "Tham chiếu khô / ướt của đầu dò", false], [/^Substrate probes/, "Bảng đầu dò 3 giờ", false],
+    [/^Irrigation and climate/, "Bảng tưới và khí hậu", false], [/^Hours since last/, "Từ lần tưới cuối", false],
+    [/^Tool results/, "Kết luận của hai luật (ngưỡng học từ cân)", true], [/^Input checks/, "Kiểm tra đầu vào bằng code", false],
+    [/^Similar past cases/, "Bộ nhớ: ca cũ giống nhất kèm kết quả cân", true], [/^Decide:/, "Câu hỏi", false],
+  ];
+  for (const part of user.split(/\n\n+/)) {
+    if (!part.trim()) continue;
+    const hit = names.find(([re]) => re.test(part));
+    box.append(el("div", { class: "blk" + (hit && hit[2] ? " scale" : "") }, el("span", { class: "lab", text: hit ? hit[1] : "Khác" }), part));
+  }
+  return box;
+}
+
+function agentBody(d, body) {
+  const partName = { primary: "agent chính", revise: "agent chính, sửa lại", ladder0: "thang 1", ladder1: "thang 2" };
+  body.append(simpleTable([
+    { label: "Lần gọi", get: c => partName[c.part] || c.part }, { label: "Mô hình", get: c => c.who },
+    { label: "Quyết định", get: c => (c.water == null ? "không đọc được" : say(c.water)) }, { label: "Xác suất thiếu nước tự nói", cls: "n", get: c => (c.p_dry == null ? "–" : c.p_dry.toFixed(2)) }], d.calls));
+  body.append(el("p", { text: (d.no_valid_reply ? "Không có câu trả lời hợp lệ nào; tính là “chưa tưới”. " : "Lấy đa số các phiếu. ") + "Kết luận cuối khi chạy lại với hai seed khác: " + d.other_seeds.map(say).join(", ") + "." }));
+  if (d.user) {
+    body.append(el("details", {}, el("summary", { text: "Prompt hệ thống (giống nhau cho mọi giờ)" }), el("pre", { text: d.system })));
+    body.append(el("details", {}, el("summary", { text: "Prompt của giờ này, chia theo khối" }), el("div", { class: "legend" }, el("span"), "khối lấy thông tin từ kết quả cân của các ngày trước"), promptBlocks(d.user)));
+    for (const c of d.calls) if (c.reply) body.append(el("details", {}, el("summary", { text: "Câu trả lời của " + c.who + " (" + (partName[c.part] || c.part) + ")" }), el("pre", { text: c.reply })));
+  }
+}
+
+function explain(h, m, body) {
+  const d = h.deciders[m.key], f = h.features;
+  if (m.key === "null_hour") body.append(el("p", { text: `Không nhìn cảm biến. Trong ${d.n_past} lần ${h.hour}h của các ngày trước, ${pct(d.share_short_at_this_hour)} là thiếu nước; ${d.share_short_at_this_hour >= 0.5 ? "từ 50% trở lên" : "dưới 50%"} nên nói “${say(d.water).toLowerCase()}”.` }));
+  if (m.key === "rule_learned") body.append(el("p", { text: `Chỉ số đầu dò ${f.idx}. Ngưỡng học từ kết quả cân của ${h.past_days} ngày trước là ${d.threshold}. ${f.idx} ${f.idx < d.threshold ? "<" : "≥"} ${d.threshold}.` }));
+  if (m.key === "rule_half") body.append(el("p", { text: `Chỉ số đầu dò ${f.idx}, ngưỡng cố định 0.5 (giữa mức khô và mức ướt). ${f.idx} ${f.idx < 0.5 ? "<" : "≥"} 0.5. Không dùng kết quả cân nào.` }));
+  if (m.key === "model") body.append(el("p", { text: `Gradient boosting học trên ${h.past_hours} giờ quá khứ (7 đặc trưng + kết quả cân), cho xác suất thiếu nước ${d.p_short}. Ngưỡng 0.5.` }));
+  if (m.key === "knn4") {
+    body.append(el("p", { text: `Bốn giờ quá khứ có số đo giống nhất: ${pct(d.share_short)} trong đó là thiếu nước (hoà thì nói “tưới”). Bảng dưới là 8 giờ gần nhất; bốn dòng đầu được tính phiếu.` }));
+    body.append(simpleTable([{ label: "#", get: n => d.neighbours.indexOf(n) + 1 }, { label: "Giờ quá khứ", get: n => n.when }, { label: "Chỉ số đầu dò", cls: "n", get: n => n.idx },
+      { label: "Giờ từ lần tưới", cls: "n", get: n => n.h }, { label: "Cân nói", get: n => (n.short ? "thiếu nước" : "đủ nước") }], d.neighbours));
+  }
+  if (m.key === "agent_no_scale" || m.key === "agent_sys") agentBody(d, body);
+}
+
+function askCard(h) {
+  const a = h.ask;
+  if (!a) return el("div", { class: "card dcard" }, el("div", { class: "chead" }, el("span", { class: "name", text: "8. Lớp hiệu chỉnh + hỏi người" })),
+    el("p", { class: "note", text: "Chưa có ở giờ này: lớp hiệu chỉnh cần ít nhất 4 ngày đã có kết quả của agent và của cân." }));
+  const band = a.band[String(D0)], isAsk = asked(h), w = calWater(h), ok = w === h.short, z = a.intercept + ["a_p0", "a_pmean", "a_vote", "p_gb"].reduce((s, k, i) => s + a.coef[i] * a.inputs[k], 0);
+  const body = el("div");
+  body.append(el("p", { text: "Bốn con số đi vào, một xác suất đi ra. Hệ số được học lại mỗi sáng từ " + a.history_days + " ngày trước (kết quả của agent so với cân)." }));
+  body.append(simpleTable([{ label: "Đầu vào", get: r => r[0] }, { label: "Giá trị giờ này", cls: "n", get: r => r[1].toFixed(2) }, { label: "Hệ số hôm nay", cls: "n", get: r => (r[2] >= 0 ? "+" : "") + r[2].toFixed(2) }], [
+    ["Xác suất thiếu nước agent chính tự nói", a.inputs.a_p0, a.coef[0]], ["Xác suất trung bình của các mô hình được gọi", a.inputs.a_pmean, a.coef[1]],
+    ["Tỉ lệ phiếu “tưới” của các mô hình", a.inputs.a_vote, a.coef[2]], ["Xác suất của mô hình học máy", a.inputs.p_gb, a.coef[3]]]));
+  body.append(el("div", { class: "formula", text: `z = ${a.intercept.toFixed(2)} + Σ hệ số × giá trị = ${z.toFixed(2)}   →   p = 1 / (1 + e^(−z)) = ${a.p_cal.toFixed(2)}` }));
+  body.append(bandLine(a.p_cal, band));
+  body.append(el("p", { text: `Hôm nay vùng hỏi là 0.5 ± ${band.toFixed(2)} (độ rộng cho chi phí thấp nhất trên các ngày trước, với giá một câu hỏi d = ${D0}). p = ${a.p_cal.toFixed(2)} ` +
+    (isAsk ? "nằm trong vùng → hỏi người. Chi phí của giờ này: " + D0 + "." : `nằm ngoài vùng → hệ tự quyết “${say(w).toLowerCase()}” và ${ok ? "đúng (chi phí 0)" : "sai (chi phí 1)"}.`) }));
+  body.append(el("p", { class: "note", text: `Lớp này được tính trên bản chạy gốc của SYS (chỉ số đầu dò cũ), nên agent ở đây nói “${say(a.agent_water).toLowerCase()}”, có thể khác thẻ 7 ở một số giờ. Với d = 0.35, vùng hỏi hôm nay là ± ${a.band["0.35"].toFixed(2)}.` }));
+  return el("div", { class: "card dcard " + (isAsk ? "asked" : ok ? "right" : "wrong") },
+    el("div", { class: "chead" }, el("span", { class: "name", text: "8. Lớp hiệu chỉnh + hỏi người" }),
+      el("span", { class: "pill " + (isAsk ? "ask" : w ? "water" : "no"), text: isAsk ? "Hỏi người" : say(w) }), el("span", { class: "uses", text: "dùng: kết quả agent + mô hình + kết quả cân" }),
+      el("span", { class: "verdict " + (isAsk ? "a" : ok ? "r" : "w"), text: isAsk ? "? hỏi" : ok ? "✓ đúng" : "✗ sai" })), body);
+}
+
+function show(pid, quiet) {
+  current = pid;
+  const h = HOURS.find(x => x.pid === pid), box = document.getElementById("detail");
+  document.querySelectorAll("#grid tbody tr").forEach(n => n.classList.toggle("on", n.dataset.pid === pid));
+  const sel = document.querySelector("#grid tbody tr.on"); if (sel && !quiet) sel.scrollIntoView({ block: "nearest" });
+  const kids = [el("h2", { text: `${h.hour}:00 ngày ${h.day}` }),
+    el("p", {}, el("span", { class: "truth", style: "background:" + (h.short ? "#b4391f" : "#0b6e69"), text: "Cân nói: " + (h.short ? "THIẾU NƯỚC" : "ĐỦ NƯỚC") }),
+      ` chậu hụt ${h.deficit_g} g so với đỉnh trọng lượng 24 giờ (ngưỡng ${h.tau_g} g). Hệ có ${h.past_days} ngày quá khứ (${h.past_hours} giờ đã cân). ${nRight(h)}/7 cách đúng.`),
+    el("h3", { text: "Số đo của giờ này" })];
+  const rows = Object.entries(h.features).map(([k, v]) => [DATA.feature_names[k], v]);
+  rows.push(["Đường đầu dò (ngưỡng " + h.paths.probe_threshold + ")", h.paths.probe_says_short ? "thiếu nước" : "đủ nước"], ["Đường cân bằng nước (ngưỡng " + h.paths.gap_threshold_h + " giờ)", h.paths.gap_says_short ? "thiếu nước" : "đủ nước"]);
+  kids.push(el("div", { class: "grid2" }, simpleTable([{ label: "Đại lượng", get: r => r[0] }, { label: "Giá trị", cls: "n", get: r => r[1] }], rows),
+    el("div", { class: "card" }, probeChart(h.window), el("div", { class: "legend", text: "Ba đầu dò trong 3 giờ gần nhất (trung bình 30 phút), so với mức khô và mức ướt tham chiếu của chính nó." }))));
+  kids.push(el("h3", { text: "Bảy cách ra quyết định" }));
+  for (const m of METHODS) {
+    const d = h.deciders[m.key], ok = right(h, m.key), body = el("div");
+    explain(h, m, body);
+    kids.push(el("div", { class: "card dcard " + (ok ? "right" : "wrong") }, el("div", { class: "chead" }, el("span", { class: "name", text: m.name }),
+      el("span", { class: "pill " + (d.water ? "water" : "no"), text: say(d.water) }), el("span", { class: "uses", text: "dùng: " + m.uses }), el("span", { class: "verdict " + (ok ? "r" : "w"), text: ok ? "✓ đúng" : "✗ sai" })), body));
+  }
+  kids.push(el("h3", { text: "Lớp nằm trên agent: khi nào thì hỏi người" }), askCard(h));
+  kids.push(el("h3", { text: "JSON gốc của giờ này" }), el("details", {}, el("summary", { text: "Mở bản ghi trong data.json (đúng thứ trang này đang đọc)" }), el("pre", { text: JSON.stringify(h, null, 1) })));
+  box.replaceChildren(...kids);
+}
+
+/* ------------------------------------------------------------------ tab 2: asking a person and calibration */
+const AH = HOURS.filter(h => h.ask);
+function policy(name, askFn, decFn, d) {
+  const a = AH.map(askFn), e = AH.map((h, i) => (a[i] ? null : +(decFn(h) !== h.short))), dec = e.filter(v => v != null);
+  const cost = mean(AH.map((h, i) => (a[i] ? d : e[i])));
+  const missed = mean(AH.map((h, i) => +(!a[i] && h.short && !decFn(h)))), fw = mean(AH.map((h, i) => +(!a[i] && !h.short && decFn(h))));
+  return { name, asks: mean(a.map(Number)), errDecided: mean(dec), errAll: mean(AH.map((h, i) => (a[i] ? 0 : e[i]))), missed, fw, cost };
+}
+function capped(askFn, cap) {                              // at most `cap` questions per day, first come first served
+  const used = {}, out = new Map();
+  [...AH].sort((a, b) => a.order - b.order).forEach(h => { const want = askFn(h); used[h.day] = used[h.day] || 0; const ok = want && used[h.day] < cap; if (ok) used[h.day]++; out.set(h.pid, ok); });
+  return h => out.get(h.pid);
+}
+function policies(d) {
+  const band = h => Math.abs(h.ask.p_cal - 0.5) < h.ask.band[String(d)], code = h => h.ask.paths_conflict || h.ask.agent_water !== h.ask.model_water, ag = h => h.ask.agent_water;
+  return [
+    policy("Agent SYS, không bao giờ hỏi", () => false, ag, d),
+    policy("Mô hình học máy, không bao giờ hỏi", () => false, h => h.ask.model_water, d),
+    policy("Hệ hiệu chỉnh, không bao giờ hỏi", () => false, calWater, d),
+    policy("Quy tắc code: hỏi khi hai đường mâu thuẫn hoặc agent khác mô hình", code, ag, d),
+    policy("Quy tắc code, tối đa 2 câu hỏi mỗi ngày", capped(code, 2), ag, d),
+    policy("Hệ hiệu chỉnh + vùng hỏi học online", band, calWater, d),
+    policy("Hệ hiệu chỉnh + vùng hỏi, tối đa 2 câu hỏi mỗi ngày", capped(band, 2), calWater, d),
+  ];
+}
+function policyTable(d) {
+  const P = policies(d), best = Math.min(...P.map(p => p.cost));
+  return simpleTable([
+    { label: "Cách", get: p => p.name }, { label: "Tỉ lệ hỏi người", cls: "n", get: p => pct(p.asks) },
+    { label: "Sai trên giờ tự quyết", cls: "n", title: "Trong các giờ hệ tự quyết, bao nhiêu phần là sai", get: p => pct(p.errDecided) },
+    { label: "Bỏ sót", cls: "n", sub: "% tổng số giờ", get: p => pct(p.missed) }, { label: "Tưới thừa", cls: "n", sub: "% tổng số giờ", get: p => pct(p.fw) },
+    { label: "Chi phí", cls: "n", sub: "sai + " + d + " × hỏi", get: p => num(p.cost), mark: p => (p.cost === best ? "best" : "") }], P);
+}
+function reliability(pf, label) {
+  const bins = [[0, .2], [.2, .4], [.4, .6], [.6, .8], [.8, 1.0001]];
+  return simpleTable([{ label: label, get: b => b.lab }, { label: "Số giờ", cls: "n", get: b => b.n }, { label: "Hệ nói trung bình", cls: "n", get: b => (b.n ? pct(b.p, 0) : "–") },
+    { label: "Thực tế thiếu nước", cls: "n", get: b => (b.n ? pct(b.y, 0) : "–") }, { label: "Lệch", cls: "n", get: b => (b.n ? (b.y - b.p >= 0 ? "+" : "") + (100 * (b.y - b.p)).toFixed(0) + " điểm" : "–") }],
+    bins.map(([lo, hi]) => { const g = AH.filter(h => pf(h) >= lo && pf(h) < hi); return { lab: `${lo.toFixed(1)} – ${Math.min(hi, 1).toFixed(1)}`, n: g.length, p: mean(g.map(pf)), y: mean(g.map(h => +h.short)) }; }));
+}
+function renderAsk() {
+  const typical = h => asked(h) && h.ask.band["0.2"] <= 0.2 && h.ask.inputs.a_p0 < 0.5 && h.short;   // an hour the agent would have got wrong
+  const page = document.getElementById("askpage"), ex = AH.find(typical) || AH.find(h => asked(h)) || AH[0];
+  const sim = el("div", { class: "card" });
+  const hS = el("input", { type: "range", min: 0, max: 0.45, step: 0.05, value: 0.2 }), dS = el("input", { type: "range", min: 0.05, max: 0.6, step: 0.05, value: 0.2 });
+  const hL = el("label"), dL = el("label"), stats = el("div", { class: "stats" }), line = el("div");
+  function upd() {
+    const hw = +hS.value, d = +dS.value, p = policy("", h => Math.abs(h.ask.p_cal - 0.5) < hw, calWater, d), never = policy("", () => false, calWater, d);
+    hL.textContent = "Độ rộng vùng hỏi: 0.5 ± " + hw.toFixed(2); dL.textContent = "Giá một câu hỏi d = " + d.toFixed(2) + " (so với 1 cho một quyết định sai)";
+    stats.replaceChildren(...[[pct(p.asks), "số giờ phải hỏi người"], [pct(p.errDecided), "sai trên các giờ tự quyết"], [pct(p.missed), "bỏ sót (trên tổng số giờ)"], [pct(p.fw), "tưới thừa (trên tổng số giờ)"],
+      [num(p.cost), "chi phí với vùng này"], [num(never.cost), "chi phí nếu không bao giờ hỏi"]].map(([b, s]) => el("div", { class: "stat" }, el("b", { text: b }), el("span", { text: s }))));
+    line.replaceChildren(bandLine(null, hw, AH.map(h => ({ p: h.ask.p_cal, col: h.short ? "#e0603f" : "#2aa79b" })), 1100));
+  }
+  hS.addEventListener("input", upd); dS.addEventListener("input", upd);
+  sim.append(el("div", { class: "sliders" }, el("div", {}, hL, hS), el("div", {}, dL, dS)), line,
+    el("div", { class: "legend", text: "Mỗi chấm là một giờ, đặt tại xác suất đã hiệu chỉnh của nó: đỏ = cân nói thiếu nước, xanh = đủ nước. Chấm nằm trong vùng vàng là giờ bị hỏi." }), stats);
+  page.replaceChildren(
+    el("h2", { text: "Hỏi người và hiệu chỉnh: nó là gì" }),
+    el("p", { class: "lead", text: "Bảy cách ở thẻ “Từng giờ” luôn phải trả lời “tưới” hoặc “chưa tưới”. Lớp này thêm lựa chọn thứ ba: “tôi không chắc, hãy hỏi người”. Nó nằm ngoài LLM, hoàn toàn bằng code, và gồm ba bước." }),
+    el("div", { class: "steps" },
+      el("div", { class: "card step" }, el("b", {}, el("span", { class: "num", text: "1" }), "Hiệu chỉnh"), "Con số tự tin của agent không đáng tin (xem bảng độ tin bên dưới). Vì vậy code học lại, mỗi sáng, một công thức đổi bốn con số (ba từ agent, một từ mô hình học máy) thành một xác suất thiếu nước đã được đối chiếu với cân của các ngày trước."),
+      el("div", { class: "card step" }, el("b", {}, el("span", { class: "num", text: "2" }), "Vùng hỏi"), "Nếu xác suất đó gần 0.5 thì hệ không tự quyết mà hỏi người. “Gần” là bao nhiêu được chọn mỗi sáng: độ rộng nào cho chi phí thấp nhất trên các ngày đã qua."),
+      el("div", { class: "card step" }, el("b", {}, el("span", { class: "num", text: "3" }), "Chi phí"), "Một quyết định sai tính 1. Một câu hỏi cho người tính d (0.2 hoặc 0.35), và người được giả lập là luôn đúng. Chi phí = tỉ lệ sai trên giờ tự quyết + d × tỉ lệ hỏi. Thấp hơn là tốt hơn.")),
+    el("h3", { text: "Ví dụ: " + ex.hour + ":00 ngày " + ex.day }),
+    el("div", { class: "card" }, el("p", { text: `Agent chính tự nói xác suất thiếu nước ${ex.ask.inputs.a_p0.toFixed(2)}; mô hình học máy nói ${ex.ask.inputs.p_gb.toFixed(2)}. Sau hiệu chỉnh: p = ${ex.ask.p_cal.toFixed(2)}. Vùng hỏi hôm đó là 0.5 ± ${ex.ask.band["0.2"].toFixed(2)}, nên hệ ${asked(ex) ? "hỏi người" : "tự quyết"}. Cân nói: ${ex.short ? "thiếu nước" : "đủ nước"}.` }),
+      bandLine(ex.ask.p_cal, ex.ask.band["0.2"]), el("p", { class: "note", text: "Ở thẻ “Từng giờ”, mỗi giờ có thẻ số 8 trình bày phép tính này với số của chính giờ đó." })),
+    el("h3", { text: "Thử tự chỉnh: vùng hỏi rộng hẹp và giá câu hỏi" }), sim,
+    el("p", { class: "note", text: "Thanh trượt dùng một độ rộng cố định cho mọi ngày để dễ thấy sự đánh đổi. Trong thí nghiệm, độ rộng được chọn lại mỗi sáng từ quá khứ (bảng dưới)." }),
+    el("h3", { text: "Kết quả, giá câu hỏi d = 0.2" }), policyTable(0.2),
+    el("h3", { text: "Kết quả, giá câu hỏi d = 0.35" }), policyTable(0.35),
+    el("p", { class: "note", text: `Tính trên ${AH.length} giờ có lớp hiệu chỉnh (${HOURS.length - AH.length} giờ đầu mùa chưa đủ lịch sử), bản chạy gốc của SYS với chỉ số đầu dò cũ. Trần 2 câu hỏi mỗi ngày: ai tới trước được hỏi trước. Con số 0.154 ở d = 0.2 khớp với Pilot D21 trong log.` }),
+    el("h3", { text: "Vì sao phải hiệu chỉnh: con số hệ nói so với thực tế" }),
+    el("div", { class: "grid2", style: "grid-template-columns:1fr 1fr" },
+      el("div", {}, el("p", {}, el("b", { text: "Xác suất agent chính tự nói" })), reliability(h => h.ask.inputs.a_p0, "Agent nói")),
+      el("div", {}, el("p", {}, el("b", { text: "Xác suất sau hiệu chỉnh" })), reliability(h => h.ask.p_cal, "Hệ nói"))),
+    el("p", { class: "note", text: "Một hệ đáng tin thì khi nó nói 70%, khoảng 70% số giờ đó thật sự thiếu nước, tức cột “Lệch” gần 0. Ô có ít giờ thì con số dao động mạnh." }));
+  upd();
+}
+
+/* ------------------------------------------------------------------ tab 3: right and wrong */
+function auroc(scores, ys) {
+  const pos = scores.filter((s, i) => ys[i]), neg = scores.filter((s, i) => !ys[i]); let w = 0;
+  for (const a of pos) for (const b of neg) w += a > b ? 1 : a === b ? 0.5 : 0;
+  return w / (pos.length * neg.length);
+}
+function stats(hs, key) {
+  let tp = 0, fp = 0, fn = 0, tn = 0;
+  for (const h of hs) { const w = h.deciders[key].water; if (w && h.short) tp++; else if (w && !h.short) fp++; else if (!w && h.short) fn++; else tn++; }
+  const n = hs.length, prec = tp / Math.max(tp + fp, 1), rec = tp / Math.max(tp + fn, 1), spec = tn / Math.max(tn + fp, 1);
+  return { n, tp, fp, fn, tn, acc: (tp + tn) / n, err: (fp + fn) / n, missed: fn / n, fw: fp / n, prec, rec, spec, f1: 2 * prec * rec / Math.max(prec + rec, 1e-9), bal: (rec + spec) / 2,
+    missRate: fn / Math.max(tp + fn, 1), fwRate: fp / Math.max(fp + tn, 1) };
+}
+function renderMetrics() {
+  const page = document.getElementById("metricspage"), ys = HOURS.map(h => h.short), nShort = ys.filter(Boolean).length;
+  const S = METHODS.map(m => ({ m, s: stats(HOURS, m.key), auc: auroc(HOURS.map(m.score), ys) }));
+  const bestOf = (f, lowBetter) => { const v = S.map(f); return lowBetter ? Math.min(...v) : Math.max(...v); };
+  const col = (label, f, lowBetter, sub, d = 1) => { const b = bestOf(f, lowBetter); return { label, sub, cls: "n", get: r => pct(f(r), d), mark: r => (f(r) === b ? "best" : "") }; };
+  const kids = [
+    el("h2", { text: "Độ đúng và độ sai của bảy cách" }),
+    el("p", { class: "lead", text: `${HOURS.length} giờ, trong đó ${nShort} giờ cân nói thiếu nước (${pct(nShort / HOURS.length)}). Quyết định bắt buộc, không hỏi người. Agent là seed 1. Số tốt nhất của mỗi cột được in đậm; với 247 giờ, chênh 1–3 điểm không nên coi là thật.` }),
+    el("h3", { text: "Bảng 1 · Độ sai: sai bao nhiêu và sai kiểu gì" }),
+    simpleTable([{ label: "Cách", get: r => r.m.name }, col("Tổng lỗi", r => r.s.err, true, "sai / tổng số giờ"), col("Bỏ sót", r => r.s.missed, true, "thiếu nước mà nói “chưa”"),
+      col("Tưới thừa", r => r.s.fw, true, "đủ nước mà nói “tưới”"), col("Tỉ lệ bỏ sót", r => r.s.missRate, true, "trên các giờ thiếu nước"), col("Tỉ lệ báo động giả", r => r.s.fwRate, true, "trên các giờ đủ nước"),
+      { label: "Số giờ sai", cls: "n", sub: "bỏ sót + tưới thừa", get: r => `${r.s.fn} + ${r.s.fp} = ${r.s.fn + r.s.fp}` }], S),
+    el("h3", { text: "Bảng 2 · Độ đúng" }),
+    simpleTable([{ label: "Cách", get: r => r.m.name }, col("Accuracy", r => r.s.acc, false, "đúng / tổng số giờ"), col("Precision", r => r.s.prec, false, "nói “tưới” mà đúng"),
+      col("Recall", r => r.s.rec, false, "bắt được giờ thiếu nước"), col("Specificity", r => r.s.spec, false, "để yên giờ đủ nước"),
+      { label: "F1", cls: "n", get: r => num(r.s.f1), mark: r => (r.s.f1 === bestOf(x => x.s.f1) ? "best" : "") }, { label: "Balanced acc.", cls: "n", get: r => num(r.s.bal), mark: r => (r.s.bal === bestOf(x => x.s.bal) ? "best" : "") },
+      { label: "AUROC", cls: "n", title: "Khả năng xếp hạng giờ nào thiếu nước hơn, không phụ thuộc ngưỡng", get: r => num(r.auc), mark: r => (r.auc === bestOf(x => x.auc) ? "best" : "") }], S),
+    el("h3", { text: "Bảng 3 · Đếm từng ô (ma trận nhầm lẫn)" }),
+    simpleTable([{ label: "Cách", get: r => r.m.name }, { label: "Bắt đúng thiếu nước", sub: "TP", cls: "n", get: r => r.s.tp }, { label: "Tưới thừa", sub: "FP", cls: "n", get: r => r.s.fp },
+      { label: "Bỏ sót", sub: "FN", cls: "n", get: r => r.s.fn }, { label: "Để yên đúng", sub: "TN", cls: "n", get: r => r.s.tn }, { label: "Nói “tưới”", sub: "% số giờ", cls: "n", get: r => pct((r.s.tp + r.s.fp) / r.s.n) }], S),
+    el("div", { class: "card gloss" },
+      el("div", {}, el("b", { text: "Bỏ sót: " }), "chậu thiếu nước mà hệ nói “chưa tưới”. Hại cây."), el("div", {}, el("b", { text: "Tưới thừa: " }), "chậu đủ nước mà hệ nói “tưới”. Tốn nước và phân."),
+      el("div", {}, el("b", { text: "Precision: " }), "trong các lần hệ nói “tưới”, bao nhiêu phần đúng."), el("div", {}, el("b", { text: "Recall: " }), "trong các giờ thiếu nước thật, hệ bắt được bao nhiêu. Bằng 100% trừ tỉ lệ bỏ sót."),
+      el("div", {}, el("b", { text: "Specificity: " }), "trong các giờ đủ nước, hệ để yên được bao nhiêu. Bằng 100% trừ tỉ lệ báo động giả."), el("div", {}, el("b", { text: "F1 / Balanced accuracy: " }), "hai cách gộp recall với precision hoặc với specificity thành một số.")),
+  ];
+  // error by hour of day
+  const hoursOfDay = [...new Set(HOURS.map(h => h.hour))].sort((a, b) => a - b);
+  const heat = (groups, labelOf, first) => simpleTable([{ label: first, get: g => labelOf(g) }, { label: "Số giờ", cls: "n", get: g => g.hs.length }, { label: "Thiếu nước", cls: "n", get: g => pct(mean(g.hs.map(h => +h.short)), 0) },
+    ...METHODS.map(m => ({ label: m.short, cls: "n", get: g => { const e = stats(g.hs, m.key).err; const td = el("td", { class: "n", text: pct(e, 0) }); td.style.background = `color-mix(in srgb, var(--bad) ${Math.round(Math.min(e, 0.7) / 0.7 * 55)}%, transparent)`; return td; } }))], groups);
+  kids.push(el("h3", { text: "Bảng 4 · Tỉ lệ sai theo giờ trong ngày" }), heat(hoursOfDay.map(x => ({ x, hs: HOURS.filter(h => h.hour === x) })), g => g.x + "h", "Giờ"),
+    el("p", { class: "note", text: "Ô càng đỏ là sai càng nhiều. Mỗi ô chỉ có khoảng 20–24 giờ, nên chỉ đọc xu hướng." }));
+  const days = [...new Set(HOURS.map(h => h.day))], third = d => Math.min(2, Math.floor(days.indexOf(d) * 3 / days.length));
+  kids.push(el("h3", { text: "Bảng 5 · Tỉ lệ sai theo giai đoạn của mùa" }), heat([0, 1, 2].map(x => ({ x, hs: HOURS.filter(h => third(h.day) === x) })), g => ["Đầu mùa", "Giữa mùa", "Cuối mùa"][g.x], "Giai đoạn"));
+  const st = h => (h.paths.probe_says_short !== h.paths.gap_says_short ? 1 : h.paths.probe_says_short === h.short ? 0 : 2);
+  kids.push(el("h3", { text: "Bảng 6 · Tỉ lệ sai theo trạng thái của bằng chứng" }), heat([0, 1, 2].map(x => ({ x, hs: HOURS.filter(h => st(h) === x) })), g => ["Hai đường đồng thuận và đúng", "Hai đường mâu thuẫn", "Hai đường đồng thuận nhưng sai"][g.x], "Trạng thái"),
+    el("p", { class: "note", text: "Hai đường là luật đầu dò và luật cân bằng nước. Dòng cuối là những giờ mà chính bằng chứng chỉ sai hướng: ở đó hầu hết các cách đều sai." }));
+  kids.push(el("h3", { text: "Bảng 7 · Hai cách cho cùng kết luận ở bao nhiêu phần số giờ" }),
+    simpleTable([{ label: "", get: m => m.short }, ...METHODS.map(b => ({ label: b.short, cls: "n", get: a => { const v = mean(HOURS.map(h => +(h.deciders[a.key].water === h.deciders[b.key].water)));
+      const td = el("td", { class: "n", text: a === b ? "–" : pct(v, 0) }); if (a !== b) td.style.background = `color-mix(in srgb, var(--accent) ${Math.round(Math.max(v - 0.6, 0) / 0.4 * 45)}%, transparent)`; return td; } }))], METHODS));
+  const seedRow = (m, lab) => { const accs = [mean(HOURS.map(h => +right(h, m))), ...[0, 1].map(i => mean(HOURS.map(h => +(h.deciders[m].other_seeds[i] === h.short))))];
+    return { lab, accs, agree: mean(HOURS.map(h => +(h.deciders[m].water === h.deciders[m].other_seeds[0] && h.deciders[m].water === h.deciders[m].other_seeds[1]))) }; };
+  kids.push(el("h3", { text: "Bảng 8 · Chạy lại agent với seed khác" }),
+    simpleTable([{ label: "Agent", get: r => r.lab }, { label: "Seed 1 đúng", cls: "n", get: r => pct(r.accs[0]) }, { label: "Seed 2 đúng", cls: "n", get: r => pct(r.accs[1]) }, { label: "Seed 3 đúng", cls: "n", get: r => pct(r.accs[2]) },
+      { label: "Trung bình", cls: "n", get: r => pct(mean(r.accs)) }, { label: "Dao động", cls: "n", get: r => (100 * (Math.max(...r.accs) - Math.min(...r.accs))).toFixed(1) + " điểm" }, { label: "Ba seed cùng kết luận", cls: "n", get: r => pct(r.agree) }],
+      [seedRow("agent_no_scale", "4. Agent LLM, không dùng cân"), seedRow("agent_sys", "7. Agent SYS đầy đủ")]),
+    el("p", { class: "note", text: "Các cách bằng code (1, 2, 3, 5, 6) không có seed: chạy lại cho đúng kết quả cũ." }));
+  page.replaceChildren(...kids);
+}
+
+/* ------------------------------------------------------------------ tab 4: result tables of the pilots */
+function renderTables() {
+  const page = document.getElementById("tablespage");
+  const kids = [el("h2", { text: "Các bảng kết quả của từng thí nghiệm" }),
+    el("p", { class: "lead", text: "Mỗi bảng được chép nguyên từ file CSV mà script của thí nghiệm đó ghi ra; tên cột giữ nguyên tiếng Anh như trong file. Số trong ngoặc vuông là khoảng tin cậy 95% (bootstrap theo khối ngày). Giải thích đầy đủ của từng thí nghiệm nằm trong writing/reports/rt1-optimization-log.md." }),
+    el("div", { class: "card" }, ...DATA.tables.map((t, i) => el("div", {}, el("a", { href: "#tb" + i, text: t.title, style: "color:var(--accent);text-decoration:none" }))))];
+  DATA.tables.forEach((t, i) => {
+    kids.push(el("h3", { id: "tb" + i, text: t.title }), el("p", { class: "lead", text: t.note }),
+      simpleTable(t.columns.map((c, j) => ({ label: c, cls: typeof t.rows[0][j] === "number" ? "n" : "", get: r => (r[j] === "" || r[j] == null ? "" : String(r[j])) })), t.rows, { maxh: "460px" }),
+      el("p", { class: "note", text: "Nguồn: " + t.source }));
+  });
+  page.replaceChildren(...kids);
+}
+
+/* ------------------------------------------------------------------ wiring */
+document.getElementById("nav").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  document.querySelectorAll("#nav button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x.id === "tab-" + b.dataset.tab));
+  window.scrollTo(0, 0);
+});
+document.getElementById("filter").addEventListener("change", renderTable);
+document.addEventListener("keydown", e => {
+  if ((e.key !== "ArrowDown" && e.key !== "ArrowUp") || !document.getElementById("tab-hours").classList.contains("on")) return;
+  if (["SELECT", "INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+  const i = shown.findIndex(h => h.pid === current), j = i + (e.key === "ArrowDown" ? 1 : -1);
+  if (j >= 0 && j < shown.length) { e.preventDefault(); show(shown[j].pid, false); }
+});
+renderTable(); renderAsk(); renderMetrics(); renderTables();
+if (location.hash.startsWith("#tab=")) { const b = document.querySelector(`#nav button[data-tab="${location.hash.slice(5)}"]`); if (b) b.click(); }
+</script>
+</body>
+</html>

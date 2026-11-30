@@ -1,0 +1,13 @@
+backlog,rule,hours with a released criterion,of those in conflict,median released per hour,settled,error there,flow (else SYS),vs SYS
+Mistral solo,best record wins (Iter 24),0.29,0.01,3.0,0.29,0.148,0.281,"-0.044 [-0.071, -0.019]"
+Mistral solo,settle only if released criteria agree,0.29,0.01,3.0,0.29,0.149,0.283,"-0.041 [-0.069, -0.015]"
+Mistral solo,majority of released criteria,0.29,0.01,3.0,0.29,0.148,0.281,"-0.044 [-0.073, -0.018]"
+Qwen solo,best record wins (Iter 24),0.43,0.01,3.0,0.43,0.186,0.29,"-0.035 [-0.072, +0.000]"
+Qwen solo,settle only if released criteria agree,0.43,0.01,3.0,0.43,0.182,0.288,"-0.037 [-0.076, -0.002]"
+Qwen solo,majority of released criteria,0.43,0.01,3.0,0.43,0.181,0.288,"-0.037 [-0.075, -0.004]"
+Mistral 6 samples,best record wins (Iter 24),0.63,0.02,6.0,0.63,0.254,0.296,"-0.028 [-0.076, +0.015]"
+Mistral 6 samples,settle only if released criteria agree,0.63,0.02,6.0,0.61,0.248,0.298,"-0.026 [-0.072, +0.017]"
+Mistral 6 samples,majority of released criteria,0.63,0.02,6.0,0.63,0.247,0.292,"-0.033 [-0.079, +0.014]"
+all planners pooled,best record wins (Iter 24),0.77,0.05,18.0,0.77,0.279,0.309,"-0.015 [-0.065, +0.037]"
+all planners pooled,settle only if released criteria agree,0.77,0.05,18.0,0.74,0.274,0.314,"-0.011 [-0.064, +0.041]"
+all planners pooled,majority of released criteria,0.77,0.05,18.0,0.77,0.268,0.301,"-0.024 [-0.075, +0.025]"

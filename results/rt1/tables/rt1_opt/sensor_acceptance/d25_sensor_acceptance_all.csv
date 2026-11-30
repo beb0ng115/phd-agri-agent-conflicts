@@ -1,0 +1,16 @@
+compartment,probe,first day,shots,span,response rate,accepted (span >= 0.3),later windows with span >= 0.3,hourly change vs irrigation minutes,hourly change vs the two other probes
+trigger,p1,2024-09-26,13,1.05,0.77,True,10 of 10,0.46,0.62
+trigger,p2,2024-09-26,13,1.54,1.0,True,10 of 10,0.47,0.61
+trigger,p3,2024-09-26,13,1.42,0.92,True,10 of 10,0.46,0.69
+agrifusion,p1,2024-09-26,16,1.4,1.0,True,10 of 10,0.38,0.19
+agrifusion,p2,2024-09-26,16,0.17,0.88,False,3 of 10,0.3,0.38
+agrifusion,p3,2024-09-26,16,0.27,1.0,False,0 of 10,0.38,0.45
+ideas,p1,2024-09-26,18,0.37,1.0,True,4 of 8,0.51,0.77
+ideas,p2,2024-09-26,18,0.16,0.72,False,1 of 8,0.53,0.78
+ideas,p3,2024-09-26,18,0.24,1.0,False,0 of 8,0.56,0.8
+mugrow,p1,2024-09-26,19,0.09,0.11,False,5 of 8,0.55,0.73
+mugrow,p2,2024-09-26,19,2.24,1.0,True,5 of 8,0.58,0.7
+mugrow,p3,2024-09-26,19,0.08,0.17,False,5 of 8,0.56,0.72
+tomatonuts,p1,2024-09-26,33,1.52,0.74,True,10 of 10,0.53,0.73
+tomatonuts,p2,2024-09-26,33,1.42,0.61,True,10 of 10,0.53,0.79
+tomatonuts,p3,2024-09-26,33,1.3,0.61,True,10 of 10,0.5,0.82

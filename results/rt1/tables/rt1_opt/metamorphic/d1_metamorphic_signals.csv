@@ -1,0 +1,8 @@
+signal,fires,agent error when it fires vs not,ask-policy cost d=0.2,d=0.35
+any metamorphic violation,0.616,"0.378 vs 0.464; gap -0.087 [-0.200, +0.034]",0.301,0.394
+MR-dry violated,0.169,"0.378 vs 0.418; gap -0.039 [-0.203, +0.126]",0.381,0.406
+MR-wet violated,0.174,"0.447 vs 0.403; gap +0.044 [-0.116, +0.207]",0.368,0.394
+MR-perm violated,0.416,"0.418 vs 0.406; gap +0.011 [-0.131, +0.148]",0.321,0.383
+confidence (same number of hours),0.616,"0.415 vs 0.405; gap +0.010 [-0.112, +0.147]",0.279,0.371
+seed disagreement,0.046,"0.900 vs 0.388; gap +0.512 [+0.277, +0.658]",0.379,0.386
+random (same number),0.616,"0.481 vs 0.298; gap +0.184 [+0.070, +0.296]",0.237,0.33

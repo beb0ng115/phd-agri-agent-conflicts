@@ -1,0 +1,9 @@
+decider,error,asks
+SYS past refs,0.227,0.036
+SYS past refs seed2,0.231,0.036
+SYS past refs seed3,0.235,0.061
+"SYS, past-only index, mean of 3 seeds",0.231,
+"SYS, original index, mean of 3 seeds",0.229,
+learned model (same table),0.235,
+rule: probes,0.296,
+null: hour of day,0.344,

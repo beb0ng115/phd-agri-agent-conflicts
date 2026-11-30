@@ -1,0 +1,4 @@
+signal,fires,learned-model error when it fires vs not,"cost d=0.2: decide with the model, ask when it fires",same number of asks by the model's own uncertainty,same number at random
+agents not unanimous,0.405,"0.392 vs 0.212; gap +0.180 [+0.100, +0.265]",0.207,0.194,0.262
+agents split 2-4 or 3-3,0.168,"0.364 vs 0.270; gap +0.094 [-0.041, +0.213]",0.258,0.236,0.278
+bootstrap copies of the model not unanimous,0.379,"0.425 vs 0.200; gap +0.225 [+0.128, +0.319]",0.2,0.202,0.25

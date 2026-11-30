@@ -1,0 +1,742 @@
+config,pid,outcome,cost,calls
+SYS past refs,trigger-2024100407,0,0.00145655,3
+SYS past refs,trigger-2024100408,0,0.001510165,3
+SYS past refs,trigger-2024100409,0,0.001278565,3
+SYS past refs,trigger-2024100410,1,0.0015470199999999999,3
+SYS past refs,trigger-2024100411,0,0.001409875,3
+SYS past refs,trigger-2024100412,0,0.00115288,3
+SYS past refs,trigger-2024100413,0,0.0001960875,1
+SYS past refs,trigger-2024100414,0,0.00014907,1
+SYS past refs,trigger-2024100415,0,0.000132675,1
+SYS past refs,trigger-2024100416,0,0.0016751000000000001,3
+SYS past refs,trigger-2024100417,0,0.000132675,1
+SYS past refs,trigger-2024100607,0,0.0015907999999999999,3
+SYS past refs,trigger-2024100608,0,0.0015426,3
+SYS past refs,trigger-2024100609,1,0.001108745,3
+SYS past refs,trigger-2024100610,1,0.00155311,3
+SYS past refs,trigger-2024100611,1,0.00128493,3
+SYS past refs,trigger-2024100612,1,0.001476715,3
+SYS past refs,trigger-2024100613,0,0.001279385,3
+SYS past refs,trigger-2024100614,0,0.0013796099999999999,3
+SYS past refs,trigger-2024100615,0,0.00151626,3
+SYS past refs,trigger-2024100616,0,0.0013933374999999999,3
+SYS past refs,trigger-2024100617,0,0.001123765,3
+SYS past refs,trigger-2024100807,0,0.00146466,3
+SYS past refs,trigger-2024100808,0,0.00125209,3
+SYS past refs,trigger-2024100809,1,0.001228385,3
+SYS past refs,trigger-2024100810,1,0.001496935,3
+SYS past refs,trigger-2024100811,1,0.00114267,3
+SYS past refs,trigger-2024100812,0,0.00155082,3
+SYS past refs,trigger-2024100813,0,0.0014761099999999999,3
+SYS past refs,trigger-2024100814,0,0.0011338,3
+SYS past refs,trigger-2024100815,0,0.00144547,3
+SYS past refs,trigger-2024100816,0,0.0014916999999999999,3
+SYS past refs,trigger-2024100817,0,0.001157185,3
+SYS past refs,trigger-2024101007,1,0.00141053,3
+SYS past refs,trigger-2024101008,1,0.0013548100000000001,3
+SYS past refs,trigger-2024101009,1,0.00131948,3
+SYS past refs,trigger-2024101010,1,0.00115992,3
+SYS past refs,trigger-2024101011,1,0.0012124,3
+SYS past refs,trigger-2024101012,1,0.001265745,3
+SYS past refs,trigger-2024101013,0,0.0014804125,3
+SYS past refs,trigger-2024101014,0,0.00184676,3
+SYS past refs,trigger-2024101015,0,0.001516585,3
+SYS past refs,trigger-2024101016,0,0.0015265,3
+SYS past refs,trigger-2024101017,0,0.0001324,1
+SYS past refs,trigger-2024101207,deferred,0.00041088750000000003,2
+SYS past refs,trigger-2024101208,1,0.00137235,3
+SYS past refs,trigger-2024101209,1,0.00144166,3
+SYS past refs,trigger-2024101210,1,0.001400185,3
+SYS past refs,trigger-2024101211,1,0.001293435,3
+SYS past refs,trigger-2024101212,1,0.00120078,3
+SYS past refs,trigger-2024101213,1,0.0012009,3
+SYS past refs,trigger-2024101214,1,0.00116927,3
+SYS past refs,trigger-2024101215,1,0.0013003,3
+SYS past refs,trigger-2024101216,0,0.000132125,1
+SYS past refs,trigger-2024101217,0,0.00013245,1
+SYS past refs,trigger-2024101407,deferred,0.00033179,2
+SYS past refs,trigger-2024101612,1,0.0014326249999999999,3
+SYS past refs,trigger-2024101613,0,0.00012985,1
+SYS past refs,trigger-2024101614,0,0.00019215,1
+SYS past refs,trigger-2024101615,0,0.00014844,1
+SYS past refs,trigger-2024101616,0,0.0013536,3
+SYS past refs,trigger-2024101617,0,0.0001297,1
+SYS past refs,trigger-2024101807,deferred,0.00119401,3
+SYS past refs,trigger-2024101808,1,0.001467975,3
+SYS past refs,trigger-2024101809,1,0.001334745,3
+SYS past refs,trigger-2024101810,1,0.00157735,3
+SYS past refs,trigger-2024101811,1,0.001359225,3
+SYS past refs,trigger-2024101812,1,0.00140704,3
+SYS past refs,trigger-2024101813,0,0.0001318,1
+SYS past refs,trigger-2024101814,0,0.000147325,1
+SYS past refs,trigger-2024101815,0,0.00012845,1
+SYS past refs,trigger-2024101816,0,0.000126925,1
+SYS past refs,trigger-2024101817,0,0.000131025,1
+SYS past refs,trigger-2024102007,1,0.0014604,3
+SYS past refs,trigger-2024102008,1,0.00120286,3
+SYS past refs,trigger-2024102009,1,0.001308625,3
+SYS past refs,trigger-2024102010,1,0.00149081,3
+SYS past refs,trigger-2024102011,1,0.0014162,3
+SYS past refs,trigger-2024102012,1,0.0013664375,3
+SYS past refs,trigger-2024102013,0,0.001244885,3
+SYS past refs,trigger-2024102014,0,0.00014847,1
+SYS past refs,trigger-2024102015,0,0.000134975,1
+SYS past refs,trigger-2024102016,0,0.00013525,1
+SYS past refs,trigger-2024102017,0,0.00015125,1
+SYS past refs,trigger-2024102207,1,0.001187225,3
+SYS past refs,trigger-2024102208,1,0.0012765,3
+SYS past refs,trigger-2024102209,1,0.0016255150000000001,3
+SYS past refs,trigger-2024102210,1,0.00129675,3
+SYS past refs,trigger-2024102211,0,0.00014631,1
+SYS past refs,trigger-2024102212,0,0.0014781775,3
+SYS past refs,trigger-2024102213,0,0.0015363,3
+SYS past refs,trigger-2024102214,0,0.000129525,1
+SYS past refs,trigger-2024102215,0,0.0015377750000000001,3
+SYS past refs,trigger-2024102216,0,0.000130775,1
+SYS past refs,trigger-2024102217,0,0.001574,3
+SYS past refs,trigger-2024102407,1,0.00114034,3
+SYS past refs,trigger-2024102408,1,0.00139816,3
+SYS past refs,trigger-2024102409,1,0.00126196,3
+SYS past refs,trigger-2024102410,1,0.00164852,3
+SYS past refs,trigger-2024102411,0,0.000130675,1
+SYS past refs,trigger-2024102412,0,0.0001346,1
+SYS past refs,trigger-2024102413,0,0.0011523,3
+SYS past refs,trigger-2024102414,0,0.001354935,3
+SYS past refs,trigger-2024102415,0,0.00125095,3
+SYS past refs,trigger-2024102416,0,0.001300775,3
+SYS past refs,trigger-2024102417,0,0.00014973,1
+SYS past refs,trigger-2024102607,1,0.001197115,3
+SYS past refs,trigger-2024102608,1,0.00110239,3
+SYS past refs,trigger-2024102609,1,0.00121762,3
+SYS past refs,trigger-2024102610,1,0.001169945,3
+SYS past refs,trigger-2024102611,0,0.0013414400000000002,3
+SYS past refs,trigger-2024102612,0,0.0015004125,3
+SYS past refs,trigger-2024102613,0,0.001382,3
+SYS past refs,trigger-2024102614,0,0.0015666,3
+SYS past refs,trigger-2024102615,0,0.0015053100000000002,3
+SYS past refs,trigger-2024102616,0,0.0001297,1
+SYS past refs,trigger-2024102617,0,0.0014623775000000001,4
+SYS past refs,trigger-2024102807,1,0.00117907,3
+SYS past refs,trigger-2024102808,1,0.0012165000000000001,3
+SYS past refs,trigger-2024102809,1,0.0016981875,3
+SYS past refs,trigger-2024102810,1,0.0015343499999999999,3
+SYS past refs,trigger-2024102811,1,0.0013461049999999998,3
+SYS past refs,trigger-2024102812,1,0.001180585,3
+SYS past refs,trigger-2024102813,0,0.001512675,3
+SYS past refs,trigger-2024102814,0,0.0012498000000000001,3
+SYS past refs,trigger-2024102815,0,0.00164144,3
+SYS past refs,trigger-2024102816,0,0.00128177,3
+SYS past refs,trigger-2024102817,0,0.00150584,3
+SYS past refs,trigger-2024103007,1,0.0014173249999999999,3
+SYS past refs,trigger-2024103008,1,0.0017079950000000001,3
+SYS past refs,trigger-2024103009,1,0.00123973,3
+SYS past refs,trigger-2024103010,1,0.001382735,3
+SYS past refs,trigger-2024103011,1,0.00156466,4
+SYS past refs,trigger-2024103012,deferred,0.0003769375,2
+SYS past refs,trigger-2024103013,0,0.001276445,3
+SYS past refs,trigger-2024103014,0,0.00123775,3
+SYS past refs,trigger-2024103015,0,0.00144552,3
+SYS past refs,trigger-2024103016,0,0.0012574349999999999,3
+SYS past refs,trigger-2024103017,0,0.001562915,3
+SYS past refs,trigger-2024110107,1,0.00166046,3
+SYS past refs,trigger-2024110108,1,0.001367165,3
+SYS past refs,trigger-2024110109,1,0.0013518675,3
+SYS past refs,trigger-2024110110,1,0.0015134200000000001,3
+SYS past refs,trigger-2024110111,1,0.0013298799999999999,3
+SYS past refs,trigger-2024110112,1,0.00165473,3
+SYS past refs,trigger-2024110113,1,0.001443075,3
+SYS past refs,trigger-2024110114,1,0.00165931,3
+SYS past refs,trigger-2024110115,1,0.0016088500000000002,3
+SYS past refs,trigger-2024110116,1,0.00118172,3
+SYS past refs,trigger-2024110117,0,0.0014350550000000002,3
+SYS past refs,trigger-2024110308,1,0.00159375,3
+SYS past refs,trigger-2024110309,1,0.00121255,3
+SYS past refs,trigger-2024110310,0,0.00153983,3
+SYS past refs,trigger-2024110311,0,0.0016162,3
+SYS past refs,trigger-2024110312,0,0.00136207,3
+SYS past refs,trigger-2024110313,0,0.001412675,3
+SYS past refs,trigger-2024110314,0,0.0015526,3
+SYS past refs,trigger-2024110315,1,0.00123108,3
+SYS past refs,trigger-2024110316,1,0.0016034,4
+SYS past refs,trigger-2024110317,0,0.0017019725000000001,3
+SYS past refs,trigger-2024110507,1,0.00135303,3
+SYS past refs,trigger-2024110508,1,0.00152285,3
+SYS past refs,trigger-2024110509,1,0.0014414249999999999,3
+SYS past refs,trigger-2024110510,deferred,0.000286475,2
+SYS past refs,trigger-2024110511,0,0.0013860625000000001,3
+SYS past refs,trigger-2024110512,deferred,0.000346275,2
+SYS past refs,trigger-2024110513,0,0.0014239600000000002,3
+SYS past refs,trigger-2024110514,0,0.00151213,4
+SYS past refs,trigger-2024110515,1,0.0012932249999999998,4
+SYS past refs,trigger-2024110516,0,0.001436555,3
+SYS past refs,trigger-2024110517,0,0.0013867049999999998,4
+SYS past refs,trigger-2024110707,1,0.00134417,3
+SYS past refs,trigger-2024110708,1,0.001434755,3
+SYS past refs,trigger-2024110709,1,0.0016573,3
+SYS past refs,trigger-2024110710,1,0.0013529,3
+SYS past refs,trigger-2024110711,1,0.00143917,3
+SYS past refs,trigger-2024110712,1,0.0016417375,3
+SYS past refs,trigger-2024110713,1,0.0015723500000000001,3
+SYS past refs,trigger-2024110714,1,0.00115809,3
+SYS past refs,trigger-2024110715,0,0.00153742,3
+SYS past refs,trigger-2024110716,1,0.001224405,3
+SYS past refs,trigger-2024110717,1,0.0013434599999999999,4
+SYS past refs,trigger-2024110907,0,0.00137316,3
+SYS past refs,trigger-2024110908,0,0.001361565,3
+SYS past refs,trigger-2024110909,0,0.00150983,3
+SYS past refs,trigger-2024110910,0,0.001895515,3
+SYS past refs,trigger-2024110911,1,0.00128676,3
+SYS past refs,trigger-2024110912,1,0.00136549,3
+SYS past refs,trigger-2024110913,1,0.00156981,3
+SYS past refs,trigger-2024110914,1,0.00116688,3
+SYS past refs,trigger-2024110915,1,0.00152701,3
+SYS past refs,trigger-2024110916,1,0.00142704,3
+SYS past refs,trigger-2024110917,1,0.0014988000000000002,3
+SYS past refs,trigger-2024111107,1,0.001410835,3
+SYS past refs,trigger-2024111108,1,0.00145101,3
+SYS past refs,trigger-2024111109,1,0.001387615,3
+SYS past refs,trigger-2024111110,1,0.001396585,3
+SYS past refs,trigger-2024111111,0,0.0017257,3
+SYS past refs,trigger-2024111112,0,0.00152977,3
+SYS past refs,trigger-2024111113,0,0.0015117899999999998,3
+SYS past refs,trigger-2024111114,0,0.00144614,3
+SYS past refs,trigger-2024111115,1,0.001191185,3
+SYS past refs,trigger-2024111116,0,0.001212355,3
+SYS past refs,trigger-2024111117,0,0.0016752250000000002,3
+SYS past refs,trigger-2024111307,1,0.00156405,3
+SYS past refs,trigger-2024111308,1,0.0014909099999999998,3
+SYS past refs,trigger-2024111309,1,0.00140505,3
+SYS past refs,trigger-2024111310,1,0.001504635,3
+SYS past refs,trigger-2024111311,0,0.0011982499999999999,3
+SYS past refs,trigger-2024111312,0,0.00153133,3
+SYS past refs,trigger-2024111313,0,0.00148554,3
+SYS past refs,trigger-2024111314,1,0.0015778749999999999,4
+SYS past refs,trigger-2024111315,deferred,0.00027455000000000003,2
+SYS past refs,trigger-2024111316,1,0.00123463,3
+SYS past refs,trigger-2024111317,0,0.00163688,3
+SYS past refs,trigger-2024111507,1,0.00159121,3
+SYS past refs,trigger-2024111508,1,0.001484025,3
+SYS past refs,trigger-2024111509,1,0.001375125,3
+SYS past refs,trigger-2024111511,1,0.00142647,3
+SYS past refs,trigger-2024111512,1,0.00145113,3
+SYS past refs,trigger-2024111513,0,0.001307815,3
+SYS past refs,trigger-2024111514,0,0.00120335,3
+SYS past refs,trigger-2024111515,0,0.0013135949999999999,3
+SYS past refs,trigger-2024111516,0,0.0013318499999999999,3
+SYS past refs,trigger-2024111517,0,0.0013712,3
+SYS past refs,trigger-2024111707,1,0.00119611,3
+SYS past refs,trigger-2024111708,1,0.00144803,3
+SYS past refs,trigger-2024111709,1,0.0013395299999999998,3
+SYS past refs,trigger-2024111710,1,0.00146545,3
+SYS past refs,trigger-2024111711,1,0.0012369,3
+SYS past refs,trigger-2024111712,0,0.00210355,4
+SYS past refs,trigger-2024111713,0,0.0014526650000000001,3
+SYS past refs,trigger-2024111714,1,0.00110266,3
+SYS past refs,trigger-2024111715,1,0.001591055,4
+SYS past refs,trigger-2024111716,0,0.00153002,3
+SYS past refs,trigger-2024111717,deferred,0.000298445,2
+SYS past refs,trigger-2024111907,1,0.0012632049999999999,3
+SYS past refs,trigger-2024111908,1,0.001348465,3
+SYS past refs,trigger-2024111909,1,0.0015040000000000001,3
+SYS past refs,trigger-2024111910,1,0.001482575,3
+SYS past refs,trigger-2024111911,deferred,0.00027784999999999995,2
+SYS past refs,trigger-2024111912,1,0.00127792,4
+SYS past refs,trigger-2024111913,0,0.00145801,3
+SYS past refs,trigger-2024111914,0,0.00172815,3
+SYS past refs,trigger-2024111915,0,0.00156616,3
+SYS past refs,trigger-2024111916,0,0.00158119,3
+SYS past refs,trigger-2024111917,1,0.0012689350000000001,3
+SYS past refs seed2,trigger-2024100407,0,0.00151617,3
+SYS past refs seed2,trigger-2024100408,0,0.0013294374999999999,3
+SYS past refs seed2,trigger-2024100409,0,0.00125894,3
+SYS past refs seed2,trigger-2024100410,1,0.00125841,3
+SYS past refs seed2,trigger-2024100411,0,0.001108225,3
+SYS past refs seed2,trigger-2024100412,0,0.00164251,3
+SYS past refs seed2,trigger-2024100413,0,0.000132125,1
+SYS past refs seed2,trigger-2024100414,0,0.0002029125,1
+SYS past refs seed2,trigger-2024100415,0,0.000134075,1
+SYS past refs seed2,trigger-2024100416,0,0.00171807,3
+SYS past refs seed2,trigger-2024100417,0,0.000140475,1
+SYS past refs seed2,trigger-2024100607,0,0.0012354199999999999,3
+SYS past refs seed2,trigger-2024100608,0,0.00124573,3
+SYS past refs seed2,trigger-2024100609,1,0.001270925,3
+SYS past refs seed2,trigger-2024100610,1,0.0012899349999999999,3
+SYS past refs seed2,trigger-2024100611,1,0.001423225,3
+SYS past refs seed2,trigger-2024100612,1,0.00124113,3
+SYS past refs seed2,trigger-2024100613,0,0.0015716125000000002,3
+SYS past refs seed2,trigger-2024100614,0,0.001454075,3
+SYS past refs seed2,trigger-2024100615,0,0.00121291,3
+SYS past refs seed2,trigger-2024100616,0,0.00137272,3
+SYS past refs seed2,trigger-2024100617,0,0.001405085,3
+SYS past refs seed2,trigger-2024100807,0,0.00153772,3
+SYS past refs seed2,trigger-2024100808,0,0.00124325,3
+SYS past refs seed2,trigger-2024100809,0,0.00142366,3
+SYS past refs seed2,trigger-2024100810,1,0.0014640550000000001,3
+SYS past refs seed2,trigger-2024100811,1,0.0013902200000000002,3
+SYS past refs seed2,trigger-2024100812,0,0.0017154875,3
+SYS past refs seed2,trigger-2024100813,0,0.00112068,3
+SYS past refs seed2,trigger-2024100814,0,0.001607675,3
+SYS past refs seed2,trigger-2024100815,0,0.00149057,3
+SYS past refs seed2,trigger-2024100816,0,0.00138493,3
+SYS past refs seed2,trigger-2024100817,0,0.001233285,3
+SYS past refs seed2,trigger-2024101007,1,0.00155566,3
+SYS past refs seed2,trigger-2024101008,1,0.0015377250000000002,3
+SYS past refs seed2,trigger-2024101009,1,0.0014670575,3
+SYS past refs seed2,trigger-2024101010,1,0.00156996,3
+SYS past refs seed2,trigger-2024101011,1,0.00158265,3
+SYS past refs seed2,trigger-2024101012,1,0.00140896,3
+SYS past refs seed2,trigger-2024101013,0,0.001208155,3
+SYS past refs seed2,trigger-2024101014,0,0.0015729399999999999,3
+SYS past refs seed2,trigger-2024101015,0,0.00152357,3
+SYS past refs seed2,trigger-2024101016,0,0.00119097,3
+SYS past refs seed2,trigger-2024101017,0,0.0001318,1
+SYS past refs seed2,trigger-2024101207,1,0.001368,3
+SYS past refs seed2,trigger-2024101208,1,0.001330695,4
+SYS past refs seed2,trigger-2024101209,1,0.0014826800000000001,3
+SYS past refs seed2,trigger-2024101210,1,0.00157432,3
+SYS past refs seed2,trigger-2024101211,1,0.0013189575000000001,3
+SYS past refs seed2,trigger-2024101212,1,0.00134735,3
+SYS past refs seed2,trigger-2024101213,1,0.0011804799999999998,3
+SYS past refs seed2,trigger-2024101214,1,0.00136487,3
+SYS past refs seed2,trigger-2024101215,1,0.0013968000000000001,3
+SYS past refs seed2,trigger-2024101216,0,0.00014787,1
+SYS past refs seed2,trigger-2024101217,0,0.0001485,1
+SYS past refs seed2,trigger-2024101407,1,0.001205875,3
+SYS past refs seed2,trigger-2024101612,1,0.001409725,3
+SYS past refs seed2,trigger-2024101613,0,0.000200475,1
+SYS past refs seed2,trigger-2024101614,0,0.0001335,1
+SYS past refs seed2,trigger-2024101615,0,0.00013035,1
+SYS past refs seed2,trigger-2024101616,0,0.0017294,3
+SYS past refs seed2,trigger-2024101617,0,0.0001479,1
+SYS past refs seed2,trigger-2024101807,deferred,0.001558485,3
+SYS past refs seed2,trigger-2024101808,1,0.001547105,4
+SYS past refs seed2,trigger-2024101809,1,0.00145991,3
+SYS past refs seed2,trigger-2024101810,1,0.001363975,4
+SYS past refs seed2,trigger-2024101811,1,0.001384575,4
+SYS past refs seed2,trigger-2024101812,1,0.001438835,3
+SYS past refs seed2,trigger-2024101813,0,0.0001328,1
+SYS past refs seed2,trigger-2024101814,0,0.0001960875,1
+SYS past refs seed2,trigger-2024101815,0,0.00013945,1
+SYS past refs seed2,trigger-2024101816,0,0.00014889,1
+SYS past refs seed2,trigger-2024101817,0,0.000135025,1
+SYS past refs seed2,trigger-2024102007,deferred,0.00026872500000000004,2
+SYS past refs seed2,trigger-2024102008,1,0.001571515,3
+SYS past refs seed2,trigger-2024102009,1,0.0012192050000000001,3
+SYS past refs seed2,trigger-2024102010,1,0.0014712,3
+SYS past refs seed2,trigger-2024102011,1,0.00142595,3
+SYS past refs seed2,trigger-2024102012,1,0.0014828375,3
+SYS past refs seed2,trigger-2024102013,0,0.000126625,1
+SYS past refs seed2,trigger-2024102014,0,0.0001960125,1
+SYS past refs seed2,trigger-2024102015,0,0.000131375,1
+SYS past refs seed2,trigger-2024102016,0,0.00013385,1
+SYS past refs seed2,trigger-2024102017,0,0.00014922,1
+SYS past refs seed2,trigger-2024102207,1,0.001288535,3
+SYS past refs seed2,trigger-2024102208,1,0.0012177099999999999,3
+SYS past refs seed2,trigger-2024102209,1,0.001435635,3
+SYS past refs seed2,trigger-2024102210,1,0.0013755899999999999,3
+SYS past refs seed2,trigger-2024102211,0,0.000129625,1
+SYS past refs seed2,trigger-2024102212,0,0.0015678,3
+SYS past refs seed2,trigger-2024102213,0,0.00139824,3
+SYS past refs seed2,trigger-2024102214,0,0.000144925,1
+SYS past refs seed2,trigger-2024102215,0,0.001394775,3
+SYS past refs seed2,trigger-2024102216,0,0.000136775,1
+SYS past refs seed2,trigger-2024102217,0,0.00144597,3
+SYS past refs seed2,trigger-2024102407,1,0.00134724,3
+SYS past refs seed2,trigger-2024102408,1,0.001335795,3
+SYS past refs seed2,trigger-2024102409,1,0.0011768899999999999,3
+SYS past refs seed2,trigger-2024102410,1,0.00147266,3
+SYS past refs seed2,trigger-2024102411,0,0.000133475,1
+SYS past refs seed2,trigger-2024102412,0,0.0001352,1
+SYS past refs seed2,trigger-2024102413,0,0.0012509,3
+SYS past refs seed2,trigger-2024102414,0,0.0013054899999999999,3
+SYS past refs seed2,trigger-2024102415,0,0.0016248249999999999,4
+SYS past refs seed2,trigger-2024102416,0,0.0016436749999999998,3
+SYS past refs seed2,trigger-2024102417,0,0.000134325,1
+SYS past refs seed2,trigger-2024102607,1,0.001197115,3
+SYS past refs seed2,trigger-2024102608,1,0.00112194,3
+SYS past refs seed2,trigger-2024102609,1,0.0017639499999999998,3
+SYS past refs seed2,trigger-2024102610,1,0.0011338149999999998,3
+SYS past refs seed2,trigger-2024102611,1,0.00164972,4
+SYS past refs seed2,trigger-2024102612,0,0.0015889425,3
+SYS past refs seed2,trigger-2024102613,0,0.0015284449999999998,3
+SYS past refs seed2,trigger-2024102614,0,0.0013742725,3
+SYS past refs seed2,trigger-2024102615,0,0.001215035,3
+SYS past refs seed2,trigger-2024102616,0,0.0001297,1
+SYS past refs seed2,trigger-2024102617,1,0.0016976075,4
+SYS past refs seed2,trigger-2024102807,1,0.0015596899999999999,3
+SYS past refs seed2,trigger-2024102808,1,0.00119134,3
+SYS past refs seed2,trigger-2024102809,1,0.00147355,3
+SYS past refs seed2,trigger-2024102810,1,0.0015305499999999999,3
+SYS past refs seed2,trigger-2024102811,1,0.0012326849999999999,3
+SYS past refs seed2,trigger-2024102812,1,0.00115191,3
+SYS past refs seed2,trigger-2024102813,0,0.0017534375,4
+SYS past refs seed2,trigger-2024102814,0,0.001257725,3
+SYS past refs seed2,trigger-2024102815,0,0.00140919,3
+SYS past refs seed2,trigger-2024102816,0,0.00135009,3
+SYS past refs seed2,trigger-2024102817,0,0.00162189,3
+SYS past refs seed2,trigger-2024103007,1,0.0015006825,3
+SYS past refs seed2,trigger-2024103008,1,0.00141546,3
+SYS past refs seed2,trigger-2024103009,1,0.00143973,3
+SYS past refs seed2,trigger-2024103010,1,0.0016338149999999998,3
+SYS past refs seed2,trigger-2024103011,0,0.001316135,3
+SYS past refs seed2,trigger-2024103012,0,0.001706525,4
+SYS past refs seed2,trigger-2024103013,0,0.0016239875,3
+SYS past refs seed2,trigger-2024103014,0,0.0013244,4
+SYS past refs seed2,trigger-2024103015,0,0.00132167,3
+SYS past refs seed2,trigger-2024103016,0,0.001257425,3
+SYS past refs seed2,trigger-2024103017,0,0.0015090149999999998,3
+SYS past refs seed2,trigger-2024110107,1,0.00150434,3
+SYS past refs seed2,trigger-2024110108,1,0.0012759450000000001,3
+SYS past refs seed2,trigger-2024110109,1,0.001166325,3
+SYS past refs seed2,trigger-2024110110,1,0.00163882,3
+SYS past refs seed2,trigger-2024110111,1,0.0012906900000000002,3
+SYS past refs seed2,trigger-2024110112,1,0.001691625,3
+SYS past refs seed2,trigger-2024110113,1,0.001510875,3
+SYS past refs seed2,trigger-2024110114,1,0.00153482,3
+SYS past refs seed2,trigger-2024110115,1,0.0014390499999999999,3
+SYS past refs seed2,trigger-2024110116,1,0.001783085,4
+SYS past refs seed2,trigger-2024110117,deferred,0.000286825,2
+SYS past refs seed2,trigger-2024110308,1,0.00161015,3
+SYS past refs seed2,trigger-2024110309,1,0.0011151949999999998,3
+SYS past refs seed2,trigger-2024110310,0,0.00144787,4
+SYS past refs seed2,trigger-2024110311,0,0.00125736,3
+SYS past refs seed2,trigger-2024110312,0,0.00164395,3
+SYS past refs seed2,trigger-2024110313,0,0.0014140950000000002,3
+SYS past refs seed2,trigger-2024110314,0,0.0015958,3
+SYS past refs seed2,trigger-2024110315,1,0.00144774,3
+SYS past refs seed2,trigger-2024110316,1,0.0015235875,3
+SYS past refs seed2,trigger-2024110317,0,0.001333935,3
+SYS past refs seed2,trigger-2024110507,1,0.00167018,3
+SYS past refs seed2,trigger-2024110508,1,0.0012733850000000001,3
+SYS past refs seed2,trigger-2024110509,1,0.0012306700000000001,3
+SYS past refs seed2,trigger-2024110510,1,0.0013754325,3
+SYS past refs seed2,trigger-2024110511,0,0.001534475,3
+SYS past refs seed2,trigger-2024110512,0,0.00170809,3
+SYS past refs seed2,trigger-2024110513,1,0.0013362299999999999,4
+SYS past refs seed2,trigger-2024110514,0,0.00149797,3
+SYS past refs seed2,trigger-2024110515,deferred,0.00026815,2
+SYS past refs seed2,trigger-2024110516,1,0.001664375,3
+SYS past refs seed2,trigger-2024110517,0,0.0014910325,3
+SYS past refs seed2,trigger-2024110707,1,0.00130657,3
+SYS past refs seed2,trigger-2024110708,1,0.001566375,3
+SYS past refs seed2,trigger-2024110709,1,0.00136195,3
+SYS past refs seed2,trigger-2024110710,1,0.00170608,3
+SYS past refs seed2,trigger-2024110711,1,0.00130204,3
+SYS past refs seed2,trigger-2024110712,1,0.00155143,3
+SYS past refs seed2,trigger-2024110713,1,0.00151225,3
+SYS past refs seed2,trigger-2024110714,1,0.001579195,3
+SYS past refs seed2,trigger-2024110715,0,0.0013429499999999999,3
+SYS past refs seed2,trigger-2024110716,1,0.001683455,4
+SYS past refs seed2,trigger-2024110717,1,0.0012423,3
+SYS past refs seed2,trigger-2024110907,0,0.0013845799999999998,3
+SYS past refs seed2,trigger-2024110908,0,0.0014701150000000001,3
+SYS past refs seed2,trigger-2024110909,0,0.00158088,3
+SYS past refs seed2,trigger-2024110910,0,0.0019704275,4
+SYS past refs seed2,trigger-2024110911,1,0.00139666,3
+SYS past refs seed2,trigger-2024110912,1,0.00153842,3
+SYS past refs seed2,trigger-2024110913,1,0.00141983,3
+SYS past refs seed2,trigger-2024110914,1,0.0012205200000000001,3
+SYS past refs seed2,trigger-2024110915,1,0.00153141,3
+SYS past refs seed2,trigger-2024110916,1,0.0017411625,3
+SYS past refs seed2,trigger-2024110917,1,0.0015243499999999998,3
+SYS past refs seed2,trigger-2024111107,1,0.001541665,3
+SYS past refs seed2,trigger-2024111108,1,0.00148321,3
+SYS past refs seed2,trigger-2024111109,1,0.0012736499999999999,3
+SYS past refs seed2,trigger-2024111110,1,0.0015918625,3
+SYS past refs seed2,trigger-2024111111,0,0.00154568,3
+SYS past refs seed2,trigger-2024111112,0,0.0014877699999999998,3
+SYS past refs seed2,trigger-2024111113,1,0.0013650899999999998,3
+SYS past refs seed2,trigger-2024111114,0,0.001770705,4
+SYS past refs seed2,trigger-2024111115,deferred,0.000334675,2
+SYS past refs seed2,trigger-2024111116,1,0.0013246625,3
+SYS past refs seed2,trigger-2024111117,0,0.001538725,3
+SYS past refs seed2,trigger-2024111307,1,0.00155215,3
+SYS past refs seed2,trigger-2024111308,1,0.00151985,3
+SYS past refs seed2,trigger-2024111309,1,0.00147139,3
+SYS past refs seed2,trigger-2024111310,1,0.001522535,3
+SYS past refs seed2,trigger-2024111311,1,0.0015850500000000002,3
+SYS past refs seed2,trigger-2024111312,deferred,0.000370185,2
+SYS past refs seed2,trigger-2024111313,0,0.0014021199999999998,3
+SYS past refs seed2,trigger-2024111314,1,0.00134186,3
+SYS past refs seed2,trigger-2024111315,0,0.001537675,4
+SYS past refs seed2,trigger-2024111316,1,0.0013996,4
+SYS past refs seed2,trigger-2024111317,0,0.001521845,3
+SYS past refs seed2,trigger-2024111507,1,0.00125366,3
+SYS past refs seed2,trigger-2024111508,1,0.00154163,3
+SYS past refs seed2,trigger-2024111509,1,0.0015001900000000002,3
+SYS past refs seed2,trigger-2024111511,1,0.0012159225,3
+SYS past refs seed2,trigger-2024111512,deferred,0.00030117999999999996,2
+SYS past refs seed2,trigger-2024111513,0,0.001175595,3
+SYS past refs seed2,trigger-2024111514,0,0.001382935,3
+SYS past refs seed2,trigger-2024111515,0,0.00159164,3
+SYS past refs seed2,trigger-2024111516,0,0.001459975,3
+SYS past refs seed2,trigger-2024111517,0,0.00126305,3
+SYS past refs seed2,trigger-2024111707,1,0.001230475,3
+SYS past refs seed2,trigger-2024111708,1,0.001116345,3
+SYS past refs seed2,trigger-2024111709,1,0.00144006,3
+SYS past refs seed2,trigger-2024111710,1,0.0014567199999999999,3
+SYS past refs seed2,trigger-2024111711,deferred,0.000273825,2
+SYS past refs seed2,trigger-2024111712,0,0.0017219125,3
+SYS past refs seed2,trigger-2024111713,0,0.0015785649999999999,3
+SYS past refs seed2,trigger-2024111714,1,0.0012851899999999999,3
+SYS past refs seed2,trigger-2024111715,1,0.0015126875000000001,3
+SYS past refs seed2,trigger-2024111716,0,0.00155612,3
+SYS past refs seed2,trigger-2024111717,1,0.0011835449999999998,3
+SYS past refs seed2,trigger-2024111907,1,0.00155203,3
+SYS past refs seed2,trigger-2024111908,1,0.0016014599999999999,3
+SYS past refs seed2,trigger-2024111909,1,0.00175513,3
+SYS past refs seed2,trigger-2024111910,1,0.0013941825,3
+SYS past refs seed2,trigger-2024111911,deferred,0.0003741825,2
+SYS past refs seed2,trigger-2024111912,1,0.0014373375,3
+SYS past refs seed2,trigger-2024111913,0,0.0016110025,3
+SYS past refs seed2,trigger-2024111914,0,0.0015547249999999999,3
+SYS past refs seed2,trigger-2024111915,0,0.00160946,3
+SYS past refs seed2,trigger-2024111916,1,0.0016004775,4
+SYS past refs seed2,trigger-2024111917,0,0.0016016149999999998,3
+SYS past refs seed3,trigger-2024100407,0,0.00124737,3
+SYS past refs seed3,trigger-2024100408,0,0.0009558149999999999,3
+SYS past refs seed3,trigger-2024100409,0,0.001021215,3
+SYS past refs seed3,trigger-2024100410,1,0.00146829,3
+SYS past refs seed3,trigger-2024100411,0,0.001029855,3
+SYS past refs seed3,trigger-2024100412,0,0.00102639,3
+SYS past refs seed3,trigger-2024100413,0,0.000144725,1
+SYS past refs seed3,trigger-2024100414,0,0.0002038125,1
+SYS past refs seed3,trigger-2024100415,0,0.00016863,1
+SYS past refs seed3,trigger-2024100416,0,0.00141105,3
+SYS past refs seed3,trigger-2024100417,0,0.000142875,1
+SYS past refs seed3,trigger-2024100607,0,0.00156805,3
+SYS past refs seed3,trigger-2024100608,0,0.001153475,3
+SYS past refs seed3,trigger-2024100609,1,0.001009905,3
+SYS past refs seed3,trigger-2024100610,1,0.000966395,3
+SYS past refs seed3,trigger-2024100611,1,0.001282885,3
+SYS past refs seed3,trigger-2024100612,1,0.0015440025,3
+SYS past refs seed3,trigger-2024100613,0,0.00117075,3
+SYS past refs seed3,trigger-2024100614,0,0.0014358399999999999,3
+SYS past refs seed3,trigger-2024100615,0,0.0015525,3
+SYS past refs seed3,trigger-2024100616,0,0.001493285,3
+SYS past refs seed3,trigger-2024100617,0,0.0012432699999999999,3
+SYS past refs seed3,trigger-2024100807,0,0.00138496,3
+SYS past refs seed3,trigger-2024100808,0,0.00141691,3
+SYS past refs seed3,trigger-2024100809,0,0.0012233175,3
+SYS past refs seed3,trigger-2024100810,1,0.001415335,3
+SYS past refs seed3,trigger-2024100811,1,0.001491265,3
+SYS past refs seed3,trigger-2024100812,0,0.00148422,3
+SYS past refs seed3,trigger-2024100813,deferred,0.00027863,2
+SYS past refs seed3,trigger-2024100814,0,0.0013778599999999998,3
+SYS past refs seed3,trigger-2024100815,0,0.00125544,3
+SYS past refs seed3,trigger-2024100816,0,0.00120845,3
+SYS past refs seed3,trigger-2024100817,0,0.0012704025,3
+SYS past refs seed3,trigger-2024101007,1,0.001303025,3
+SYS past refs seed3,trigger-2024101008,1,0.001493835,3
+SYS past refs seed3,trigger-2024101009,1,0.0013092874999999999,3
+SYS past refs seed3,trigger-2024101010,1,0.0013775,3
+SYS past refs seed3,trigger-2024101011,1,0.0008251,3
+SYS past refs seed3,trigger-2024101012,1,0.0015735749999999998,3
+SYS past refs seed3,trigger-2024101013,0,0.0009866225,3
+SYS past refs seed3,trigger-2024101014,0,0.00131948,3
+SYS past refs seed3,trigger-2024101015,0,0.001508085,3
+SYS past refs seed3,trigger-2024101016,0,0.0012357800000000001,3
+SYS past refs seed3,trigger-2024101017,0,0.0002001,1
+SYS past refs seed3,trigger-2024101207,1,0.0014274499999999998,4
+SYS past refs seed3,trigger-2024101208,1,0.00144855,3
+SYS past refs seed3,trigger-2024101209,1,0.00015018,1
+SYS past refs seed3,trigger-2024101210,1,0.00147451,3
+SYS past refs seed3,trigger-2024101211,1,0.000885285,3
+SYS past refs seed3,trigger-2024101212,1,0.001124395,3
+SYS past refs seed3,trigger-2024101213,1,0.00122818,3
+SYS past refs seed3,trigger-2024101214,1,0.0014585700000000002,3
+SYS past refs seed3,trigger-2024101215,1,0.0012223,3
+SYS past refs seed3,trigger-2024101216,0,0.000131125,1
+SYS past refs seed3,trigger-2024101217,0,0.0001515,1
+SYS past refs seed3,trigger-2024101407,1,0.00137111,3
+SYS past refs seed3,trigger-2024101612,1,0.0014238950000000001,3
+SYS past refs seed3,trigger-2024101613,0,0.00012665,1
+SYS past refs seed3,trigger-2024101614,0,0.0001297,1
+SYS past refs seed3,trigger-2024101615,0,0.00013375,1
+SYS past refs seed3,trigger-2024101616,0,0.001266175,3
+SYS past refs seed3,trigger-2024101617,0,0.0001325,1
+SYS past refs seed3,trigger-2024101807,deferred,0.001555985,3
+SYS past refs seed3,trigger-2024101808,1,0.001739365,3
+SYS past refs seed3,trigger-2024101809,1,0.001445315,3
+SYS past refs seed3,trigger-2024101810,1,0.00118257,3
+SYS past refs seed3,trigger-2024101811,1,0.0009670099999999999,3
+SYS past refs seed3,trigger-2024101812,1,0.0015451800000000002,3
+SYS past refs seed3,trigger-2024101813,0,0.0001364,1
+SYS past refs seed3,trigger-2024101814,0,0.00015039,1
+SYS past refs seed3,trigger-2024101815,0,0.00013085,1
+SYS past refs seed3,trigger-2024101816,0,0.0002074875,1
+SYS past refs seed3,trigger-2024101817,0,0.000127225,1
+SYS past refs seed3,trigger-2024102007,1,0.0015027500000000002,3
+SYS past refs seed3,trigger-2024102008,1,0.001493365,3
+SYS past refs seed3,trigger-2024102009,1,0.0011478249999999999,3
+SYS past refs seed3,trigger-2024102010,1,0.0012529099999999999,3
+SYS past refs seed3,trigger-2024102011,1,0.001485675,3
+SYS past refs seed3,trigger-2024102012,1,0.0013513275,3
+SYS past refs seed3,trigger-2024102013,0,0.000139225,1
+SYS past refs seed3,trigger-2024102014,0,0.000142475,1
+SYS past refs seed3,trigger-2024102015,0,0.000136575,1
+SYS past refs seed3,trigger-2024102016,0,0.00015222,1
+SYS past refs seed3,trigger-2024102017,0,0.00015222,1
+SYS past refs seed3,trigger-2024102207,1,0.001163265,3
+SYS past refs seed3,trigger-2024102208,0,0.00110083,3
+SYS past refs seed3,trigger-2024102209,1,0.0014046,3
+SYS past refs seed3,trigger-2024102210,1,0.001475635,3
+SYS past refs seed3,trigger-2024102211,0,0.0002046375,1
+SYS past refs seed3,trigger-2024102212,0,0.0012964775,3
+SYS past refs seed3,trigger-2024102213,0,0.0013268400000000001,3
+SYS past refs seed3,trigger-2024102214,0,0.000163325,1
+SYS past refs seed3,trigger-2024102215,0,0.00115935,3
+SYS past refs seed3,trigger-2024102216,0,0.000134775,1
+SYS past refs seed3,trigger-2024102217,0,0.00143246,3
+SYS past refs seed3,trigger-2024102407,1,0.0012641899999999999,3
+SYS past refs seed3,trigger-2024102408,1,0.00016266,1
+SYS past refs seed3,trigger-2024102409,1,0.00140386,3
+SYS past refs seed3,trigger-2024102410,1,0.0013430199999999999,3
+SYS past refs seed3,trigger-2024102411,0,0.000132075,1
+SYS past refs seed3,trigger-2024102412,0,0.0001402,1
+SYS past refs seed3,trigger-2024102413,0,0.00149343,3
+SYS past refs seed3,trigger-2024102414,0,0.00129387,3
+SYS past refs seed3,trigger-2024102415,0,0.00133616,3
+SYS past refs seed3,trigger-2024102416,0,0.001491375,3
+SYS past refs seed3,trigger-2024102417,0,0.00015303,1
+SYS past refs seed3,trigger-2024102607,1,0.001311175,3
+SYS past refs seed3,trigger-2024102608,1,0.00124005,3
+SYS past refs seed3,trigger-2024102609,1,0.00123662,3
+SYS past refs seed3,trigger-2024102610,1,0.001076165,3
+SYS past refs seed3,trigger-2024102611,deferred,0.0003451,2
+SYS past refs seed3,trigger-2024102612,0,0.001216635,3
+SYS past refs seed3,trigger-2024102613,0,0.00118133,3
+SYS past refs seed3,trigger-2024102614,0,0.001336315,3
+SYS past refs seed3,trigger-2024102615,0,0.0014402949999999999,4
+SYS past refs seed3,trigger-2024102616,0,0.00015516,1
+SYS past refs seed3,trigger-2024102617,1,0.0016903999999999999,3
+SYS past refs seed3,trigger-2024102807,1,0.00115756,3
+SYS past refs seed3,trigger-2024102808,1,0.00115116,3
+SYS past refs seed3,trigger-2024102809,1,0.001477395,3
+SYS past refs seed3,trigger-2024102810,1,0.00120263,3
+SYS past refs seed3,trigger-2024102811,1,0.00114169,3
+SYS past refs seed3,trigger-2024102812,1,0.0013929749999999999,4
+SYS past refs seed3,trigger-2024102813,0,0.001220505,3
+SYS past refs seed3,trigger-2024102814,0,0.00109311,3
+SYS past refs seed3,trigger-2024102815,0,0.00121997,3
+SYS past refs seed3,trigger-2024102816,0,0.00137547,3
+SYS past refs seed3,trigger-2024102817,deferred,0.000360375,2
+SYS past refs seed3,trigger-2024103007,1,0.0012730250000000001,3
+SYS past refs seed3,trigger-2024103008,1,0.001540525,3
+SYS past refs seed3,trigger-2024103009,1,0.001169305,3
+SYS past refs seed3,trigger-2024103010,1,0.001223515,3
+SYS past refs seed3,trigger-2024103011,deferred,0.0003449125,2
+SYS past refs seed3,trigger-2024103012,1,0.001348505,3
+SYS past refs seed3,trigger-2024103013,0,0.001152075,3
+SYS past refs seed3,trigger-2024103014,1,0.0013446999999999999,4
+SYS past refs seed3,trigger-2024103015,0,0.0016523875000000001,4
+SYS past refs seed3,trigger-2024103016,0,0.0016945100000000002,3
+SYS past refs seed3,trigger-2024103017,0,0.0013737525,3
+SYS past refs seed3,trigger-2024110107,1,0.0014649200000000002,3
+SYS past refs seed3,trigger-2024110108,1,0.0016619450000000002,3
+SYS past refs seed3,trigger-2024110109,1,0.001321375,3
+SYS past refs seed3,trigger-2024110110,1,0.00144804,3
+SYS past refs seed3,trigger-2024110111,1,0.00103946,3
+SYS past refs seed3,trigger-2024110112,1,0.0015279449999999997,3
+SYS past refs seed3,trigger-2024110113,1,0.00148686,3
+SYS past refs seed3,trigger-2024110114,1,0.0012977800000000001,3
+SYS past refs seed3,trigger-2024110115,1,0.00140127,3
+SYS past refs seed3,trigger-2024110116,1,0.00099328,3
+SYS past refs seed3,trigger-2024110117,1,0.001383275,3
+SYS past refs seed3,trigger-2024110308,1,0.001254425,3
+SYS past refs seed3,trigger-2024110309,1,0.001301795,3
+SYS past refs seed3,trigger-2024110310,0,0.001831165,4
+SYS past refs seed3,trigger-2024110311,0,0.0013654000000000001,3
+SYS past refs seed3,trigger-2024110312,0,0.0008824,3
+SYS past refs seed3,trigger-2024110313,0,0.00156479,3
+SYS past refs seed3,trigger-2024110314,0,0.00101486,3
+SYS past refs seed3,trigger-2024110315,1,0.00137812,4
+SYS past refs seed3,trigger-2024110316,1,0.0016565875,4
+SYS past refs seed3,trigger-2024110317,0,0.001437775,4
+SYS past refs seed3,trigger-2024110507,1,0.00156005,3
+SYS past refs seed3,trigger-2024110508,1,0.0014724200000000001,3
+SYS past refs seed3,trigger-2024110509,1,0.0015540875000000002,3
+SYS past refs seed3,trigger-2024110510,deferred,0.00034782499999999996,2
+SYS past refs seed3,trigger-2024110511,deferred,0.0004187625,2
+SYS past refs seed3,trigger-2024110512,0,0.0014822099999999999,3
+SYS past refs seed3,trigger-2024110513,0,0.00159697,3
+SYS past refs seed3,trigger-2024110514,deferred,0.0003079,2
+SYS past refs seed3,trigger-2024110515,0,0.0015347,4
+SYS past refs seed3,trigger-2024110516,1,0.001236855,3
+SYS past refs seed3,trigger-2024110517,0,0.001748395,4
+SYS past refs seed3,trigger-2024110707,1,0.00131671,3
+SYS past refs seed3,trigger-2024110708,1,0.001462725,3
+SYS past refs seed3,trigger-2024110709,1,0.00117654,3
+SYS past refs seed3,trigger-2024110710,1,0.00109905,3
+SYS past refs seed3,trigger-2024110711,1,0.00114912,3
+SYS past refs seed3,trigger-2024110712,1,0.00150381,3
+SYS past refs seed3,trigger-2024110713,1,0.0014066299999999999,3
+SYS past refs seed3,trigger-2024110714,1,0.00147647,3
+SYS past refs seed3,trigger-2024110715,0,0.0015863,3
+SYS past refs seed3,trigger-2024110716,1,0.001502385,3
+SYS past refs seed3,trigger-2024110717,1,0.00122335,3
+SYS past refs seed3,trigger-2024110907,0,0.00115295,3
+SYS past refs seed3,trigger-2024110908,0,0.0013381575,3
+SYS past refs seed3,trigger-2024110909,0,0.00160365,3
+SYS past refs seed3,trigger-2024110910,1,0.0014742750000000002,3
+SYS past refs seed3,trigger-2024110911,0,0.0012717599999999998,3
+SYS past refs seed3,trigger-2024110912,1,0.00144214,3
+SYS past refs seed3,trigger-2024110913,1,0.00131276,3
+SYS past refs seed3,trigger-2024110914,1,0.00099335,3
+SYS past refs seed3,trigger-2024110915,1,0.00140599,3
+SYS past refs seed3,trigger-2024110916,1,0.0016479099999999998,3
+SYS past refs seed3,trigger-2024110917,1,0.001288785,3
+SYS past refs seed3,trigger-2024111107,1,0.001044925,3
+SYS past refs seed3,trigger-2024111108,1,0.00131481,3
+SYS past refs seed3,trigger-2024111109,1,0.000969975,3
+SYS past refs seed3,trigger-2024111110,0,0.00128116,4
+SYS past refs seed3,trigger-2024111111,0,0.00144388,3
+SYS past refs seed3,trigger-2024111112,0,0.001581545,3
+SYS past refs seed3,trigger-2024111113,1,0.0013838599999999998,4
+SYS past refs seed3,trigger-2024111114,0,0.001244125,3
+SYS past refs seed3,trigger-2024111115,0,0.00138581,4
+SYS past refs seed3,trigger-2024111116,1,0.0012575300000000002,3
+SYS past refs seed3,trigger-2024111117,0,0.0012958499999999999,3
+SYS past refs seed3,trigger-2024111307,1,0.0009974,3
+SYS past refs seed3,trigger-2024111308,1,0.001316725,3
+SYS past refs seed3,trigger-2024111309,1,0.00152774,3
+SYS past refs seed3,trigger-2024111310,1,0.00159721,3
+SYS past refs seed3,trigger-2024111311,0,0.0015589500000000001,4
+SYS past refs seed3,trigger-2024111312,0,0.0014037049999999999,3
+SYS past refs seed3,trigger-2024111313,deferred,0.00028796,2
+SYS past refs seed3,trigger-2024111314,1,0.0018396649999999999,4
+SYS past refs seed3,trigger-2024111315,1,0.001689775,4
+SYS past refs seed3,trigger-2024111316,deferred,0.000289875,2
+SYS past refs seed3,trigger-2024111317,0,0.00092786,3
+SYS past refs seed3,trigger-2024111507,1,0.0016357625,3
+SYS past refs seed3,trigger-2024111508,1,0.0014460025,3
+SYS past refs seed3,trigger-2024111509,1,0.001565225,3
+SYS past refs seed3,trigger-2024111511,1,0.0011901149999999998,3
+SYS past refs seed3,trigger-2024111512,deferred,0.00030021,2
+SYS past refs seed3,trigger-2024111513,0,0.0016414124999999998,3
+SYS past refs seed3,trigger-2024111514,0,0.0012203525,3
+SYS past refs seed3,trigger-2024111515,deferred,0.000279825,2
+SYS past refs seed3,trigger-2024111516,0,0.001674475,3
+SYS past refs seed3,trigger-2024111517,0,0.00136283,3
+SYS past refs seed3,trigger-2024111707,1,0.001254325,3
+SYS past refs seed3,trigger-2024111708,1,0.00136578,3
+SYS past refs seed3,trigger-2024111709,1,0.00106886,3
+SYS past refs seed3,trigger-2024111710,1,0.001477375,3
+SYS past refs seed3,trigger-2024111711,deferred,0.000277625,2
+SYS past refs seed3,trigger-2024111712,0,0.001395785,3
+SYS past refs seed3,trigger-2024111713,0,0.001595215,3
+SYS past refs seed3,trigger-2024111714,1,0.00102648,3
+SYS past refs seed3,trigger-2024111715,deferred,0.00034638750000000004,2
+SYS past refs seed3,trigger-2024111716,0,0.001665535,4
+SYS past refs seed3,trigger-2024111717,1,0.0015182,4
+SYS past refs seed3,trigger-2024111907,1,0.00145215,3
+SYS past refs seed3,trigger-2024111908,1,0.0013585175000000002,3
+SYS past refs seed3,trigger-2024111909,1,0.001559505,3
+SYS past refs seed3,trigger-2024111910,1,0.0014431625,3
+SYS past refs seed3,trigger-2024111911,deferred,0.00028312499999999996,2
+SYS past refs seed3,trigger-2024111912,0,0.0015775375000000001,4
+SYS past refs seed3,trigger-2024111913,0,0.00127137,3
+SYS past refs seed3,trigger-2024111914,0,0.00152695,3
+SYS past refs seed3,trigger-2024111915,0,0.00138492,3
+SYS past refs seed3,trigger-2024111916,0,0.0016260099999999998,3
+SYS past refs seed3,trigger-2024111917,0,0.00137468,3

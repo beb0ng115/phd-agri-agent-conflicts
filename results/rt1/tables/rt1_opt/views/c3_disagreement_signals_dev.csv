@@ -1,0 +1,8 @@
+signal,fires,PW agent: error when it fires,PW agent: error otherwise,learned model: error when it fires,learned model: error otherwise,SYS (full system): error when it fires,SYS (full system): error otherwise,cost d=0.2,cost d=0.35
+split: P vs W,0.223,0.505,0.372,0.366,0.261,0.337,0.321,0.334,0.367
+seeds: PW run 1 vs run 2,0.077,0.629,0.383,0.4,0.275,0.429,0.316,0.369,0.38
+P seeds,0.06,0.333,0.406,0.259,0.286,0.333,0.324,0.394,0.403
+W seeds,0.024,0.273,0.405,0.182,0.287,0.091,0.33,0.4,0.404
+"split, other seeds: P2 vs W2",0.219,0.535,0.364,0.444,0.24,0.343,0.319,0.328,0.361
+confidence of PW (same number of hours),0.223,0.515,0.369,0.416,0.247,0.426,0.295,0.332,0.365
+random (same number of hours),0.223,0.436,0.392,0.317,0.276,0.307,0.33,0.349,0.383

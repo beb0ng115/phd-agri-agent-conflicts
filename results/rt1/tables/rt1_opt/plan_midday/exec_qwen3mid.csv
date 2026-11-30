@@ -1,0 +1,517 @@
+pid,qwen3mid_met,qwen3mid_plan_dec,qwen3mid_plan_p,qwen3mid_ac
+trigger-2024100112,0.0,1,0.67,idx <= 0.0 and h >= 19.0 and rad >= 2.5
+trigger-2024100113,0.0,1,0.67,idx <= 0.0 and h >= 20.0 and rad >= 3.5
+trigger-2024100114,0.0,1,0.67,idx <= 0.1 and h >= 21.0 and rad >= 4.5
+trigger-2024100115,0.0,1,0.67,idx <= 0.2 and h >= 22.0 and rad >= 5.5
+trigger-2024100116,0.0,1,0.67,idx <= 0.3 and h >= 23.0 and rad >= 7.0
+trigger-2024100117,0.0,0,0.33,h >= 0.4 and drain <= 0.1 and dprobe <= 0.1
+trigger-2024100212,0.0,0,0.1,idx >= 0.4 and h <= 2 and dprobe > -0.1
+trigger-2024100213,0.0,0,0.1,idx >= 0.4 and h <= 2.5 and dprobe > -0.1
+trigger-2024100214,0.0,0,0.15,idx >= 0.45 and h <= 3 and dprobe > -0.1
+trigger-2024100215,1.0,0,0.2,idx >= 0.45 and h <= 3 and dprobe > -0.15
+trigger-2024100216,1.0,0,0.2,idx >= 0.6 and h <= 1 and drain > 0.05
+trigger-2024100217,0.0,0,0.25,idx >= 0.6 and h <= 1.5 and drain > 0.1
+trigger-2024100312,1.0,0,0.2,idx >= 0.4 and h <= 2.5 and rad >= 1.0 and irr >= 1
+trigger-2024100313,1.0,0,0.2,idx >= 0.4 and h <= 3.5 and rad >= 1.4 and irr >= 1
+trigger-2024100314,1.0,0,0.2,idx >= 0.4 and h <= 4.5 and rad >= 1.8 and irr >= 1
+trigger-2024100315,1.0,0,0.15,idx >= 0.45 and h <= 0.5 and rad >= 2.5 and drain >= 0.0
+trigger-2024100316,1.0,0,0.15,idx >= 0.65 and h <= 1.5 and rad >= 3.0 and drain >= 0.05
+trigger-2024100317,1.0,0,0.2,idx >= 0.6 and h <= 1.0 and rad >= 3.5 and drain >= 0.1
+trigger-2024100412,1.0,0,0.33,idx >= 0.5 and h <= 2 and drain >= 0.1
+trigger-2024100413,1.0,0,0.33,idx >= 0.5 and h <= 2.5 and drain >= 0.1
+trigger-2024100414,1.0,0,0.33,idx >= 0.5 and h <= 2.5 and drain >= 0.1
+trigger-2024100415,1.0,0,0.33,idx >= 0.6 and h <= 1 and drain >= 0.1
+trigger-2024100416,1.0,0,0.33,idx >= 0.6 and h <= 1.5 and drain >= 0.05
+trigger-2024100417,0.0,0,0.33,idx >= 0.6 and h <= 1.5 and drain >= 0.1
+trigger-2024100512,0.0,0,0.1,idx >= 0.4 and h <= 2 and drain > 0
+trigger-2024100513,1.0,0,0.1,idx >= 0.4 and h <= 3 and drain > 0
+trigger-2024100514,1.0,0,0.1,idx >= 0.4 and h <= 3 and drain > 0
+trigger-2024100515,1.0,0,0.1,idx >= 0.5 and h <= 1 and drain >= 0.04
+trigger-2024100516,1.0,0,0.1,idx >= 0.6 and h <= 1 and drain >= 0.08
+trigger-2024100517,1.0,0,0.1,idx >= 0.6 and h <= 2 and drain >= 0.15
+trigger-2024100612,0.0,0,0.2,idx >= 0.5 and h <= 1 and drain >= 0.1
+trigger-2024100613,0.0,0,0.2,idx >= 0.6 and h <= 1 and drain >= 0.3
+trigger-2024100614,0.0,0,0.2,idx >= 0.65 and h <= 1 and drain >= 0.6
+trigger-2024100615,0.0,0,0.2,idx >= 0.7 and h <= 1 and drain >= 0.9
+trigger-2024100616,1.0,0,0.25,idx >= 0.75 and h <= 1.5 and drain >= 1.1
+trigger-2024100617,1.0,0,0.25,idx >= 0.7 and h <= 2 and drain >= 1.3
+trigger-2024100712,0.0,0,0.33,idx >= 0.5 and h <= 1 and drain > 0.1
+trigger-2024100713,1.0,0,0.33,idx >= 0.6 and h <= 1 and drain > 0.2
+trigger-2024100714,1.0,0,0.22,idx >= 0.7 and h <= 1 and drain > 0.2
+trigger-2024100715,1.0,0,0.22,idx >= 0.7 and h <= 1 and drain > 0.6
+trigger-2024100716,1.0,0,0.22,idx >= 0.7 and h <= 1 and drain > 1.0
+trigger-2024100717,1.0,0,0.22,idx >= 0.7 and h <= 1 and drain > 1.5
+trigger-2024100812,0.0,0,0.3,idx >= 0.5 and h <= 1 and drain >= 0.1
+trigger-2024100813,0.0,0,0.3,idx >= 0.7 and h <= 1 and drain >= 0.2
+trigger-2024100814,0.0,0,0.2,idx >= 0.8 and h <= 1 and drain >= 0.4
+trigger-2024100815,1.0,0,0.2,idx >= 0.8 and h <= 1 and drain >= 0.8
+trigger-2024100816,0.0,0,0.2,idx >= 0.8 and h <= 1 and drain >= 1.2
+trigger-2024100817,0.0,0,0.2,idx >= 0.7 and h <= 2 and drain >= 1.6
+trigger-2024100912,0.0,0,0.27,idx >= 0.5 and h <= 1 and drain > 0.01
+trigger-2024100913,0.0,0,0.27,idx >= 0.8 and h <= 1 and drain > 0.1
+trigger-2024100914,0.0,0,0.18,idx >= 0.9 and h <= 1 and drain > 0.3
+trigger-2024100915,0.0,0,0.18,idx >= 0.95 and h <= 1 and drain > 0.7
+trigger-2024100916,0.0,0,0.18,idx >= 0.9 and h <= 1 and drain > 1.1
+trigger-2024100917,0.0,0,0.27,idx >= 0.8 and h <= 1 and drain > 1.7
+trigger-2024101012,0.0,1,0.85,idx <= 0.0 and h > 18 and drain == 0
+trigger-2024101013,0.0,1,0.8,idx <= 0.0 and h > 19 and drain < 0.3
+trigger-2024101014,0.0,1,0.75,idx <= 0.0 and h > 20 and drain < 0.7
+trigger-2024101015,0.0,1,0.7,idx <= 0.0 and h > 21 and drain < 1.0
+trigger-2024101016,0.0,1,0.65,idx <= 0.0 and h > 22 and drain < 1.5
+trigger-2024101017,0.0,0,0.4,idx <= 0.0 and h > 0.5 and rad > 3.0
+trigger-2024101112,1.0,0,0.3,idx >= -0.2 and h <= 1 and drain <= 0.01
+trigger-2024101113,1.0,0,0.3,idx >= -0.3 and h <= 1 and drain <= 0.1
+trigger-2024101114,1.0,0,0.25,idx >= -0.4 and h <= 1 and drain <= 0.4
+trigger-2024101115,1.0,0,0.25,idx >= -0.5 and h <= 1 and drain <= 0.8
+trigger-2024101116,1.0,0,0.25,idx >= -0.6 and h <= 1 and drain <= 1.3
+trigger-2024101117,0.0,0,0.31,idx >= -0.1 and h <= 1 and drain <= 1.8
+trigger-2024101212,0.0,0,0.1,idx >= 0.5 and h <= 2 and drain > 0
+trigger-2024101213,0.0,0,0.15,idx >= 0.7 and h <= 1 and drain >= 0.05
+trigger-2024101214,0.0,0,0.2,idx >= 0.8 and h <= 1 and drain >= 0.2
+trigger-2024101215,0.0,0,0.2,idx >= 0.9 or (drain >= 0.6 and dprobe >= -0.1)
+trigger-2024101216,0.0,0,0.25,idx >= 0.85 and drain >= 1.0 and dprobe >= -0.05
+trigger-2024101217,1.0,0,0.3,idx >= 0.8 or (drain >= 1.2 and h <= 1)
+trigger-2024101312,0.0,0,0.33,idx >= -0.1 and h <= 1.0 and rad >= 1.5
+trigger-2024101313,0.0,0,0.33,idx >= 0.8 and h <= 1.0 and drain >= 0.05
+trigger-2024101314,1.0,0,0.27,idx >= 0.85 and h <= 0.5 and dprobe >= 0.5
+trigger-2024101315,0.0,0,0.27,idx >= 0.9 and h <= 0.5 and dprobe >= 0.6
+trigger-2024101316,0.0,0,0.2,idx >= 0.8 and h <= 1.0 and drain >= 0.8
+trigger-2024101317,0.0,0,0.27,idx >= 0.8 and h <= 1.0 and dprobe >= -0.1
+trigger-2024101812,0.0,1,0.85,idx <= 0.1 and h >= 19 and drain == 0
+trigger-2024101813,0.0,1,0.8,idx <= 0.1 and h >= 20 and drain <= 0.02
+trigger-2024101814,0.0,1,0.75,idx <= 0.1 and h >= 21 and drain <= 0.15
+trigger-2024101815,0.0,1,0.7,idx <= 0.1 and h >= 22 and drain <= 0.6
+trigger-2024101816,0.0,1,0.65,idx <= 0.15 and h >= 23 and drain <= 0.5
+trigger-2024101817,0.0,0,0.22,idx <= 0.2 and h >= 0.4 and rad >= 6.0 and drain <= 0.4
+trigger-2024101912,1.0,1,0.85,idx <= 0.3 and h > 20 and drain == 0 and dprobe < 0
+trigger-2024101913,1.0,1,0.7,idx <= 0.8 or (h > 20 and dprobe < -0.05)
+trigger-2024101914,1.0,1,0.65,idx <= 0.9 and h > 0.5
+trigger-2024101915,1.0,1,0.6,idx <= 0.85 and h > 1
+trigger-2024101916,1.0,1,0.55,idx <= 0.8 and h > 2
+trigger-2024101917,1.0,1,0.5,idx <= 0.85 and h > 1
+trigger-2024102012,1.0,1,0.85,idx <= -0.1 and h > 22 and drain == 0 and dprobe < -0.1
+trigger-2024102013,0.0,1,0.8,idx <= 0.0 and h > 23 and rad > 1.0 and dprobe < -0.1
+trigger-2024102014,0.0,1,0.75,idx <= 0.1 or (dprobe < -0.05 and h > 0.5)
+trigger-2024102015,0.0,1,0.7,idx <= 0.2 and (h > 1 or rad > 4.0) and dprobe < 0.0
+trigger-2024102016,0.0,1,0.65,idx <= 0.3 and h > 1 and dprobe < 0.0
+trigger-2024102017,0.0,1,0.6,idx <= 0.4 and h > 1 and (drain < 0.1 or rad < 6.0)
+trigger-2024102112,1.0,1,0.85,idx <= 0.1 and h > 18 and rad < 2.0 and drain == 0 and irr == 0 and dprobe < -0.1
+trigger-2024102113,1.0,1,0.8,idx <= 0.2 and h > 19 and rad < 3.0 and drain < 0.05 and irr < 3 and dprobe < -0.05
+trigger-2024102114,0.0,1,0.75,idx <= 0.3 and h > 20 and rad < 4.0 and drain < 0.1 and irr < 5 and dprobe < 0
+trigger-2024102115,0.0,1,0.7,idx <= 0.4 and h > 21 and rad < 4.5 and drain < 0.2 and irr < 7 and dprobe < 0
+trigger-2024102116,0.0,1,0.65,idx <= 0.6 and h > 22 and rad < 4.8 and drain < 0.3 and irr < 10 and dprobe < -0.1
+trigger-2024102117,0.0,1,0.6,idx <= 0.7 and h > 23 and rad < 5.0 and drain < 0.5 and irr < 12 and dprobe < -0.1
+trigger-2024102212,1.0,0,0.15,idx >= -0.1 and h <= 1 and rad >= 1.0 and drain >= 0.0 and irr >= 1 and dprobe >= 0.1
+trigger-2024102213,1.0,0,0.1,idx >= 0.8 and h <= 1 and rad >= 2.0 and drain >= 0.01 and irr >= 2 and dprobe >= 0.4
+trigger-2024102214,1.0,0,0.12,idx >= 0.7 and h <= 1.5 and rad >= 3.0 and drain >= 0.05 and irr >= 3 and dprobe >= 0.3
+trigger-2024102215,1.0,0,0.15,idx >= 0.6 and h <= 2 and rad >= 3.8 and drain >= 0.1 and irr >= 5 and dprobe >= 0.2
+trigger-2024102216,1.0,0,0.16,idx >= 0.5 and h <= 2.5 and rad >= 4.2 and drain >= 0.15 and irr >= 7 and dprobe >= 0.1
+trigger-2024102217,1.0,0,0.18,idx >= 0.4 and h <= 3 and rad >= 4.5 and drain >= 0.2 and irr >= 9 and dprobe >= 0.0
+trigger-2024102312,0.0,0,0.15,idx >= -0.1 and h <= 1.0 and irr >= 2
+trigger-2024102313,0.0,0,0.1,idx >= 0.7 and h <= 1.0 and drain >= 0.01
+trigger-2024102314,1.0,0,0.1,idx >= 0.8 and h <= 1.0 and drain >= 0.1 and dprobe >= -0.05
+trigger-2024102315,0.0,0,0.1,idx >= 0.8 and h <= 1.0 and drain >= 0.2 and rad >= 6.0
+trigger-2024102316,1.0,0,0.1,idx >= 0.8 and h <= 1.0 and drain >= 0.8 and irr >= 10
+trigger-2024102317,1.0,0,0.1,idx >= 0.8 and h <= 1.0 and drain >= 1.5 and irr >= 14
+trigger-2024102412,1.0,0,0.1,idx >= 0.5 and h <= 1 and drain > 0.01
+trigger-2024102413,1.0,0,0.15,idx >= 0.7 and h <= 1 and drain > 0.1
+trigger-2024102414,1.0,0,0.2,idx >= 0.8 and h <= 1 and drain > 0.2
+trigger-2024102415,1.0,0,0.25,idx >= 0.85 and h <= 1 and drain > 0.4
+trigger-2024102416,1.0,0,0.3,idx >= 0.9 and h <= 1 and drain > 0.6
+trigger-2024102417,1.0,0,0.35,idx >= 0.85 and h <= 1.5 and drain > 0.8
+trigger-2024102512,1.0,0,0.1,idx >= 0.8 and h <= 1 and rad >= 2.0 and drain >= 0.02
+trigger-2024102513,1.0,0,0.15,idx >= 0.85 and h <= 1 and rad >= 3.0 and drain >= 0.1
+trigger-2024102514,1.0,0,0.15,idx >= 0.85 and h <= 1 and rad >= 4.5 and drain >= 0.4
+trigger-2024102515,1.0,0,0.2,idx >= 0.85 and h <= 1 and rad >= 6.0 and drain >= 0.8
+trigger-2024102516,1.0,0,0.2,idx >= 0.85 and h <= 1 and rad >= 7.0 and drain >= 1.3
+trigger-2024102517,0.0,0,0.25,idx >= 0.85 and h <= 1 and rad >= 8.0 and drain >= 1.8
+trigger-2024102612,0.0,0,0.1,idx >= 0.8 and h <= 0.3 and rad >= 2.0 and drain <= irr * 0.1
+trigger-2024102613,1.0,0,0.15,idx >= 0.8 and h <= 0.3 and rad >= 3.0 and drain >= irr * 0.05
+trigger-2024102614,1.0,0,0.18,idx >= 0.8 and h <= 0.3 and rad >= 4.5 and drain >= irr * 0.08
+trigger-2024102615,0.0,0,0.2,idx >= 0.8 and h <= 0.2 and rad >= 6.0 and drain >= irr * 0.1
+trigger-2024102616,0.0,0,0.22,idx >= 0.9 and h <= 0.2 and rad >= 7.0 and drain >= irr * 0.12
+trigger-2024102617,0.0,0,0.25,idx >= 0.9 and h <= 0.3 and rad >= 8.0 and drain >= irr * 0.14
+trigger-2024102712,0.0,0,0.15,idx >= 0.8 and h <= 1 and drain > 0.2
+trigger-2024102713,0.0,0,0.12,idx >= 0.9 and h <= 1 and drain > 0.7
+trigger-2024102714,0.0,0,0.1,idx >= 0.95 and h <= 1 and drain > 1.2
+trigger-2024102715,0.0,0,0.12,idx >= 0.9 and h <= 1 and drain > 1.6
+trigger-2024102716,1.0,0,0.15,idx >= 0.95 and h <= 1 and drain > 2.0
+trigger-2024102717,0.0,0,0.2,idx >= 0.85 and h <= 1.5 and drain > 2.5
+trigger-2024102812,0.0,0,0.2,idx >= -0.5 and h <= 1 and rad >= 1.5 and drain >= 0.1 and irr >= 2
+trigger-2024102813,0.0,0,0.15,idx >= -0.3 and h <= 1 and rad >= 2.5 and drain >= 0.3 and irr >= 4
+trigger-2024102814,0.0,0,0.1,idx >= -0.2 and h <= 1 and rad >= 4.0 and drain >= 0.8 and irr >= 7 and dprobe >= -0.1
+trigger-2024102815,0.0,0,0.1,idx >= 0.0 and h <= 1 and rad >= 5.5 and drain >= 1.3 and irr >= 10 and dprobe >= -0.1
+trigger-2024102816,0.0,0,0.15,idx >= 0.1 and h <= 1 and rad >= 6.5 and drain >= 1.8 and irr >= 12 and dprobe >= -0.1
+trigger-2024102817,0.0,0,0.2,idx >= 0.2 and h <= 1 and rad >= 7.5 and drain >= 2.3 and irr >= 14 and dprobe >= -0.05
+trigger-2024102912,1.0,1,0.85,idx <= 0.1 and h > 18 and rad < 1.5 and drain == 0
+trigger-2024102913,1.0,1,0.8,idx <= 0.1 and h > 19 and rad < 3.0 and drain < 0.1
+trigger-2024102914,0.0,1,0.75,idx <= 0.0 and h > 20 and drain < 0.3 and dprobe < 0
+trigger-2024102915,0.0,1,0.7,idx <= 0.0 and h > 21 and drain < 0.6 and dprobe < 0
+trigger-2024102916,0.0,1,0.65,idx <= 0.2 and h > 10 and drain < 0.8 and irr < 10
+trigger-2024102917,1.0,0,0.25,idx <= 0.8 and h > 0.5 and drain < 2.0 and dprobe >= -0.1
+trigger-2024103012,1.0,0,0.2,idx >= 0.5 and h <= 1 and drain > 0.05
+trigger-2024103013,1.0,0,0.15,idx >= 0.8 and h <= 1 and drain > 0.2
+trigger-2024103014,1.0,0,0.2,idx >= 0.85 and h <= 1 and drain > 0.4
+trigger-2024103015,1.0,0,0.2,idx >= 0.9 and h <= 1 and drain > 0.6
+trigger-2024103016,1.0,0,0.25,idx >= 0.7 and h <= 1.5 and drain > 0.8
+trigger-2024103017,0.0,0,0.3,idx >= 0.6 and h <= 1.5 and drain > 1.0
+trigger-2024103112,1.0,0,0.18,idx >= 0.7 and h <= 1 and rad >= 1.0 and drain >= 0.3 and irr >= 3 and dprobe >= -0.1
+trigger-2024103113,0.0,0,0.22,idx >= 0.8 and h <= 1 and rad >= 1.8 and drain >= 0.6 and irr >= 6 and dprobe >= -0.1
+trigger-2024103114,0.0,0,0.24,idx >= 0.85 and h <= 1 and rad >= 2.8 and drain >= 1.0 and irr >= 9 and dprobe >= -0.05
+trigger-2024103115,0.0,0,0.23,idx >= 0.9 and h <= 1.5 and rad >= 3.0 and drain >= 1.5 and irr >= 12 and dprobe >= -0.05
+trigger-2024103116,0.0,0,0.21,idx >= 0.85 and h <= 1 and rad >= 3.2 and drain >= 1.8 and irr >= 14 and dprobe >= -0.1
+trigger-2024103117,0.0,0,0.25,idx >= 0.75 and h <= 2 and rad >= 3.2 and drain >= 2.0 and irr >= 14 and dprobe >= -0.15
+trigger-2024110112,0.0,0,0.5,idx >= 0.0 and h <= 1.0 and rad >= 1.0 and drain >= 0.0 and irr >= 1.0 and dprobe >= -0.1
+trigger-2024110113,0.0,0,0.3,idx >= 0.8 and h <= 1.0 and rad >= 1.5 and drain >= 0.1 and irr >= 3.0 and dprobe >= -0.1
+trigger-2024110114,0.0,0,0.28,idx >= 0.85 and h <= 1.0 and rad >= 2.0 and drain >= 0.5 and irr >= 5.0 and dprobe >= -0.1
+trigger-2024110115,0.0,0,0.25,idx >= 0.9 and h <= 1.0 and rad >= 2.3 and drain >= 0.8 and irr >= 7.0 and dprobe >= -0.05
+trigger-2024110116,0.0,0,0.24,idx >= 0.92 and h <= 1.0 and rad >= 2.5 and drain >= 1.0 and irr >= 8.0 and dprobe >= -0.05
+trigger-2024110117,0.0,0,0.25,idx >= 0.8 and h <= 2.0 and rad >= 2.5 and drain >= 1.1 and irr >= 8.0 and dprobe >= -0.1
+trigger-2024110212,1.0,0,0.15,idx >= 0.5 and h <= 1 and drain >= 0.2
+trigger-2024110213,1.0,0,0.2,idx >= 0.6 and h <= 1 and drain >= 0.5
+trigger-2024110214,1.0,0,0.25,idx >= 0.7 and h <= 1 and drain >= 0.8
+trigger-2024110215,1.0,0,0.3,idx >= 0.75 and h <= 1 and drain >= 1.0 and rad >= 2.5
+trigger-2024110216,1.0,0,0.35,idx >= 0.8 and h <= 1 and drain >= 1.2 and rad >= 3.0
+trigger-2024110217,1.0,0,0.38,idx >= 0.7 and h <= 2 and drain >= 1.4 and rad >= 3.1
+trigger-2024110312,1.0,0,0.2,idx >= 0.8 and h <= 1 and rad >= 2.0 and drain >= 0.2
+trigger-2024110313,1.0,0,0.25,idx >= 0.85 and h <= 1 and rad >= 3.0 and drain >= 0.5
+trigger-2024110314,0.0,0,0.28,idx >= 0.88 and h <= 1 and rad >= 4.0 and drain >= 1.0 and dprobe >= -0.1
+trigger-2024110315,1.0,0,0.3,idx >= 0.9 and h <= 1 and rad >= 5.0 and drain >= 1.5 and dprobe >= -0.1
+trigger-2024110316,0.0,0,0.32,idx >= 0.92 and h <= 1 and rad >= 6.0 and drain >= 2.0
+trigger-2024110317,0.0,0,0.35,idx >= 0.85 and h <= 2 and rad >= 6.2 and drain >= 2.4
+trigger-2024110412,1.0,0,0.2,idx >= 0.8 and h <= 1.5 and rad >= 2.5 and drain >= 0.5
+trigger-2024110413,1.0,0,0.25,idx >= 0.85 and h <= 1.5 and drain >= 1.0 and dprobe >= -0.1
+trigger-2024110414,1.0,0,0.3,idx >= 0.8 and h <= 1.5 and drain >= 1.5 and rad >= 5.0
+trigger-2024110415,0.0,0,0.3,idx >= 0.85 and h <= 1.5 and drain >= 2.0 and dprobe >= -0.1
+trigger-2024110416,1.0,0,0.35,idx >= 0.8 and h <= 1.5 and drain >= 2.5 and rad >= 6.5
+trigger-2024110417,1.0,0,0.4,idx >= 0.75 and h <= 2.0 and drain >= 2.6 and rad >= 6.8
+trigger-2024110512,1.0,0,0.15,idx >= 0.8 and h <= 1 and rad >= 2.5 and drain >= 0.1
+trigger-2024110513,1.0,0,0.2,idx >= 0.8 and h <= 1 and rad >= 4.0 and drain >= 0.8
+trigger-2024110514,1.0,0,0.25,idx >= 0.7 and h <= 1 and rad >= 5.0 and drain >= 1.2
+trigger-2024110515,1.0,0,0.3,idx >= 0.8 and h <= 1 and drain >= 2.0 and dprobe >= -0.1
+trigger-2024110516,1.0,0,0.3,idx >= 0.75 and h <= 1.5 and drain >= 2.4 and dprobe >= -0.15
+trigger-2024110517,0.0,0,0.35,idx >= 0.7 and h <= 2 and drain >= 2.6 and rad >= 6.5
+trigger-2024110612,0.0,0,0.15,idx >= 0.8 and h <= 0.5 and rad >= 2.5 and drain >= 0.5
+trigger-2024110613,0.0,0,0.2,idx >= 0.8 and h <= 0.5 and rad >= 4.0 and drain >= 1.0
+trigger-2024110614,0.0,0,0.25,idx >= 0.8 and h <= 0.5 and rad >= 5.0 and drain >= 1.5
+trigger-2024110615,0.0,0,0.3,idx >= 0.9 and h <= 0.5 and rad >= 5.8 and drain >= 2.0
+trigger-2024110616,0.0,0,0.32,idx >= 0.85 and h <= 1.0 and rad >= 6.2 and drain >= 2.4
+trigger-2024110617,0.0,0,0.35,idx >= 0.75 and h <= 1.5 and rad >= 6.4 and drain >= 2.6
+trigger-2024110712,0.0,0,0.15,idx >= 0.5 and h <= 1 and drain >= 0.1
+trigger-2024110713,0.0,0,0.2,idx >= 0.7 and h <= 1 and drain >= 0.2
+trigger-2024110714,0.0,0,0.25,idx >= 0.8 and h <= 1 and drain >= 0.3
+trigger-2024110715,0.0,0,0.3,idx >= 0.9 and h <= 1 and drain >= 0.8
+trigger-2024110716,0.0,0,0.35,idx >= 0.85 and h <= 1.5 and drain >= 1.0
+trigger-2024110717,0.0,0,0.4,idx >= 0.75 and h <= 2 and drain >= 1.1
+trigger-2024110812,0.0,0,0.2,idx >= 0.5 and h <= 1 and drain >= 0.5
+trigger-2024110813,0.0,0,0.25,idx >= 0.6 and h <= 1 and drain >= 0.8
+trigger-2024110814,0.0,0,0.3,idx >= 0.7 and h <= 1 and drain >= 1.0
+trigger-2024110815,0.0,0,0.35,idx >= 0.8 and h <= 1 and drain >= 1.2
+trigger-2024110816,0.0,0,0.33,idx >= 0.75 and h <= 1.5 and drain >= 1.5
+trigger-2024110817,0.0,0,0.31,idx >= 0.7 and h <= 2 and drain >= 1.8
+trigger-2024110912,0.0,0,0.2,idx >= 0.4 and h <= 1 and rad >= 0.4 and drain >= 0.04 and irr >= 2 and dprobe >= -0.1
+trigger-2024110913,0.0,0,0.2,idx >= 0.6 and h <= 1 and rad >= 1.0 and drain >= 0.1 and irr >= 4 and dprobe >= -0.1
+trigger-2024110914,0.0,0,0.25,idx >= 0.7 and h <= 1 and rad >= 1.8 and drain >= 0.3 and irr >= 6 and dprobe >= -0.1
+trigger-2024110915,0.0,0,0.3,idx >= 0.8 and h <= 1 and rad >= 2.5 and drain >= 0.6 and irr >= 8 and dprobe >= -0.1
+trigger-2024110916,0.0,0,0.35,idx >= 0.7 and h <= 1.5 and rad >= 3.0 and drain >= 1.0 and irr >= 10 and dprobe >= -0.1
+trigger-2024110917,0.0,0,0.4,idx >= 0.6 and h <= 2.0 and rad >= 3.5 and drain >= 1.1 and irr >= 12 and dprobe >= -0.2
+trigger-2024111012,0.0,0,0.2,idx >= 0.8 and h <= 1 and drain >= 0.04
+trigger-2024111013,0.0,0,0.25,idx >= 0.7 and h <= 1.5 and drain >= 0.05
+trigger-2024111014,1.0,0,0.3,idx >= 0.6 and h <= 1.5 and drain >= 0.1 and rad >= 1.8
+trigger-2024111016,0.0,0,0.35,idx >= 0.8 and h <= 1.2 and drain >= 0.8 and rad >= 2.2
+trigger-2024111017,0.0,0,0.4,idx >= 0.75 and h <= 1.5 and drain >= 1.0 and rad >= 2.3
+trigger-2024111112,1.0,0,0.2,idx >= 0.6 and h <= 1.5 and rad >= 0.8 and drain >= 0.2 and irr >= 4
+trigger-2024111113,1.0,0,0.25,idx >= 0.6 and h <= 1.5 and rad >= 1.0 and drain >= 0.25 and irr >= 4
+trigger-2024111114,1.0,0,0.3,idx >= 0.6 and h <= 1.5 and rad >= 1.5 and drain >= 0.5 and irr >= 6
+trigger-2024111115,1.0,0,0.3,idx >= 0.7 and h <= 1.2 and rad >= 1.8 and drain >= 0.8 and irr >= 8
+trigger-2024111116,1.0,0,0.35,idx >= 0.65 and h <= 1.5 and rad >= 2.0 and drain >= 1.0 and irr >= 10
+trigger-2024111117,1.0,0,0.4,idx >= 0.6 and h <= 2.0 and rad >= 2.2 and drain >= 1.1 and irr >= 11
+trigger-2024111212,0.0,1,0.85,idx <= 0.1 and h > 19 and rad < 1.0 and drain == 0
+trigger-2024111213,0.0,1,0.8,idx <= 0.2 and h > 14 and rad < 2.0 and drain < 0.5
+trigger-2024111214,0.0,1,0.75,idx <= 0.7 or (dprobe < 0 and h > 1.0)
+trigger-2024111215,0.0,1,0.7,idx <= 0.85 and dprobe < 0.05
+trigger-2024111216,1.0,0,0.35,"idx <= 0.75 or (dprobe < 0 and irr - min(irr, 12) < 5)"
+trigger-2024111217,1.0,0,0.4,idx <= 0.75 and drain < 2.5
+trigger-2024111312,0.0,0,0.2,idx >= 0.8 and h <= 1 and rad >= 1.5 and drain >= 0.0 and irr >= 1
+trigger-2024111313,0.0,0,0.15,idx >= 0.8 and h <= 1 and rad >= 2.5 and drain >= 0.2 and irr >= 4
+trigger-2024111314,0.0,0,0.25,idx >= 0.7 and h <= 1 and rad >= 3.5 and drain >= 0.5 and irr >= 6
+trigger-2024111315,0.0,0,0.2,idx >= 0.8 and h <= 1 and rad >= 4.5 and drain >= 1.0 and irr >= 8
+trigger-2024111316,0.0,0,0.3,idx >= 0.7 and h <= 1.5 and rad >= 5.0 and drain >= 1.2 and irr >= 10
+trigger-2024111317,0.0,0,0.35,idx >= 0.6 and h <= 2 and rad >= 5.2 and drain >= 1.4 and irr >= 11
+trigger-2024111412,0.0,0,0.2,idx >= 0.7 and h <= 1 and rad >= 1.0 and drain >= 0.1
+trigger-2024111413,0.0,0,0.15,idx >= 0.7 and h <= 1 and rad >= 2.0 and drain >= 0.3
+trigger-2024111414,0.0,0,0.18,idx >= 0.8 and h <= 1 and rad >= 3.0 and drain >= 0.5
+trigger-2024111415,0.0,0,0.2,idx >= 0.85 and h <= 1 and rad >= 4.0 and drain >= 0.7 and dprobe >= -0.05
+trigger-2024111416,0.0,0,0.25,idx >= 0.75 and h <= 1.5 and rad >= 4.5 and drain >= 1.0 and dprobe >= -0.1
+trigger-2024111417,0.0,0,0.3,idx >= 0.7 and h <= 2 and rad >= 5.0 and drain >= 1.2 and dprobe >= -0.15
+trigger-2024111512,0.0,0,0.15,idx >= 0.8 and h <= 1 and rad >= 1.5 and drain >= 0.2
+trigger-2024111513,0.0,0,0.18,idx >= 0.8 and h <= 1 and rad >= 2.5 and drain >= 0.3
+trigger-2024111514,0.0,0,0.22,idx >= 0.75 and h <= 1 and rad >= 3.5 and drain >= 0.5 and dprobe >= -0.05
+trigger-2024111515,0.0,0,0.2,idx >= 0.9 and h <= 1 and rad >= 4.5 and drain >= 0.6 and dprobe >= -0.05
+trigger-2024111516,0.0,0,0.25,idx >= 0.85 and h <= 2 and rad >= 5.0 and drain >= 1.0 and dprobe >= -0.08
+trigger-2024111517,0.0,0,0.3,idx >= 0.75 and h <= 2.5 and rad >= 5.2 and drain >= 1.2 and dprobe >= -0.1
+trigger-2024111612,1.0,1,0.85,idx <= 0.1 and h >= 20 and rad <= 2.0 and drain <= 0.1
+trigger-2024111613,0.0,1,0.75,idx <= 0.4 or (h >= 8 and drain <= 0.1)
+trigger-2024111614,1.0,1,0.7,idx <= 0.85 and drain <= 0.6
+trigger-2024111615,1.0,1,0.65,idx <= 0.9 and (drain - irr * 0.1) <= 0.6
+trigger-2024111616,1.0,1,0.7,idx <= 0.75 or (dprobe < -0.05 and drain < 1.0)
+trigger-2024111617,1.0,1,0.6,idx <= 0.8 or (h >= 1.5 and dprobe < -0.05)
+trigger-2024111712,1.0,0,0.2,idx >= 0.5 and h <= 1 and drain >= 0.1
+trigger-2024111713,1.0,0,0.25,idx >= 0.6 and h <= 1 and drain >= 0.3
+trigger-2024111714,1.0,0,0.3,idx >= 0.7 and h <= 1 and drain >= 0.5
+trigger-2024111715,1.0,0,0.35,idx >= 0.8 and h <= 1.5 and drain >= 0.7
+trigger-2024111716,1.0,0,0.3,idx >= 0.75 and h <= 2 and drain >= 1.0
+trigger-2024111717,1.0,0,0.35,idx >= 0.7 and h <= 3 and drain >= 1.1
+trigger-2024111812,0.0,0,0.2,idx >= 0.8 and h <= 1 and drain >= 0.2
+trigger-2024111813,0.0,0,0.25,idx >= 0.8 and h <= 1.5 and drain >= 0.3
+trigger-2024111814,0.0,0,0.3,idx >= 0.85 and h <= 1 and drain >= 0.6
+trigger-2024111815,0.0,0,0.3,idx >= 0.9 and h <= 1 and drain >= 1.0
+trigger-2024111816,0.0,0,0.35,idx >= 0.85 and h <= 1.2 and drain >= 1.3
+trigger-2024111817,0.0,0,0.4,idx >= 0.8 and h <= 2 and drain >= 1.5
+trigger-2024111912,0.0,0,0.2,idx >= 0.5 and h <= 1 and drain >= 0.0 and rad >= 1.0
+trigger-2024111913,0.0,0,0.15,idx >= 0.6 and h <= 1.5 and drain >= 0.1 and rad >= 1.5
+trigger-2024111914,0.0,0,0.18,idx >= 0.7 and h <= 1.5 and drain >= 0.3 and rad >= 2.0
+trigger-2024111915,0.0,0,0.2,idx >= 0.8 and h <= 2 and drain >= 0.5 and rad >= 2.5
+trigger-2024111916,0.0,0,0.25,idx >= 0.75 and h <= 2.5 and drain >= 1.0 and rad >= 3.0
+trigger-2024111917,0.0,0,0.3,idx >= 0.65 and h <= 3.0 and drain >= 1.1 and rad >= 3.2
+trigger-2024112012,1.0,0,0.15,idx >= 0.8 and h <= 1 and drain >= 0.02 and rad >= 0.1
+trigger-2024112013,0.0,0,0.2,idx >= 0.8 and h <= 1.5 and drain >= 0.1 and rad >= 0.5
+trigger-2024112014,0.0,0,0.25,idx >= 0.75 and h <= 1.5 and drain >= 0.3 and rad >= 1.0
+trigger-2024112015,0.0,0,0.3,idx >= 0.8 and h <= 2 and drain >= 0.5 and rad >= 1.5
+trigger-2024112016,0.0,0,0.35,idx >= 0.7 and h <= 2.5 and drain >= 0.8 and rad >= 2.0
+trigger-2024112017,0.0,0,0.4,idx >= 0.6 and h <= 3 and drain >= 1.0 and rad >= 2.5
+agrifusion-2024100712,0.0,0,0.33,idx >= -0.5 and h <= 5.5 and drain <= 0.04
+agrifusion-2024100713,1.0,1,0.67,idx >= 0.5 or (h <= 1.0 and dprobe > -0.1)
+agrifusion-2024100714,0.0,1,0.67,idx <= 0.0 and h >= 3.0 and dprobe <= -0.1
+agrifusion-2024100715,0.0,0,0.0,idx >= 0.0 and h <= 2.0
+agrifusion-2024100716,1.0,1,0.5,idx <= 0.0 or h >= 2.0
+agrifusion-2024100717,0.0,1,0.5,h >= 1.0 and drain <= 0.04
+agrifusion-2024100812,1.0,0,0.25,idx >= -1.0 and h <= 5.5 and rad >= 2.0 and drain == 0.00
+agrifusion-2024100813,1.0,1,0.75,idx >= 0.5 or (h <= 1.5 and dprobe > -0.1)
+agrifusion-2024100814,1.0,1,0.75,idx >= 0.0 and h <= 2.0 and dprobe > -0.3
+agrifusion-2024100815,0.0,0,0.0,idx >= -0.5 and h <= 2.5 and rad >= 7.0
+agrifusion-2024100816,0.0,0,0.25,idx >= -0.7 and h <= 3.0 and dprobe > -0.2
+agrifusion-2024100817,1.0,1,0.67,idx >= 0.0 or (h <= 1.0 and irr >= 3)
+agrifusion-2024100912,0.0,0,0.2,idx >= -1.0 and h <= 5.5 and rad >= 2.5 and drain <= 0.05
+agrifusion-2024100913,1.0,1,0.6,idx >= 0.5 or (h <= 1.5 and dprobe >= -0.2)
+agrifusion-2024100914,0.0,1,0.8,idx >= -0.3 and h <= 2.0 and rad >= 4.5
+agrifusion-2024100916,1.0,0,0.2,idx >= -1.0 and h <= 3.5 and irr >= 2
+agrifusion-2024100917,1.0,1,0.7,idx >= 0.0 or (h <= 1.0 and irr >= 3)
+agrifusion-2024101012,1.0,0,0.17,idx >= -1.0 and h >= 5.0 and rad >= 1.5 and drain <= 0.04 and irr == 1
+agrifusion-2024101013,1.0,1,0.33,idx >= 0.5 and h <= 1.0 and rad >= 2.0 and drain >= 0.03
+agrifusion-2024101014,0.0,1,0.67,idx >= 0.2 and h <= 2.0 and rad >= 4.0 and drain >= 0.03 and dprobe >= -0.1
+agrifusion-2024101015,0.0,0,0.0,idx >= -0.5 and h <= 3.0 and rad >= 5.0 and drain >= 0.03
+agrifusion-2024101016,0.0,0,0.33,idx >= -1.0 and h <= 4.0 and rad >= 6.0 and drain >= 0.03 and dprobe >= -0.3
+agrifusion-2024101017,0.0,1,0.4,idx >= -0.5 and h <= 5.0 and rad >= 8.0 and drain >= 0.03
+agrifusion-2024101112,1.0,0,0.15,idx >= -0.5 and h <= 5.5 and rad >= 1.5 and drain <= 0.05
+agrifusion-2024101113,1.0,1,0.7,idx >= 0.5 or (h >= 0.5 and h <= 2.5 and rad >= 3.0 and dprobe >= -0.1)
+agrifusion-2024101114,0.0,1,0.75,idx <= 0.8 and h >= 1.0 and dprobe <= 0.0
+agrifusion-2024101115,1.0,0,0.1,idx >= -0.1 and h <= 3.0 and irr >= 2
+agrifusion-2024101116,0.0,1,0.65,idx <= 0.0 or (h >= 2.5 and dprobe <= -0.15)
+agrifusion-2024101117,0.0,1,0.6,idx <= 0.8 and h >= 0.5
+agrifusion-2024101212,0.0,0,0.12,idx >= -0.5 and h <= 5.5 and drain <= 0.05 and dprobe >= -0.3
+agrifusion-2024101213,0.0,1,0.38,idx >= 0.8 and h <= 1.0 and rad >= 2.5 and drain >= 0.04
+agrifusion-2024101214,0.0,1,0.62,idx >= 0.6 and h <= 2.0 and rad >= 3.0 and abs(dprobe) <= 0.2
+agrifusion-2024101215,0.0,0,0.0,idx >= 0.0 and h <= 3.0 and rad >= 4.0 and drain >= 0.04
+agrifusion-2024101216,0.0,0,0.38,idx >= -0.5 and h <= 4.0 and irr >= 2
+agrifusion-2024101217,0.0,1,0.57,idx >= 0.4 and h <= 2.0 and drain >= 0.04 and dprobe >= -0.2
+agrifusion-2024101312,0.0,0,0.11,idx >= -0.5 and h <= 5.5 and drain <= 0.04
+agrifusion-2024101313,1.0,0,0.33,idx >= 0.8 and h <= 1.0 and irr >= 2
+agrifusion-2024101314,0.0,1,0.56,idx >= 0.5 and h <= 2.0 and drain >= 0.04
+agrifusion-2024101315,0.0,0,0.0,idx >= -0.1 and h <= 3.0 and irr >= 2
+agrifusion-2024101316,0.0,1,0.33,idx >= 0.0 and h <= 4.0 and drain >= 0.04
+agrifusion-2024101317,0.0,0,0.5,idx >= 0.5 and h <= 2.0 and irr >= 3
+agrifusion-2024101812,0.0,0,0.1,idx >= -1.0 and h <= 5.5 and rad >= 2.0 and drain <= 0.05 and irr == 1
+agrifusion-2024101813,0.0,0,0.3,idx >= 0.5 and h <= 1.5 and rad >= 3.5 and drain <= 0.05 and irr >= 2
+agrifusion-2024101814,0.0,1,0.67,idx >= 0.0 and h <= 2.0 and rad >= 4.5 and drain <= 0.05 and dprobe >= -0.2
+agrifusion-2024101815,0.0,1,0.25,idx >= -0.8 and h <= 3.5 and rad >= 5.0 and drain >= 0.04 and irr >= 2
+agrifusion-2024101816,0.0,0,0.31,idx >= -1.5 and h <= 4.5 and rad >= 6.0 and drain >= 0.04 and dprobe >= -0.4
+agrifusion-2024101817,0.0,1,0.42,idx >= -2.5 and h <= 5.0 and rad >= 7.0 and drain >= 0.04 and irr >= 2
+agrifusion-2024101912,0.0,0,0.1,idx >= -0.8 and h <= 5.5 and rad >= 1.0 and drain <= 0.04 and irr == 1 and dprobe >= -0.2
+agrifusion-2024101913,1.0,0,0.1,idx >= 0.5 and h <= 1.5 and rad >= 2.0 and drain >= 0.03 and irr == 2 and dprobe >= 0.0
+agrifusion-2024101914,0.0,1,0.7,idx >= 0.0 and h <= 2.5 and rad >= 3.0 and drain >= 0.03 and irr == 2 and dprobe >= -0.2
+agrifusion-2024101915,0.0,1,0.65,idx >= -0.5 and h <= 4.0 and rad >= 4.0 and irr == 2 and drain >= 0.03 and dprobe >= -0.3
+agrifusion-2024101916,0.0,0,0.3,idx >= -1.5 and h <= 5.0 and rad >= 5.0 and irr == 2 and drain >= 0.03 and dprobe >= -0.4
+agrifusion-2024101917,0.0,0,0.4,idx >= -1.0 and h <= 6.0 and rad >= 6.0 and irr == 2 and drain >= 0.03 and dprobe >= -0.5
+agrifusion-2024102012,0.0,0,0.07,idx >= -0.7 and h <= 5.5 and rad >= 1.0 and drain <= 0.04 and irr == 1
+agrifusion-2024102013,0.0,1,0.29,idx >= 0.9 and h <= 1.5 and rad >= 2.0 and drain >= 0.03 and dprobe >= -0.1
+agrifusion-2024102014,0.0,1,0.64,idx >= 0.4 and h <= 2.0 and rad >= 3.0 and drain >= 0.03 and dprobe >= -0.1
+agrifusion-2024102015,0.0,1,0.36,idx >= -0.2 and h <= 3.5 and rad >= 4.0 and drain >= 0.03 and irr == 2
+agrifusion-2024102016,0.0,0,0.33,idx >= -1.0 and h <= 4.5 and drain >= 0.03 and irr == 2 and dprobe >= -0.25
+agrifusion-2024102017,0.0,0,0.43,idx >= -2.5 and h <= 5.5 and rad >= 4.0 and drain >= 0.03 and irr == 2
+agrifusion-2024102112,1.0,0,0.07,idx >= -0.5 and h <= 5.5 and drain >= 0.03 and dprobe >= -0.2
+agrifusion-2024102113,0.0,1,0.33,idx >= 0.8 and h <= 1.5 and rad >= 2.0 and dprobe >= 0.0
+agrifusion-2024102114,0.0,1,0.6,idx >= 0.3 and h <= 2.0 and drain >= 0.03 and dprobe >= -0.1
+agrifusion-2024102115,0.0,1,0.33,idx >= -0.3 and h <= 3.5 and rad >= 3.0 and dprobe >= -0.25
+agrifusion-2024102116,0.0,1,0.31,idx >= 0.2 and h <= 4.5 and drain >= 0.07 and dprobe >= -0.2
+agrifusion-2024102117,0.0,1,0.4,idx >= 0.0 and h <= 5.0 and rad >= 4.0 and dprobe >= -0.25
+agrifusion-2024102212,0.0,0,0.06,idx >= 0.5 and h <= 5 and drain >= 0.03
+agrifusion-2024102213,0.0,0,0.31,idx >= 0.8 and h <= 2 and rad >= 1.0
+agrifusion-2024102214,0.0,1,0.56,idx >= 0.5 and h <= 2.5 and drain >= 0.03
+agrifusion-2024102215,1.0,1,0.31,idx >= -0.5 and h <= 3.5 and drain >= 0.03
+agrifusion-2024102216,1.0,1,0.29,idx >= 0.0 and h <= 4.5 and drain >= 0.05
+agrifusion-2024102217,1.0,1,0.44,idx >= 0.0 and h <= 5.0 and drain >= 0.05
+agrifusion-2024102312,0.0,0,0.06,idx >= -0.5 and h <= 5.5 and rad >= 1.0 and drain >= 0.03 and irr >= 1
+agrifusion-2024102313,1.0,1,0.35,idx >= 0.5 and h <= 1.5 and rad >= 2.0 and drain >= 0.03 and irr >= 2
+agrifusion-2024102314,0.0,1,0.53,idx >= 0.0 and h <= 2.5 and rad >= 3.0 and drain >= 0.03 and irr >= 2
+agrifusion-2024102315,0.0,0,0.35,idx >= -0.5 and h <= 3.5 and rad >= 4.0 and drain >= 0.03 and irr >= 2
+agrifusion-2024102316,0.0,1,0.33,idx >= 0.0 and h <= 4.0 and rad >= 5.0 and drain >= 0.05 and irr >= 2
+agrifusion-2024102317,0.0,1,0.47,idx >= 0.0 and h <= 3.0 and rad >= 6.0 and drain >= 0.06 and irr >= 2
+agrifusion-2024102412,1.0,0,0.06,idx >= -0.5 and h <= 6 and rad >= 1.0 and drain >= 0.03 and irr == 1 and dprobe >= -0.1
+agrifusion-2024102413,1.0,1,0.39,idx >= 0.4 and h <= 2.0 and rad >= 2.0 and drain >= 0.03 and irr == 2 and dprobe >= 0.0
+agrifusion-2024102414,1.0,1,0.56,idx >= 0.0 and h <= 2.5 and rad >= 3.0 and drain >= 0.03 and irr == 2 and dprobe >= -0.2
+agrifusion-2024102415,1.0,1,0.39,idx >= -0.5 and h <= 4.0 and rad >= 3.5 and drain >= 0.03 and irr == 2 and dprobe >= -0.3
+agrifusion-2024102416,0.0,0,0.32,idx >= -1.0 and h <= 5.0 and rad >= 4.0 and drain >= 0.04 and irr == 2 and dprobe >= -0.4
+agrifusion-2024102417,0.0,0,0.44,idx >= -1.0 and h <= 6.0 and rad >= 4.5 and drain >= 0.04 and irr == 2 and dprobe >= -0.3
+agrifusion-2024102512,0.0,0,0.05,idx >= -0.5 and h <= 5.5 and rad >= 1.0 and drain >= 0.03 and irr >= 1
+agrifusion-2024102513,1.0,1,0.42,idx >= 0.5 and h <= 1.5 and rad >= 3.0 and drain >= 0.03 and irr >= 2
+agrifusion-2024102514,0.0,1,0.58,idx >= 0.2 and h <= 2.0 and rad >= 4.5 and drain >= 0.03 and irr >= 2
+agrifusion-2024102515,0.0,0,0.37,idx >= -0.5 and h <= 3.5 and rad >= 6.0 and drain >= 0.04 and irr >= 2
+agrifusion-2024102516,0.0,0,0.3,idx >= -0.8 and h <= 4.0 and rad >= 7.0 and drain >= 0.03 and irr >= 2
+agrifusion-2024102517,0.0,1,0.47,idx >= 0.0 and h <= 2.0 and rad >= 8.0 and drain >= 0.03 and irr >= 2
+agrifusion-2024102612,0.0,0,0.05,idx >= -0.6 and h <= 6 and rad >= 1.5 and drain == 0.04 and irr == 1
+agrifusion-2024102613,0.0,1,0.45,idx <= 0.9 and h >= 0.5 and h <= 1.5 and rad >= 2.5 and drain == 0.04 and irr == 2 and dprobe > -0.1
+agrifusion-2024102614,0.0,1,0.6,idx <= 0.6 and h >= 1.5 and h <= 2.5 and rad >= 4.0 and drain == 0.04 and irr == 2 and dprobe < 0.1
+agrifusion-2024102615,0.0,0,0.35,idx >= -0.3 and h >= 2.5 and h <= 3.5 and rad >= 5.5 and drain == 0.04 and irr == 2
+agrifusion-2024102616,0.0,0,0.29,idx >= -0.8 and h >= 3.5 and h <= 4.5 and rad >= 7.0 and drain <= 0.08 and irr == 2
+agrifusion-2024102617,0.0,0,0.45,idx >= 0.2 and h <= 2.0 and irr == 3 and drain >= 0.06 and rad >= 8.0
+agrifusion-2024102712,0.0,0,0.05,idx >= -0.5 and h <= 5.5 and rad >= 1.5 and drain >= 0.03 and irr == 1
+agrifusion-2024102713,0.0,1,0.43,idx >= 0.7 and h <= 1.0 and rad >= 3.0 and drain >= 0.03 and irr == 2
+agrifusion-2024102714,0.0,1,0.62,idx >= 0.3 and h <= 2.0 and rad >= 4.0 and drain >= 0.03 and irr == 2
+agrifusion-2024102715,0.0,0,0.33,idx >= -0.2 and h <= 3.0 and rad >= 5.5 and drain >= 0.04 and irr == 2
+agrifusion-2024102716,0.0,0,0.27,idx >= -1.0 and h <= 4.0 and rad >= 6.5 and drain >= 0.04 and irr == 2
+agrifusion-2024102717,1.0,0,0.43,idx >= 0.5 and h <= 1.0 and rad >= 7.0 and drain >= 0.05 and irr == 3
+agrifusion-2024102812,0.0,0,0.1,idx >= -0.5 and h <= 6 and rad >= 1.5 and drain >= 0.03 and irr >= 1
+agrifusion-2024102814,0.0,1,0.64,idx >= 0.4 and h <= 2.5 and rad >= 4.0 and dprobe >= -0.25
+agrifusion-2024102815,1.0,0,0.32,idx >= -0.3 and h <= 4 and drain >= 0.04 and irr >= 2
+agrifusion-2024102816,0.0,0,0.3,idx >= -1.0 and h <= 5 and drain >= 0.04 and rad >= 6.0
+agrifusion-2024102817,0.0,1,0.45,idx >= 0.2 and h <= 2 and drain >= 0.05 and irr >= 2
+agrifusion-2024102912,0.0,0,0.1,idx >= 0.5 and h <= 2 and drain > 0
+agrifusion-2024102913,0.0,0,0.2,idx >= 0.8 and h <= 2 and rad >= 3.0
+agrifusion-2024102914,0.0,1,0.6,idx >= 0.4 and h <= 2.5 and drain >= 0.04
+agrifusion-2024102915,1.0,0,0.3,idx >= -0.1 and h <= 3.5 and dprobe >= -0.2
+agrifusion-2024102916,1.0,1,0.33,idx >= 0.0 and h <= 4.0 and irr >= 2
+agrifusion-2024102917,0.0,1,0.48,idx >= 0.2 and h <= 2 and drain >= 0.07
+agrifusion-2024103012,1.0,0,0.1,idx >= 0.5 and h <= 3 and drain >= 0.03 and dprobe >= -0.1
+agrifusion-2024103013,0.0,1,0.6,idx >= 0.4 and h <= 2 and rad >= 2.5 and drain >= 0.03
+agrifusion-2024103014,0.0,1,0.58,idx >= 0.3 and h <= 2.5 and rad >= 4.0 and dprobe >= -0.15
+agrifusion-2024103015,0.0,0,0.3,idx >= -0.1 and h <= 3 and rad >= 5.5 and drain >= 0.04
+agrifusion-2024103016,0.0,1,0.32,idx >= -0.5 and h <= 4 and drain >= 0.03
+agrifusion-2024103017,0.0,1,0.46,idx >= 0.2 and h <= 2 and rad >= 7.0 and drain >= 0.05
+agrifusion-2024103112,0.0,0,0.1,idx >= 0.5 and h <= 3 and rad >= 1.5
+agrifusion-2024103113,1.0,0,0.15,idx >= 0.4 and h <= 2 and drain >= 0.03
+agrifusion-2024103114,1.0,0,0.2,idx >= 0.3 and h <= 2.5 and dprobe >= -0.15
+agrifusion-2024103115,0.0,0,0.25,idx >= 0.0 and h <= 3 and rad >= 3.0
+agrifusion-2024103116,0.0,0,0.3,idx >= 0.4 and h <= 4 and drain >= 0.05
+agrifusion-2024103117,0.0,0,0.35,idx >= 0.4 and h <= 3.5 and dprobe >= -0.1
+agrifusion-2024110112,0.0,0,0.08,idx >= 0.5 and h <= 3 and drain >= 0.03
+agrifusion-2024110113,0.0,0,0.4,idx >= 0.8 and h <= 2 and rad >= 1.0
+agrifusion-2024110114,1.0,0,0.54,idx >= 0.4 and h <= 2.5 and drain >= 0.04
+agrifusion-2024110115,1.0,0,0.31,idx >= 0.0 and h <= 3.5 and dprobe >= -0.15
+agrifusion-2024110116,1.0,1,0.37,idx >= 0.2 and h <= 4.0 and drain >= 0.04
+agrifusion-2024110117,0.0,1,0.5,idx >= 0.0 and h <= 5.0 and rad >= 2.5
+agrifusion-2024110212,0.0,1,0.89,idx >= 0.0 and h > 5.0 and rad >= 0.5 and drain >= 0.03 and irr == 1
+agrifusion-2024110213,1.0,0,0.12,idx >= 0.5 and h <= 1.5 and rad >= 1.5 and drain >= 0.03 and irr >= 2
+agrifusion-2024110214,0.0,0,0.18,idx >= 0.3 and h <= 2.0 and rad >= 2.0 and drain >= 0.03 and irr >= 2
+agrifusion-2024110215,0.0,1,0.75,idx >= -0.1 and h <= 3.0 and rad >= 2.3 and drain >= 0.04 and irr >= 2
+agrifusion-2024110216,1.0,1,0.68,idx >= 0.0 and h <= 4.0 and rad >= 2.5 and drain >= 0.04 and irr >= 2
+agrifusion-2024110217,1.0,0,0.22,idx >= 0.2 and h <= 5.0 and rad >= 2.8 and drain >= 0.05 and irr >= 2
+agrifusion-2024110312,0.0,0,0.11,idx >= 0.5 and h <= 2 and drain > 0
+agrifusion-2024110313,0.0,0,0.41,idx >= 0.8 and h <= 2 and rad >= 2.0
+agrifusion-2024110314,0.0,1,0.54,idx >= 0.6 and h <= 2.5 and drain >= 0.07
+agrifusion-2024110316,0.0,1,0.34,idx >= 0.0 and h <= 4.0 and irr >= 2
+agrifusion-2024110317,0.0,0,0.46,idx >= 0.2 and h <= 5.0 and rad >= 3.0
+agrifusion-2024110412,0.0,0,0.1,idx >= -0.3 and h <= 6.5 and rad >= 1.0 and drain >= 0.03
+agrifusion-2024110413,0.0,1,0.4,idx >= 0.5 and h <= 1.5 and rad >= 2.5 and drain >= 0.03
+agrifusion-2024110414,0.0,1,0.55,idx >= 0.2 and h <= 2.5 and rad >= 4.0 and drain >= 0.04
+agrifusion-2024110415,0.0,0,0.3,idx >= -0.1 and h <= 3.5 and rad >= 5.0 and drain >= 0.04
+agrifusion-2024110416,0.0,1,0.37,idx >= 0.0 and h <= 4.5 and rad >= 6.0 and drain >= 0.06
+agrifusion-2024110417,0.0,1,0.48,idx >= 0.1 and h <= 5.5 and rad >= 6.5 and drain >= 0.07
+agrifusion-2024110512,0.0,0,0.1,idx >= -0.5 and h <= 6.0 and rad >= 2.5 and drain >= 0.0 and irr == 1 and dprobe > -0.2
+agrifusion-2024110513,0.0,1,0.4,idx >= 0.0 and h <= 1.5 and rad >= 4.0 and drain >= 0.03 and irr >= 2 and dprobe > -0.1
+agrifusion-2024110514,0.0,0,0.5,idx >= 0.3 and h <= 2.0 and rad >= 5.0 and drain >= 0.03 and irr >= 2 and dprobe > -0.2
+agrifusion-2024110515,0.0,1,0.3,idx >= -0.2 and h <= 3.5 and rad >= 6.0 and drain >= 0.04 and irr >= 2 and dprobe > -0.3
+agrifusion-2024110516,0.0,1,0.39,idx >= -0.5 and h <= 4.5 and rad >= 6.5 and drain >= 0.06 and irr >= 2 and dprobe > -0.4
+agrifusion-2024110517,0.0,1,0.5,idx >= -0.8 and h <= 5.5 and rad >= 6.8 and drain >= 0.07 and irr >= 2 and dprobe > -0.5
+agrifusion-2024110612,0.0,0,0.1,idx >= -0.3 and h <= 6.0 and rad >= 2.5 and drain >= 0.0 and irr == 1
+agrifusion-2024110613,0.0,0,0.15,idx >= 0.5 and h <= 1.5 and rad >= 4.0 and drain >= 0.03 and dprobe >= 0.1
+agrifusion-2024110614,0.0,1,0.55,idx >= 0.2 and h <= 2.5 and rad >= 5.0 and drain >= 0.03 and dprobe >= -0.1
+agrifusion-2024110615,0.0,1,0.4,idx >= -0.1 and h <= 3.5 and rad >= 5.8 and drain >= 0.04 and irr == 2
+agrifusion-2024110616,0.0,1,0.6,idx >= 0.0 and h <= 4.0 and rad >= 6.2 and drain >= 0.04 and dprobe >= -0.3
+agrifusion-2024110617,0.0,1,0.7,idx >= -0.5 and h <= 5.0 and rad >= 6.3 and drain >= 0.06 and irr >= 2
+agrifusion-2024110712,0.0,0,0.1,idx >= -0.3 and h <= 6.0 and rad >= 2.5 and drain >= 0.03 and irr == 1 and dprobe > -0.1
+agrifusion-2024110713,0.0,0,0.15,idx >= 0.6 and h <= 1.0 and rad >= 4.0 and drain >= 0.03 and irr == 2 and dprobe > 0.0
+agrifusion-2024110714,0.0,1,0.5,idx >= 0.3 and h <= 2.0 and rad >= 5.0 and drain >= 0.03 and irr == 2 and dprobe > -0.2
+agrifusion-2024110715,0.0,0,0.3,idx >= -0.1 and h <= 3.0 and rad >= 5.8 and drain >= 0.04 and irr == 2 and dprobe > -0.3
+agrifusion-2024110716,0.0,1,0.36,idx >= 0.2 and h <= 4.0 and rad >= 6.5 and drain >= 0.06 and irr == 2 and dprobe > -0.35
+agrifusion-2024110717,0.0,1,0.5,idx >= 0.0 and h <= 5.0 and rad >= 6.8 and drain >= 0.07 and irr == 2 and dprobe > -0.4
+agrifusion-2024110812,0.0,0,0.12,idx >= -0.5 and h >= 5.5 and h <= 6.5 and rad >= 0.4 and rad <= 1.0 and drain == 0.04 and irr == 1 and dprobe >= -0.4
+agrifusion-2024110813,0.0,0,0.38,idx >= 0.5 and h <= 1.5 and rad >= 0.6 and rad <= 1.5 and drain >= 0.04 and drain <= 0.05 and irr == 2 and dprobe >= 0.0
+agrifusion-2024110814,0.0,1,0.52,idx >= 0.2 and idx <= 0.8 and h >= 1.5 and h <= 2.5 and rad >= 0.8 and rad <= 2.0 and drain >= 0.04 and irr == 2 and dprobe >= -0.3
+agrifusion-2024110815,0.0,1,0.31,idx >= -0.2 and h >= 2.5 and h <= 3.5 and rad >= 1.0 and rad <= 2.5 and drain >= 0.04 and irr == 2 and dprobe >= -0.4
+agrifusion-2024110816,0.0,1,0.38,idx >= 0.0 and h >= 3.5 and h <= 4.5 and rad >= 1.1 and rad <= 2.6 and drain >= 0.04 and drain <= 0.08 and irr == 2 and dprobe >= -0.4
+agrifusion-2024110817,0.0,1,0.52,idx >= -0.1 and h >= 4.5 and h <= 5.5 and rad >= 1.1 and rad <= 2.7 and drain >= 0.04 and drain <= 0.08 and irr == 2 and dprobe >= -0.4
+agrifusion-2024110912,0.0,1,0.85,idx >= -0.3 and h <= 6.2 and rad >= 0.4 and drain >= 0.04 and irr == 1 and dprobe >= -0.3
+agrifusion-2024110913,0.0,0,0.15,idx >= 0.5 and h <= 1.0 and rad >= 0.7 and drain >= 0.04 and irr == 2 and dprobe >= 0.2
+agrifusion-2024110914,0.0,1,0.65,idx >= 0.2 and h <= 2.0 and rad >= 0.9 and drain >= 0.04 and irr == 2 and dprobe >= -0.1
+agrifusion-2024110915,0.0,1,0.6,idx >= -0.1 and h <= 3.0 and rad >= 1.1 and drain >= 0.04 and irr == 2 and dprobe >= -0.2
+agrifusion-2024110916,0.0,0,0.35,idx >= 0.3 and h <= 4.0 and rad >= 1.2 and drain >= 0.05 and irr == 2 and dprobe >= -0.3
+agrifusion-2024110917,0.0,1,0.7,idx >= 0.2 and h <= 5.0 and rad >= 1.2 and drain >= 0.05 and irr == 2 and dprobe >= -0.4
+agrifusion-2024111012,1.0,0,0.15,idx >= 0.0 and h <= 6.5 and drain >= 0.04
+agrifusion-2024111013,1.0,0,0.2,idx >= 0.7 and h <= 1.0 and dprobe >= -0.1
+agrifusion-2024111014,1.0,1,0.55,idx >= 0.2 and h <= 2.0 and rad >= 1.8
+agrifusion-2024111015,1.0,1,0.45,idx >= -0.1 and h <= 3.0 and drain >= 0.04
+agrifusion-2024111016,0.0,1,0.5,idx >= 0.3 and h <= 4.0 and dprobe >= -0.3
+agrifusion-2024111017,1.0,1,0.6,idx >= 0.2 and h <= 5.0 and rad >= 2.0
+agrifusion-2024111112,1.0,0,0.14,idx >= -0.1 and h <= 6.5 and rad >= 0.4 and drain >= 0.04 and irr == 1 and dprobe >= -0.3
+agrifusion-2024111113,1.0,0,0.37,idx >= 0.8 and h <= 1.0 and rad >= 0.6 and drain >= 0.04 and irr == 2 and dprobe >= 0.2
+agrifusion-2024111114,1.0,1,0.5,idx >= 0.3 and h <= 2.0 and rad >= 0.8 and drain >= 0.04 and irr == 2 and dprobe >= -0.1
+agrifusion-2024111115,1.0,1,0.31,idx >= -0.1 and h <= 3.0 and rad >= 1.0 and drain >= 0.04 and irr == 2 and dprobe >= -0.2
+agrifusion-2024111116,1.0,1,0.41,idx >= 0.4 and h <= 4.0 and rad >= 1.0 and drain >= 0.04 and irr == 2 and dprobe >= -0.4
+agrifusion-2024111117,0.0,1,0.56,idx >= 0.2 and h <= 5.0 and rad >= 1.1 and drain >= 0.05 and irr == 2 and dprobe >= -0.4
+agrifusion-2024111212,1.0,0,0.15,idx >= 0.05 and h <= 6.2 and rad >= 1.5 and drain >= 0.04 and irr == 1 and dprobe >= -0.1
+agrifusion-2024111213,1.0,1,0.4,idx >= 0.8 and h <= 1.0 and rad >= 2.5 and drain >= 0.04 and irr == 2 and dprobe >= 0.2
+agrifusion-2024111214,1.0,1,0.55,idx >= 0.3 and h <= 2.0 and rad >= 3.5 and drain >= 0.04 and irr == 2 and dprobe >= -0.3
+agrifusion-2024111215,1.0,1,0.4,idx >= 0.0 and h <= 3.0 and rad >= 4.0 and drain >= 0.04 and irr == 2 and dprobe >= -0.4
+agrifusion-2024111216,0.0,1,0.45,idx >= 0.4 and h <= 4.0 and rad >= 4.8 and drain >= 0.05 and irr == 2 and dprobe >= -0.5
+agrifusion-2024111217,0.0,1,0.6,idx >= 0.1 and h <= 5.0 and rad >= 5.0 and drain >= 0.05 and irr == 2 and dprobe >= -0.6
+agrifusion-2024111312,0.0,0,0.15,idx >= 0.05 and h <= 6.2 and drain >= 0.04 and dprobe >= -0.1
+agrifusion-2024111313,0.0,0,0.25,idx >= 0.85 and h <= 1.0 and rad >= 1.0 and dprobe >= 0.2
+agrifusion-2024111314,0.0,0,0.35,idx >= 0.55 and h <= 2.0 and drain >= 0.04 and dprobe >= -0.2
+agrifusion-2024111315,0.0,0,0.4,idx >= 0.35 and h <= 3.0 and rad >= 2.0 and dprobe >= -0.15
+agrifusion-2024111316,0.0,1,0.65,idx >= 0.45 and h <= 4.0 and drain >= 0.06 and dprobe >= -0.4
+agrifusion-2024111317,0.0,1,0.7,idx >= 0.2 and h <= 5.0 and drain >= 0.06 and dprobe >= -0.5
+agrifusion-2024111412,0.0,0,0.15,idx >= 0.05 and h <= 6.5 and rad >= 0.8 and drain >= 0.04 and irr == 1 and dprobe >= -0.1
+agrifusion-2024111413,0.0,0,0.1,idx >= 0.7 and h <= 1.5 and rad >= 1.5 and drain >= 0.04 and irr == 2 and dprobe >= 0.3
+agrifusion-2024111414,0.0,0,0.2,idx >= 0.3 and h <= 2.5 and rad >= 2.0 and drain >= 0.04 and irr == 2 and dprobe >= 0.1
+agrifusion-2024111415,0.0,1,0.6,idx >= 0.4 and h <= 3.5 and rad >= 2.5 and drain >= 0.04 and irr == 2 and dprobe >= -0.3
+agrifusion-2024111416,0.0,1,0.7,idx >= 0.3 and h <= 4.5 and rad >= 3.0 and drain >= 0.05 and irr == 2 and dprobe >= -0.4
+agrifusion-2024111417,0.0,1,0.8,idx >= 0.1 and h <= 5.5 and rad >= 3.0 and drain >= 0.04 and irr == 2 and dprobe >= -0.6
+agrifusion-2024111512,0.0,0,0.12,idx >= 0.0 and h >= 5.5 and drain >= 0.04 and rad >= 0.8
+agrifusion-2024111513,1.0,1,0.36,idx >= 0.7 and h <= 1.5 and rad >= 1.5 and dprobe >= -0.1
+agrifusion-2024111514,1.0,1,0.47,idx >= 0.3 and h <= 2.5 and drain >= 0.04 and dprobe >= -0.2
+agrifusion-2024111515,1.0,1,0.36,idx >= 0.4 and h <= 3.5 and irr == 2 and rad >= 2.0
+agrifusion-2024111517,0.0,1,0.57,idx >= 0.2 and h <= 5.0 and irr == 2 and rad >= 2.2
+agrifusion-2024111612,0.0,0,0.12,idx >= 0.05 and h <= 6.5 and rad >= 1.0 and drain >= 0.04
+agrifusion-2024111613,0.0,0,0.35,idx >= 0.85 and h <= 1.5 and rad >= 2.0 and drain >= 0.04
+agrifusion-2024111614,0.0,0,0.46,idx >= 0.35 and h <= 2.5 and rad >= 3.0 and drain >= 0.04
+agrifusion-2024111615,0.0,0,0.38,idx >= 0.50 and h <= 3.5 and rad >= 4.0 and drain >= 0.04
+agrifusion-2024111616,0.0,1,0.44,idx >= 0.40 and h <= 4.5 and rad >= 4.5 and drain >= 0.05
+agrifusion-2024111617,0.0,1,0.59,idx >= 0.25 and h <= 5.5 and rad >= 5.0 and drain >= 0.06
+agrifusion-2024111712,0.0,0,0.12,idx >= 0.05 and h <= 6.5 and rad >= 0.5 and drain >= 0.04 and irr >= 1 and dprobe > -0.3
+agrifusion-2024111713,1.0,0,0.34,idx >= 0.7 and h <= 1.5 and rad >= 1.0 and drain >= 0.04 and irr >= 2 and dprobe > -0.2
+agrifusion-2024111714,1.0,0,0.45,idx >= 0.35 and h <= 2.5 and rad >= 1.5 and drain >= 0.04 and irr >= 2 and dprobe > -0.4
+agrifusion-2024111715,1.0,0,0.37,idx >= 0.5 and h <= 3.5 and rad >= 2.0 and drain >= 0.04 and irr >= 2 and dprobe > -0.35
+agrifusion-2024111716,0.0,0,0.43,idx >= 0.45 and h <= 4.5 and rad >= 2.2 and drain >= 0.05 and irr >= 2 and dprobe > -0.4
+agrifusion-2024111717,1.0,1,0.57,idx >= 0.25 and h <= 5.5 and rad >= 2.3 and drain >= 0.04 and irr >= 2 and dprobe > -0.5
+agrifusion-2024111812,0.0,0,0.12,idx >= 0.05 and h <= 6.5 and rad >= 0.8 and drain >= 0.04 and irr == 1 and dprobe >= -0.3
+agrifusion-2024111813,1.0,0,0.36,idx >= 0.8 and h <= 1.5 and rad >= 1.2 and drain >= 0.04 and irr == 2 and dprobe >= 0.0
+agrifusion-2024111814,1.0,0,0.47,idx >= 0.6 and h <= 2.5 and rad >= 1.5 and drain >= 0.04 and irr == 2 and dprobe >= -0.1
+agrifusion-2024111815,1.0,0,0.38,idx >= 0.3 and h <= 3.5 and rad >= 2.0 and drain >= 0.04 and irr == 2 and dprobe >= -0.3
+agrifusion-2024111816,0.0,0,0.44,idx >= 0.4 and h <= 4.5 and rad >= 2.2 and drain >= 0.04 and irr == 2 and dprobe >= -0.25
+agrifusion-2024111817,1.0,0,0.58,idx >= 0.2 and h <= 5.5 and rad >= 2.2 and drain >= 0.04 and irr == 2 and dprobe >= -0.4
+agrifusion-2024111913,0.0,0,0.35,idx >= 0.8 and h <= 1.5 and rad >= 1.5 and drain >= 0.04 and irr == 2 and dprobe > -0.3
+agrifusion-2024111914,0.0,1,0.45,idx >= 0.4 and h <= 2.5 and rad >= 1.8 and drain >= 0.04 and irr == 2 and dprobe > -0.4
+agrifusion-2024111915,0.0,1,0.37,idx >= 0.1 and h <= 3.5 and rad >= 2.0 and drain >= 0.04 and irr == 2 and dprobe > -0.5
+agrifusion-2024111916,0.0,1,0.43,idx >= -0.6 and h <= 4.5 and rad >= 2.5 and drain >= 0.04 and irr == 2 and dprobe > -0.6
+agrifusion-2024111917,0.0,1,0.59,idx >= 0.0 and h <= 5.5 and rad >= 3.0 and drain >= 0.05 and irr == 2 and dprobe > -0.5

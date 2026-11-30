@@ -1,0 +1,4 @@
+hours,n,plan right,agent WITH note follows plan,agent WITHOUT note agrees with plan,follows when plan right (with note),follows when plan wrong (with note),agrees when plan right (no note),agrees when plan wrong (no note)
+criterion met,136,0.765,0.772,0.684,0.837,0.562,0.75,0.469
+criterion not met,323,0.467,0.384,0.461,0.523,0.262,0.636,0.308
+all hours with a checkpoint,459,0.556,0.499,0.527,0.651,0.309,0.682,0.333

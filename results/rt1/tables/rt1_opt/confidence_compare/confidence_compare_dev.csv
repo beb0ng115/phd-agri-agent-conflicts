@@ -1,0 +1,8 @@
+certainty number,accuracy,Brier,calibration error,knows when wrong (AUROC),"accuracy, more certain half",error left after asking the 35% least certain,"cost d=0.2, 35% asked",AUROC interval,cost minus calibrated agent + model
+"agent, stated by the primary model",0.653,0.252,0.285,0.48,0.616,0.432,0.35,"[0.33, 0.64]","+0.196 [+0.127, +0.262]"
+"agent, mean stated by the models called",0.644,0.249,0.272,0.501,0.607,0.404,0.332,"[0.35, 0.65]","+0.178 [+0.120, +0.234]"
+"agent, share of models voting water",0.773,0.199,0.169,0.574,0.83,0.178,0.186,"[0.49, 0.65]","+0.031 [+0.002, +0.058]"
+"learned model, raw",0.751,0.176,0.139,0.7,0.866,0.151,0.168,"[0.63, 0.78]","+0.013 [-0.018, +0.047]"
+calibrated: agent numbers only,0.764,0.163,0.086,0.714,0.893,0.158,0.172,"[0.63, 0.80]","+0.018 [-0.003, +0.044]"
+calibrated: learned model only,0.778,0.155,0.058,0.721,0.884,0.144,0.164,"[0.62, 0.82]","+0.009 [-0.013, +0.030]"
+calibrated: agent + learned model,0.782,0.149,0.062,0.749,0.92,0.13,0.155,"[0.66, 0.84]","+0.000 [+0.000, +0.000]"

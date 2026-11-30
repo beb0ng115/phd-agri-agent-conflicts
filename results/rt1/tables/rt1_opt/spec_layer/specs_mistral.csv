@@ -1,0 +1,168 @@
+comp,day,n_clauses,spec
+trigger,2024-10-01,12,"Routine: This team irrigates the greenhouse compartment in the late afternoon, typically around 17:00, after a day of drying. The irrigation is based on the substrate wetness index and the hours since the last irrigation, with a focus on preventing the substrate from becoming too dry.
+C1: WHEN hour < 17 and (idx < -0.16 or h > 17.5) THEN the pot is SHORT — The substrate is too dry or it has been too long since the last irrigation.
+C2: WHEN hour >= 17 and (idx < 0.47 or h > 0.73) THEN the pot is SHORT — The substrate is still too dry or it has been too long since the last irrigation, even in the late afternoon.
+C3: WHEN hour < 17 and (idx >= -0.16 and h <= 17.5) and (rad < 2.28 or drain < 0.00 or irr < 0.00) THEN the pot is SHORT — The substrate is not too dry and it hasn't been too long since the last irrigation, but the radiation is low, there is n
+C4: WHEN hour >= 17 and (idx >= 0.47 and h <= 0.73) and (rad < 1.93 or drain < 0.00 or irr < 2.20) THEN the pot is SHORT — The substrate is not too dry and it hasn't been too long since the last irrigation, but the radiation is low, there is n
+C5: WHEN hour < 17 and (idx >= -0.16 and h <= 17.5) and (rad >= 2.28 and drain >= 0.00 and irr >= 0.00) THEN the pot is ADEQUATE — The substrate is not too dry, it hasn't been too long since the last irrigation, and there is sufficient radiation, drai
+C6: WHEN hour >= 17 and (idx >= 0.47 and h <= 0.73) and (rad >= 1.93 and drain >= 0.00 and irr >= 2.20) THEN the pot is ADEQUATE — The substrate is not too dry, it hasn't been too long since the last irrigation, and there is sufficient radiation, drai
+C7: WHEN hour < 17 and dprobe < -0.15 THEN the pot is SHORT — The substrate is drying too quickly in the morning or afternoon.
+C8: WHEN hour >= 17 and dprobe < 0.27 THEN the pot is SHORT — The substrate is drying too quickly in the late afternoon.
+C9: WHEN hour < 17 and dprobe >= -0.15 THEN the pot is ADEQUATE — The substrate is not drying too quickly in the morning or afternoon.
+C10: WHEN hour >= 17 and dprobe >= 0.27 THEN the pot is ADEQUATE — The substrate is not drying too quickly in the late afternoon.
+C11: WHEN hour == 7 and (idx < -1.00 or h > 14.5) THEN the pot is SHORT — The substrate is too dry or it has been too long since the last irrigation at the start of the day.
+C12: WHEN hour == 7 and (idx >= -1.00 and h <= 14.5) THEN the pot is ADEQUATE — The substrate is not too dry and it hasn't been too long since the last irrigation at the start of the day."
+trigger,2024-10-08,12,"Routine: This team irrigates in the morning before the first shot if the substrate is too dry, and then follows a routine of watering at regular intervals throughout the day. The team also adjusts the irrigation based on the substrate wetness index, hours since the last irrigation, and the amount of radiation received.
+C1: WHEN hour < 10 and idx < 0.1 THEN the pot is SHORT — Morning hours before the first shot tend to be short if the substrate is too dry.
+C2: WHEN hour >= 10 and hour < 13 and idx < 0.5 THEN the pot is SHORT — Mid-morning hours tend to be short if the substrate is not wet enough.
+C3: WHEN hour >= 13 and hour < 17 and idx < 0.7 THEN the pot is SHORT — Afternoon hours tend to be short if the substrate is not wet enough.
+C4: WHEN hour >= 17 and idx < 0.7 THEN the pot is SHORT — Late afternoon hours tend to be short if the substrate is not wet enough.
+C5: WHEN hour < 10 and idx >= 0.1 THEN the pot is ADEQUATE — Morning hours before the first shot tend to be adequate if the substrate is wet enough.
+C6: WHEN hour >= 10 and hour < 13 and idx >= 0.5 THEN the pot is ADEQUATE — Mid-morning hours tend to be adequate if the substrate is wet enough.
+C7: WHEN hour >= 13 and hour < 17 and idx >= 0.7 THEN the pot is ADEQUATE — Afternoon hours tend to be adequate if the substrate is wet enough.
+C8: WHEN hour >= 17 and idx >= 0.7 THEN the pot is ADEQUATE — Late afternoon hours tend to be adequate if the substrate is wet enough.
+C9: WHEN hour < 10 and h > 15 THEN the pot is SHORT — Morning hours before the first shot tend to be short if it has been too long since the last irrigation.
+C10: WHEN hour >= 10 and rad < 2.31 THEN the pot is SHORT — Hours with low radiation tend to be short.
+C11: WHEN hour >= 10 and irr < 3 THEN the pot is SHORT — Hours with low irrigation tend to be short.
+C12: WHEN dprobe < -0.13 THEN the pot is SHORT — Hours with significant drying tend to be short."
+trigger,2024-10-15,12,"Routine: This team irrigates in the morning if the substrate is too dry, and then again at midday and in the afternoon to maintain adequate moisture levels. The team relies on substrate probe readings, time since last irrigation, and radiation levels to make decisions.
+C1: WHEN hour < 10 and idx < 0.15 THEN the pot is SHORT — Before 10 AM, if the substrate is too dry, it's short.
+C2: WHEN hour >= 10 and hour < 12 and idx < 0.21 THEN the pot is SHORT — Between 10 AM and noon, if the substrate is too dry, it's short.
+C3: WHEN hour >= 12 and hour < 14 and idx < 0.33 THEN the pot is SHORT — Between noon and 2 PM, if the substrate is too dry, it's short.
+C4: WHEN hour >= 14 and idx < 0.84 THEN the pot is SHORT — After 2 PM, if the substrate is too dry, it's short.
+C5: WHEN hour < 10 and idx >= 0.15 THEN the pot is ADEQUATE — Before 10 AM, if the substrate is moist enough, it's adequate.
+C6: WHEN hour >= 10 and hour < 12 and idx >= 0.21 THEN the pot is ADEQUATE — Between 10 AM and noon, if the substrate is moist enough, it's adequate.
+C7: WHEN hour >= 12 and hour < 14 and idx >= 0.33 THEN the pot is ADEQUATE — Between noon and 2 PM, if the substrate is moist enough, it's adequate.
+C8: WHEN hour >= 14 and idx >= 0.84 THEN the pot is ADEQUATE — After 2 PM, if the substrate is moist enough, it's adequate.
+C9: WHEN hour >= 12 and h < 2 and irr > 0 THEN the pot is ADEQUATE — After noon, if irrigation has occurred recently, it's adequate.
+C10: WHEN drain > 0.00 THEN the pot is ADEQUATE — If there is any drainage, it's adequate.
+C11: WHEN rad > 6.51 THEN the pot is SHORT — If radiation is very high, it's short.
+C12: WHEN dprobe > 0.06 THEN the pot is ADEQUATE — If the substrate is wetting up, it's adequate."
+trigger,2024-10-22,12,"Routine: This team irrigates the greenhouse compartment based on the wetness index from substrate probes, hours since the last irrigation, and outside radiation. They typically irrigate in the morning if the substrate is dry and in the afternoon if the substrate is drying out or if the radiation is high.
+C1: WHEN hour < 10 and idx < 0.2 THEN the pot is SHORT — Morning hours before 10 with low wetness index indicate the substrate is dry.
+C2: WHEN hour >= 10 and hour < 13 and idx < 0.1 THEN the pot is SHORT — Mid-morning hours with very low wetness index indicate the substrate is dry.
+C3: WHEN hour >= 13 and hour < 17 and (idx < 0.7 or dprobe < -0.1) THEN the pot is SHORT — Afternoon hours with low wetness index or drying substrate indicate the need for irrigation.
+C4: WHEN hour >= 10 and rad > 5.33 and idx < 0.35 THEN the pot is SHORT — High radiation with low wetness index indicates the substrate is drying out quickly.
+C5: WHEN hour < 10 and h > 14.07 THEN the pot is SHORT — Morning hours with long time since last irrigation indicate the substrate is dry.
+C6: WHEN hour >= 13 and h > 0.3 and idx < 0.81 THEN the pot is SHORT — Afternoon hours with moderate time since last irrigation and low wetness index indicate the need for irrigation.
+C7: WHEN hour >= 10 and irr == 0 and idx < 0.13 THEN the pot is SHORT — Mid-morning hours with no irrigation and very low wetness index indicate the substrate is dry.
+C8: WHEN hour >= 13 and irr < 2 and idx < 0.89 THEN the pot is SHORT — Afternoon hours with low irrigation minutes and low wetness index indicate the need for irrigation.
+C9: WHEN hour < 10 and dprobe < -0.13 THEN the pot is SHORT — Morning hours with drying substrate indicate the need for irrigation.
+C10: WHEN hour >= 13 and dprobe < -0.05 THEN the pot is SHORT — Afternoon hours with drying substrate indicate the need for irrigation.
+C11: WHEN hour >= 10 and drain == 0 and idx < 0.11 THEN the pot is SHORT — Mid-morning hours with no drain and very low wetness index indicate the substrate is dry.
+C12: WHEN hour >= 13 and drain < 0.04 and idx < 0.83 THEN the pot is SHORT — Afternoon hours with low drain and low wetness index indicate the need for irrigation."
+trigger,2024-10-29,12,"Routine: This greenhouse compartment is irrigated in the morning before 10am and in the afternoon after 12pm. The team prefers to irrigate when the substrate is dry and the radiation is low, but adjusts based on the probe readings and the amount of water drained.
+C1: WHEN hour < 10 and (idx < 0.2 or h > 16) THEN the pot is SHORT — Before 10am, the substrate is often dry and needs irrigation.
+C2: WHEN hour >= 10 and hour < 12 and (idx < 0.1 or h > 17) THEN the pot is SHORT — Between 10am and 12pm, the substrate is often very dry and needs irrigation.
+C3: WHEN hour >= 12 and hour < 15 and (idx < 0.9 or h > 1) THEN the pot is SHORT — Between 12pm and 3pm, the substrate is often still dry and needs irrigation.
+C4: WHEN hour >= 15 and (idx < 0.8 or h > 0.5) THEN the pot is SHORT — After 3pm, the substrate is often still dry and needs irrigation.
+C5: WHEN hour < 10 and (idx >= 0.2 and h <= 16) THEN the pot is ADEQUATE — Before 10am, the substrate is often wet enough and does not need irrigation.
+C6: WHEN hour >= 10 and hour < 12 and (idx >= 0.1 and h <= 17) THEN the pot is ADEQUATE — Between 10am and 12pm, the substrate is often wet enough and does not need irrigation.
+C7: WHEN hour >= 12 and hour < 15 and (idx >= 0.9 and h <= 1) THEN the pot is ADEQUATE — Between 12pm and 3pm, the substrate is often wet enough and does not need irrigation.
+C8: WHEN hour >= 15 and (idx >= 0.8 and h <= 0.5) THEN the pot is ADEQUATE — After 3pm, the substrate is often wet enough and does not need irrigation.
+C9: WHEN rad < 1 and (drain < 0.04 or irr < 3) THEN the pot is SHORT — When radiation is low, the team prefers to irrigate if the drain is low or the irrigation minutes are low.
+C10: WHEN rad >= 1 and (drain >= 0.04 or irr >= 3) THEN the pot is ADEQUATE — When radiation is high, the team prefers not to irrigate if the drain is high or the irrigation minutes are high.
+C11: WHEN dprobe < -0.1 and (idx < 0.5 or h > 10) THEN the pot is SHORT — When the substrate is drying quickly, the team prefers to irrigate if the substrate is dry or it has been a long time si
+C12: WHEN dprobe >= -0.1 and (idx >= 0.5 or h <= 10) THEN the pot is ADEQUATE — When the substrate is not drying quickly, the team prefers not to irrigate if the substrate is wet or it has not been lo"
+trigger,2024-11-05,12,"Routine: This team irrigates minimally in the morning, waits for radiation to build up, and waters more generously at midday and in the afternoon. They rely on probe readings and time since last irrigation to decide when to water.
+C1: WHEN hour < 11 and idx < 0.2 THEN the pot is SHORT — Morning hours are typically short before midday watering.
+C2: WHEN hour >= 11 and hour < 14 and idx < 0.5 THEN the pot is SHORT — Midday hours require higher probe readings to be adequate.
+C3: WHEN hour >= 14 and idx < 0.8 THEN the pot is SHORT — Afternoon hours require even higher probe readings to be adequate.
+C4: WHEN h > 16 and idx < 0.3 THEN the pot is SHORT — Long time since last irrigation with low probe readings indicates shortage.
+C5: WHEN rad < 0.5 and idx < 0.3 THEN the pot is SHORT — Low radiation with low probe readings suggests insufficient water.
+C6: WHEN drain < 0.1 and irr < 5 and idx < 0.4 THEN the pot is SHORT — Low drain and irrigation with low probe readings indicates shortage.
+C7: WHEN dprobe < -0.1 and idx < 0.2 THEN the pot is SHORT — Drying substrate with low probe readings suggests shortage.
+C8: WHEN hour < 11 and idx >= 0.2 THEN the pot is ADEQUATE — Morning hours with sufficient probe readings are adequate.
+C9: WHEN hour >= 11 and hour < 14 and idx >= 0.5 THEN the pot is ADEQUATE — Midday hours with higher probe readings are adequate.
+C10: WHEN hour >= 14 and idx >= 0.8 THEN the pot is ADEQUATE — Afternoon hours with high probe readings are adequate.
+C11: WHEN h <= 16 and idx >= 0.3 THEN the pot is ADEQUATE — Recent irrigation with sufficient probe readings is adequate.
+C12: WHEN rad >= 0.5 and idx >= 0.3 THEN the pot is ADEQUATE — Sufficient radiation with adequate probe readings indicates no shortage."
+trigger,2024-11-12,12,"Routine: This team irrigates minimally in the morning, waits for radiation to build up, and waters more in the afternoon. They rely on probe readings and time since last irrigation to decide when to water, aiming to keep the substrate moist but not soaked.
+C1: WHEN hour < 11 and (idx < 0.2 or h > 16) THEN the pot is SHORT — Morning hours are often short, especially if the substrate is dry or it's been a long time since the last irrigation.
+C2: WHEN hour >= 11 and hour < 14 and (idx < 0.5 or h > 6) THEN the pot is SHORT — Midday hours can be short if the substrate is not wet enough or it's been a while since the last irrigation, despite som
+C3: WHEN hour >= 14 and (idx < 0.9 or h > 1) THEN the pot is SHORT — Afternoon hours are short if the substrate is not sufficiently wet or it's been a while since the last irrigation, even 
+C4: WHEN hour < 11 and (idx >= 0.2 and h <= 16) THEN the pot is ADEQUATE — Morning hours can be adequate if the substrate is moist enough and it hasn't been too long since the last irrigation.
+C5: WHEN hour >= 11 and hour < 14 and (idx >= 0.5 and h <= 6) THEN the pot is ADEQUATE — Midday hours are adequate if the substrate is wet enough and it hasn't been too long since the last irrigation, with som
+C6: WHEN hour >= 14 and (idx >= 0.9 and h <= 1) THEN the pot is ADEQUATE — Afternoon hours are adequate if the substrate is sufficiently wet and it hasn't been too long since the last irrigation,
+C7: WHEN drain < 0.1 and irr < 5 and rad > 2 THEN the pot is SHORT — If there's low drain and low irrigation but high radiation, the substrate might be drying out too quickly.
+C8: WHEN drain > 0.1 and irr > 5 and rad < 2 THEN the pot is ADEQUATE — If there's high drain and high irrigation but low radiation, the substrate is likely moist enough.
+C9: WHEN dprobe < -0.1 and h > 10 THEN the pot is SHORT — If the substrate is drying out quickly and it's been a while since the last irrigation, it's likely short.
+C10: WHEN dprobe > 0.1 and h < 5 THEN the pot is ADEQUATE — If the substrate is getting wetter and it hasn't been long since the last irrigation, it's likely adequate.
+C11: WHEN hour == 17 and (idx < 0.8 or h > 2) THEN the pot is SHORT — End of day can be short if the substrate is not wet enough or it's been a while since the last irrigation.
+C12: WHEN hour == 17 and (idx >= 0.8 and h <= 2) THEN the pot is ADEQUATE — End of day can be adequate if the substrate is moist enough and it hasn't been too long since the last irrigation."
+trigger,2024-11-19,12,"Routine: This team irrigates in the morning before the first shot and adjusts watering based on midday and afternoon conditions. They rely on probe wetness index, hours since last irrigation, radiation, drain, and probe changes to determine water needs.
+C1: WHEN hour < 11 and idx < 0.2 THEN the pot is SHORT — Morning hours before the first shot are typically short of water.
+C2: WHEN hour >= 11 and hour < 14 and idx < 0.8 THEN the pot is SHORT — Midday hours often need watering if the probe index is low.
+C3: WHEN hour >= 14 and hour <= 17 and idx < 0.9 THEN the pot is SHORT — Afternoon hours may still need watering if the probe index is low.
+C4: WHEN hour < 11 and h > 16 THEN the pot is SHORT — Long intervals without irrigation in the morning indicate a need for water.
+C5: WHEN hour >= 11 and h > 2 THEN the pot is SHORT — Long intervals without irrigation in the afternoon indicate a need for water.
+C6: WHEN rad < 1 and drain < 0.1 THEN the pot is SHORT — Low radiation and minimal drain suggest the plants need water.
+C7: WHEN irr < 4 and rad > 3 THEN the pot is SHORT — Insufficient irrigation minutes with high radiation indicates a need for more water.
+C8: WHEN dprobe < -0.1 THEN the pot is SHORT — Negative probe change indicates the substrate is drying out.
+C9: WHEN hour < 11 and idx >= 0.2 THEN the pot is ADEQUATE — Morning hours with sufficient probe index are typically adequate.
+C10: WHEN hour >= 11 and hour < 14 and idx >= 0.8 THEN the pot is ADEQUATE — Midday hours with high probe index are typically adequate.
+C11: WHEN hour >= 14 and hour <= 17 and idx >= 0.9 THEN the pot is ADEQUATE — Afternoon hours with high probe index are typically adequate.
+C12: WHEN drain > 1 and irr > 10 THEN the pot is ADEQUATE — High drain and sufficient irrigation minutes indicate adequate watering."
+agrifusion,2024-10-07,12,"Routine: This team irrigates the greenhouse compartment based on a combination of time since last irrigation, substrate wetness index, and radiation levels. They typically apply one irrigation shot in the morning, another around midday, and a third in the late afternoon, adjusting based on the substrate's response to previous waterings.
+C1: WHEN hour < 9 and idx < 0.13 THEN the pot is SHORT — Before 9 AM, if the substrate is drier than the median adequate case, it's likely short of water.
+C2: WHEN hour >= 9 and hour < 12 and (idx < 0.82 or h > 2.33) THEN the pot is SHORT — Between 9 AM and noon, if the substrate is drier than the median short case or it's been more than the median short hour
+C3: WHEN hour >= 12 and hour < 15 and (idx < -0.21 or h > 1.6) THEN the pot is SHORT — Between noon and 3 PM, if the substrate is drier than the median short case or it's been more than the median short hour
+C4: WHEN hour >= 15 and (idx < -0.41 or h > 1.6) THEN the pot is SHORT — After 3 PM, if the substrate is drier than the median short case or it's been more than the median short hours since the
+C5: WHEN hour < 9 and idx >= 0.13 THEN the pot is ADEQUATE — Before 9 AM, if the substrate is as wet as or wetter than the median adequate case, it's likely adequate.
+C6: WHEN hour >= 9 and hour < 12 and (idx >= 0.82 and h <= 2.33) THEN the pot is ADEQUATE — Between 9 AM and noon, if the substrate is as wet as or wetter than the median short case and it's been less than the me
+C7: WHEN hour >= 12 and hour < 15 and (idx >= -0.21 and h <= 1.6) THEN the pot is ADEQUATE — Between noon and 3 PM, if the substrate is as wet as or wetter than the median short case and it's been less than the me
+C8: WHEN hour >= 15 and (idx >= -0.41 and h <= 1.6) THEN the pot is ADEQUATE — After 3 PM, if the substrate is as wet as or wetter than the median short case and it's been less than the median short 
+C9: WHEN hour < 9 and rad < 0.2 THEN the pot is ADEQUATE — Before 9 AM, if the radiation is low, it's likely adequate to wait for the next irrigation.
+C10: WHEN hour >= 9 and hour < 12 and rad < 2.28 THEN the pot is ADEQUATE — Between 9 AM and noon, if the radiation is low, it's likely adequate to wait for the next irrigation.
+C11: WHEN hour >= 12 and hour < 15 and rad < 5.6 THEN the pot is ADEQUATE — Between noon and 3 PM, if the radiation is moderate, it's likely adequate to wait for the next irrigation.
+C12: WHEN hour >= 15 and rad < 9.6 THEN the pot is ADEQUATE — After 3 PM, if the radiation is decreasing, it's likely adequate to wait for the next irrigation."
+agrifusion,2024-10-14,9,"Routine: This team irrigates with two doses on most days, starting before 7am, shortly before 9:30am, and again shortly after 4:30pm. The morning dose is aimed to restore a slightly dry substrate and the midday dose largely minimalists four hours later (like the afternoon shot on a one-dose day).
+C1: WHEN hour<11 and (irr<1 or (h>1 and idx<1.19 and dprobe<-0.04)) THEN the pot is SHORT — positive dprobe spikes flag them
+C2: WHEN hour>=11 and hour<17 and (irr<2 or (h>1 and idx<0.68 and dprobe<-0.01)) THEN the pot is SHORT — positive dprobe spikes flag them
+C3: WHEN hour<=7 and (irr>1 or idx>=1.42) THEN the pot is ADEQUATE — waning dprobe spacings
+C4: WHEN hour>7 and hour<=11 and (irr>1 or idx>0.68) THEN the pot is ADEQUATE — waning dprobe spacings
+C5: WHEN hour>11 and hour<=17 and (irr>2 or idx>0.82) THEN the pot is ADEQUATE — waning dprobe spacings
+C6: WHEN drain > irr/20 - 0.05 THEN the pot is ADEQUATE — <one rarely checked clause, smaller than or much larger than the irrigation shall never be recorded
+C7: WHEN irr > 0 and (rad - 0.2)/9 > irr/3 THEN the pot is ADEQUATE — radiation levels shall not better explain a large irrigation than the elapsed hours since the last shot
+C8: WHEN irr > 0 and abs(dprobe+0.05)/0.75 > idx*0.3 + 0.18 THEN the pot is ADEQUATE — when the Normalising query reads off two readings of idx, the higher should predict an inbetween dprobe
+C9: WHEN hour>11 and drain > (irr/60 + (idx-0.5)*0.3*irr/60) - 0.09 THEN the pot is SHORT — history shows SHORT hours had larger negative deviations (lower drain) than ADEQUATE hours, when regressing drain on irr"
+agrifusion,2024-10-21,4,"Routine: This compartment is watered three times a day if needed, with a pole and drip hose. Less often and less calmly over midday. Watching the probes and the upset after the second watering of the day.
+C1: WHEN h > 0 and dprobe < -0.20 and idx < 0.65 THEN the pot is SHORT — Soil appears to be drying too much before or after a watering
+C2: WHEN irr < 2 and hour < 12 and (rad > 0.2 or idx < 0.9) THEN the pot is SHORT — The crop has probably had no water in the morning
+C3: WHEN irr < 3 and hour >= 12 and hour < 17 and (rad > 1.0 or idx < 0.5) THEN the pot is SHORT — The crop has probably had no lunch
+C4: WHEN irr < 4 and hour >= 17 and (rad > 2.0 or idx < 0.5) THEN the pot is SHORT — The crop needs to be watered after a busy day
+C5: WHEN drain > 0.04 or (irr > 1 and h < 2 and idx < 1.0 and abs(rad - 2.5) < 1) or (irr > 2 and (h < 3 or (ir > 1 and idx > 1.5) or idx < 0)) THEN the pot is ADEQUATE — Guard against over-irrigating"
+agrifusion,2024-10-28,6,"Routine: This compartment tends to have significant drought, often due to an unexpected demand unaccounted for by environmental parameters. Irrigation norms are regularly exceeded to keep irrigation times constant rather than waiting for their endpoint value to be reached by the moving average of substrate readings.
+C1: WHEN hour < 10 and (idx >= 1.65 or drain >= 0.05) THEN the pot is ADEQUATE — morning can stay dry till midday
+C2: WHEN hour >= 10 and hour < 12 and (idx >= 0.5 or drain >= 0.09) THEN the pot is ADEQUATE — we do not correct good state at noon
+C3: WHEN hour >= 16 and (idx > 0.2 or drain > 0.08) THEN the pot is ADEQUATE — midday is often enough till sun sets and swings stop
+C4: WHEN hour > 10 and abs(hour - 13) < 2 and (max(idx, 0.0) > 1.0 or rad < 2.0) THEN the pot is SHORT — irrigate every afternoon even after midday water
+C5: WHEN hour > 3 and (idx < 0 or dprobe < -0.2) THEN the pot is SHORT — act on clear signs of drying
+C6: WHEN hour < 10 and ((dprobe > 0 and h < 2) or (idx < 1 and rad > 7.0)) THEN the pot is SHORT — trailing indicator lags behind mornings that dry out"
+agrifusion,2024-11-04,10,"Routine: The greenhouse compartment is irrigated twice a day, once around midday and once in the afternoon. The irrigation routine is adjusted based on the wetness index, hours since the last irrigation, radiation, and drain readings to ensure adequate water supply to the plants.
+C1: WHEN hour <= 9 and idx < 0.62 THEN the pot is SHORT — Early in the day, if the wetness index is below 0.62, the plants are likely to be short of water.
+C2: WHEN hour >= 10 and (idx < 1.17 or (irr <= 1 and h >= 4.1)) THEN the pot is SHORT — Midday the inadequate prob values are bellow 1.17 and if irrigation has not been done in over 4 hours when irradiation i
+C3: WHEN hour >= 10 and (irr >= 2 and dprobe < 0) THEN the pot is SHORT — If the compartment has already been irrigated twice and dprobe is negative, plants are likelyでもshort if dictated by irri
+C4: WHEN hour <= 9 and (idx >= 0.62 or (irr >= 1 and h <= 3.1)) THEN the pot is ADEQUATE — Early in the day, if the wetness index is above 0.62 or if irrigation has been done in the last 4 hours, the plants have
+C5: WHEN hour >= 10 and (idx >= 1.17 and rad <=2.3) or (irr >= 2 and dprobe >= 0) THEN the pot is ADEQUATE — Irradiation is low, morning idx is high enough and irrigation schedule is wie within 2. By afternoon, irrigation had bee
+C6: WHEN hour == 12 and idx >= 1.5 THEN the pot is ADEQUATE — Until noon if idx is 1.5 the day is very comfortable for plant watering (since at this time, by modus operandi, only an 
+C7: WHEN hour == 12 and rad < 0.5 THEN the pot is ADEQUATE — By noon irrigation has happened just once, evapo loss within threshold. So we can infer that the plants have had adequat
+C8: WHEN hour < 16 and (irr >= 2 or (irr == 1 and h < 5)) THEN the pot is ADEQUATE — If the irrigation has been done twice or if it has been done once in the last 5 hours, the plants are unlikelt to be sho
+C9: WHEN hour >= 16 and (drain <= 0.09 or (irr >= 3 and hour < 18)) THEN the pot is SHORT — By late afternoon the drain is guanteed to be low, so unless high irrigation has happened, the plants are likely to be s
+C10: WHEN hour >= 16 and (drain > 0.09 or (irr <= 2 and hour >= 18)) THEN the pot is ADEQUATE — If one or more of the following conditions are met beyond 4PM: drainage is high or relatively low irrigation has happene"
+agrifusion,2024-11-11,8,"Routine: In the morning, irrigate once at the 7h or 8h. Wait until 13h before the next set (midday and afternoon). On the first shot of each set, limit to 1 min. In the morning, second shot may be needed after 1 min. In the afternoon, allow 2 min each hour. Adjust to wetness readings.
+C1: WHEN hour < 10 and (idx < 1.51 or h > 3) and (drain < 0.04 or rad < 2.23) THEN the pot is SHORT — Morning shortest hours when 3-4h passed or idx wetness fell below 1.51 or rains < radiation
+C2: WHEN (hour >= 10 and hour < 13) and (idx < 0.77 or h > 5) and (drain < 0.08 or rad < 6.90) THEN the pot is SHORT — Late morning hours: when 5-6h passed or idx wetness fell below 0.77 or rains < radiation
+C3: WHEN hour >= 13 and (idx < 0.59 or h > 3) and (drain < 0.08 or rad < 3.59) THEN the pot is SHORT — Midday and afternoon: when 3-4h passed or idx wetness fell below 0.59 or rains < radiation
+C4: WHEN hour < 10 and (idx > 1.22 and h < 5) and (irr <= 1 and (drain > 0.04 or rad > 2.23)) THEN the pot is ADEQUATE — Morning: if idx wetness > 1.22 and irrigation left before 5h
+C5: WHEN (hour >= 10 and hour < 13) and (idx > 0.34 and h < 6) and (irr <= 1 and (drain > 0.04 or rad > 6.90)) THEN the pot is ADEQUATE — Late morning: if idx wetness > 0.34 and irrigation left before 6h
+C6: WHEN hour >= 13 and (idx > 0.05 and h < 4) and (irr <= 2 and (drain > 0.05 or rad > 4.20)) THEN the pot is ADEQUATE — Midday and afternoon: if idx wetness > 0.05 and irrigation left before 4h
+C7: WHEN hour < 7 and (idx < -1.09 or h < 0.33) and (drain < 0.00 or rad < 0.00) THEN the pot is ADEQUATE — Before first irrigation of the day: (should never occur)
+C8: WHEN hour < 10 and (dprobe < 0.12 and fabs(idx) < 0.25) THEN the pot is ADEQUATE — Morning irrigations can stop when idx stabilises near zero or changes slowly
+C9: WHEN hour >= 10 and (dprobe < 0.01 and fabs(idx) < 0.22) THEN the pot is ADEQUATE — To keep afternoon irrigations from being unduly short, wait until gis probe reading stabilises exactly
+C10: WHEN dprobe < (0.60 - max(irr - 1.0, 0.0) * 0.20) or idx < (0.90 + max(irr - 1.0, 0.0) * -0.15) THEN the pot is SHORT — Drying soil or falling probe reading can trigger short"
+agrifusion,2024-11-18,4,"Routine: This greenhouse compartment gets an initial irrigation of one minute in the morning hours 7-11 and two minutes in the afternoon hours. In the afternoon, the team checks the past drainage and how the substrate has dried and adds an hour's irrigation only if past drainage was below 0.05 l/m2, idx above 0.25, or bottom probe has significantly dried (dprobe < -0.3). The team adds no more than 2 irriga
+C1: WHEN hour >= 7 and hour < 13 THEN the pot is ADEQUATE — Just one minute of irrigation is given in these hours.
+C2: WHEN hour >= 13 and hour <= 17 THEN the pot is ADEQUATE — A first irrigation of one minute is given in the afternoon hours.
+C3: WHEN hour >= 13 and hour <= 17 and ((drain < 0.05 /2) or (idx > 2*0.33) or (dprobe < -2*0.15)) THEN the pot is SHORT — A second irrigation is added if substrate drained too little and/or dried.
+C4: WHEN hour == 11 and idx > 1.41 and drain < 0.04 and dprobe < 0.04 THEN the pot is  STORAE — This afternoon hour have seen only 1 minute in the past."

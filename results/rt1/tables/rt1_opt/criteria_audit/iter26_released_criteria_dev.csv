@@ -1,0 +1,335 @@
+pool,pid,precision,hits,base_rate,hold_share,n_mutants,mutant_survival,dec,ac
+Mistral solo planner,agrifusion-2024101007,1.0,5,1.0,0.8333333333333334,6,0.3333333333333333,0,idx > 1.0 and h < 1.0 and drain == 0.0 and irr == 1 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024101207,0.8571428571428571,7,0.875,0.875,6,0.3333333333333333,0,idx > 1.0 and h < 1.0 and drain == 0.0 and irr == 1 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024101407,0.8888888888888888,9,0.9,0.9,6,0.3333333333333333,0,idx > 1.0 and h < 1.0 and drain == 0.0 and irr == 1 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024101807,0.9,10,0.9090909090909091,0.9090909090909091,6,0.3333333333333333,0,idx > 1.0 and h < 1.0 and drain == 0.0 and irr == 1 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024102007,0.9090909090909091,11,0.9230769230769231,0.8461538461538461,6,0.3333333333333333,0,idx > 1.0 and h < 1.0 and drain == 0.0 and irr == 1 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024102207,0.9285714285714286,14,0.9333333333333333,0.9333333333333333,6,0.5,0,idx > 1.3 and h < 1 and drain < 0.05 and dprobe > 0
+Mistral solo planner,agrifusion-2024102407,0.9375,16,0.9411764705882353,0.9411764705882353,6,0.5,0,idx > 1.3 and h < 1 and drain < 0.05 and dprobe > 0
+Mistral solo planner,agrifusion-2024103007,0.8666666666666667,15,0.9130434782608695,0.6521739130434783,6,0.3333333333333333,0,idx > 1.5 and h < 1.5 and drain == 0 and irr == 1 and dprobe > 0
+Mistral solo planner,agrifusion-2024110107,0.9,20,0.92,0.8,6,0.5,0,idx > 1.5 and h < 2 and drain < 0.05 and dprobe > 0
+Mistral solo planner,agrifusion-2024110307,0.92,25,0.9259259259259259,0.9259259259259259,6,0.5,0,idx > 1.0 and h < 2.0 and drain <= 0.04 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024110507,0.9166666666666666,24,0.9310344827586207,0.8275862068965517,6,0.8333333333333334,0,idx > 0.5 and h <= 2 and drain <= 0.03
+Mistral solo planner,agrifusion-2024110707,0.9230769230769231,26,0.9354838709677419,0.8387096774193549,6,0.8333333333333334,0,idx > 0.5 and h <= 2 and drain <= 0.03
+Mistral solo planner,agrifusion-2024110907,0.9285714285714286,28,0.9393939393939394,0.8484848484848485,6,0.8333333333333334,0,idx > 0.5 and h <= 2 and drain <= 0.03
+Mistral solo planner,agrifusion-2024111107,0.9393939393939394,33,0.9428571428571428,0.9428571428571428,6,0.6666666666666666,0,idx > 0.5 and h < 2 and drain < 0.05
+Mistral solo planner,agrifusion-2024111307,0.9428571428571428,35,0.9459459459459459,0.9459459459459459,6,0.6666666666666666,0,idx > 0.5 and h < 2 and drain < 0.05
+Mistral solo planner,agrifusion-2024111507,0.9459459459459459,37,0.9487179487179487,0.9487179487179487,6,0.6666666666666666,0,idx > 0.5 and h < 2 and drain < 0.05
+Mistral solo planner,agrifusion-2024111707,0.9487179487179487,39,0.9512195121951219,0.9512195121951219,6,0.6666666666666666,0,idx > 0.5 and h < 2 and drain < 0.05
+Mistral solo planner,agrifusion-2024111907,0.95,40,0.9302325581395349,0.9302325581395349,6,0.6666666666666666,0,idx > 0.5 and h < 2 and drain < 0.05
+Mistral solo planner,agrifusion-2024102208,1.0,11,0.9285714285714286,0.7857142857142857,6,0.0,0,idx > 1.2 and h < 2 and drain < 0.05 and dprobe > 0
+Mistral solo planner,agrifusion-2024102408,0.9230769230769231,13,0.875,0.8125,6,0.0,0,idx > 1.2 and h < 2 and drain < 0.05 and dprobe > 0
+Mistral solo planner,agrifusion-2024102808,1.0,10,0.85,0.5,6,0.6666666666666666,0,idx > 1.0 and h < 2.0 and drain < 0.01 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024103008,1.0,12,0.8636363636363636,0.5454545454545454,8,0.125,0,idx > 1.5 and h < 2.5 and drain < 0.05 and irr == 1 and dprobe > 0
+Mistral solo planner,agrifusion-2024110108,1.0,14,0.875,0.5833333333333334,6,0.3333333333333333,0,idx > 1.5 and h < 3 and drain < 0.05 and dprobe > 0
+Mistral solo planner,agrifusion-2024110308,0.9166666666666666,24,0.8846153846153846,0.9230769230769231,6,0.5,0,idx > 1.0 and h < 3.0 and drain <= 0.04 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024110908,0.92,25,0.8125,0.78125,6,0.5,0,idx > 1.0 and h < 3.0 and drain <= 0.04 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024111108,0.9230769230769231,26,0.7941176470588235,0.7647058823529411,6,0.5,0,idx > 1.0 and h < 3.0 and drain <= 0.04 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024111308,0.8571428571428571,14,0.8055555555555556,0.3888888888888889,8,0.5,0,idx > 0.5 and h < 3 and drain < 0.03 and irr == 1 and dprobe > 0
+Mistral solo planner,agrifusion-2024111708,0.9259259259259259,27,0.8,0.675,6,0.5,0,idx > 1.0 and h < 3.0 and drain <= 0.04 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024111908,0.9285714285714286,28,0.7857142857142857,0.6666666666666666,6,0.5,0,idx > 1.0 and h < 3.0 and drain <= 0.04 and dprobe > 0.0
+Mistral solo planner,agrifusion-2024111309,0.875,8,0.6571428571428571,0.22857142857142856,10,0.6,0,idx > 0.5 and h < 4 and drain < 0.03 and irr == 1 and dprobe > -0.1
+Mistral solo planner,agrifusion-2024101010,1.0,5,1.0,0.8333333333333334,10,0.4,1,idx > 0.5 and h < 4.0 and rad < 2.0 and drain < 0.05 and irr == 1 and dprobe < 0
+Mistral solo planner,agrifusion-2024102411,0.8571428571428571,7,0.875,0.4375,8,0.25,0,idx > 0.1 and h < 5 and drain < 0.05 and dprobe > -0.2
+Mistral solo planner,agrifusion-2024102611,1.0,10,0.8888888888888888,0.5555555555555556,10,0.1,0,idx < 0.5 and h > 4.0 and rad < 2.0 and drain < 0.05 and irr == 1 and dprobe < 0
+Mistral solo planner,agrifusion-2024102811,1.0,8,0.9,0.4,10,0.5,0,idx > 0.0 and h < 5.5 and rad < 1.5 and drain < 0.04 and irr == 1 and dprobe < 0.1
+Mistral solo planner,agrifusion-2024103011,0.9,10,0.8636363636363636,0.45454545454545453,10,0.5,0,idx > 0.0 and h < 5.5 and rad < 1.5 and drain < 0.04 and irr == 1 and dprobe < 0.1
+Mistral solo planner,agrifusion-2024110511,1.0,13,0.8571428571428571,0.4642857142857143,10,0.1,0,idx < 0.5 and h > 4.0 and rad < 2.0 and drain < 0.05 and irr == 1 and dprobe < 0
+Mistral solo planner,agrifusion-2024110711,0.875,16,0.8,0.5333333333333333,8,0.375,0,idx > 0.2 and h < 5.5 and drain < 0.05 and irr < 2
+Mistral solo planner,agrifusion-2024111311,0.9090909090909091,11,0.7222222222222222,0.3055555555555556,10,0.5,0,idx > 0.0 and h < 5.5 and rad < 1.5 and drain < 0.04 and irr == 1 and dprobe < 0.1
+Mistral solo planner,agrifusion-2024111911,0.9090909090909091,11,0.6904761904761905,0.2619047619047619,8,0.25,0,idx > 0.1 and h < 5 and drain < 0.05 and dprobe > -0.2
+Mistral solo planner,agrifusion-2024101612,1.0,6,0.9090909090909091,0.5454545454545454,10,0.5,0,idx < -0.6 and h > 5 and rad > 1.5 and drain < 0.05 and irr < 2
+Mistral solo planner,agrifusion-2024102012,0.875,8,0.9285714285714286,0.5714285714285714,10,0.4,0,idx > -1.0 and h < 6.0 and drain <= 0.05 and irr <= 2 and dprobe > -0.3
+Mistral solo planner,agrifusion-2024102212,0.8888888888888888,9,0.9375,0.5625,10,0.4,0,idx > -1.0 and h < 6.0 and drain <= 0.05 and irr <= 2 and dprobe > -0.3
+Mistral solo planner,agrifusion-2024102412,0.9090909090909091,11,0.9444444444444444,0.6111111111111112,10,0.4,0,idx > -1.0 and h < 6.0 and drain <= 0.05 and irr <= 2 and dprobe > -0.3
+Mistral solo planner,agrifusion-2024102612,1.0,6,0.95,0.3,10,0.2,0,idx < 0.0 and h > 5.0 and rad < 3.0 and drain < 0.05 and irr == 1 and dprobe > -0.1
+Mistral solo planner,agrifusion-2024102812,0.8571428571428571,14,0.9090909090909091,0.6363636363636364,10,0.4,0,idx > -1.0 and h < 6.0 and drain <= 0.05 and irr <= 2 and dprobe > -0.3
+Mistral solo planner,agrifusion-2024103012,0.8666666666666667,15,0.9166666666666666,0.625,10,0.4,0,idx > -1.0 and h < 6.0 and drain <= 0.05 and irr <= 2 and dprobe > -0.3
+Mistral solo planner,agrifusion-2024110512,1.0,7,0.9,0.23333333333333334,10,0.2,0,idx < 0.0 and h > 5.0 and rad < 3.0 and drain < 0.05 and irr == 1 and dprobe > -0.1
+Mistral solo planner,agrifusion-2024110712,0.8571428571428571,7,0.90625,0.21875,10,0.3,0,idx > -0.2 and h < 7 and drain < 0.05 and irr == 1 and dprobe > -0.3
+Mistral solo planner,agrifusion-2024111112,1.0,9,0.8611111111111112,0.25,10,0.3,0,idx > -0.3 and h <= 6.5 and drain <= 0.04 and irr == 1 and dprobe > -0.2
+Mistral solo planner,agrifusion-2024111312,1.0,5,0.868421052631579,0.13157894736842105,12,0.6666666666666666,0,idx > -0.5 and h < 5 and rad < 2.0 and drain < 0.1 and irr == 2 and dprobe > -0.1
+Mistral solo planner,agrifusion-2024111512,1.0,6,0.875,0.15,12,0.6666666666666666,0,idx > -0.5 and h < 5 and rad < 2.0 and drain < 0.1 and irr == 2 and dprobe > -0.1
+Mistral solo planner,agrifusion-2024111712,0.8571428571428571,21,0.8809523809523809,0.5,4,0.25,0,idx > 0 and h < 7 and drain < 0.05
+Mistral solo planner,agrifusion-2024111314,0.8666666666666667,15,0.5,0.39473684210526316,12,0.3333333333333333,0,idx > 0.2 and h < 2.5 and rad < 4.0 and drain < 0.1 and irr == 2 and dprobe > -0.1
+Mistral solo planner,agrifusion-2024111514,0.8823529411764706,17,0.525,0.425,12,0.3333333333333333,0,idx > 0.2 and h < 2.5 and rad < 4.0 and drain < 0.1 and irr == 2 and dprobe > -0.1
+Mistral solo planner,agrifusion-2024111714,0.8947368421052632,19,0.5476190476190477,0.4523809523809524,12,0.3333333333333333,0,idx > 0.2 and h < 2.5 and rad < 4.0 and drain < 0.1 and irr == 2 and dprobe > -0.1
+Mistral solo planner,agrifusion-2024110915,0.875,8,0.696969696969697,0.24242424242424243,8,0.5,0,idx > 0.0 and h <= 3.5 and drain <= 0.04 and irr == 2 and dprobe > -0.2
+Mistral solo planner,agrifusion-2024111315,0.9,10,0.6486486486486487,0.2702702702702703,4,0.5,0,idx > 0.0 and h < 4 and drain < 0.05
+Mistral solo planner,agrifusion-2024111715,0.9090909090909091,11,0.6341463414634146,0.2682926829268293,8,0.5,0,idx > 0.0 and h <= 3.5 and drain <= 0.04 and irr == 2 and dprobe > -0.2
+Mistral solo planner,agrifusion-2024102016,1.0,6,0.6666666666666666,0.4,8,0.375,0,idx < 0.5 and h > 3 and rad > 4.5 and drain < 0.05
+Mistral solo planner,agrifusion-2024102416,1.0,7,0.6842105263157895,0.3684210526315789,8,0.375,0,idx < 0.5 and h > 3 and rad > 4.5 and drain < 0.05
+Mistral solo planner,agrifusion-2024102616,1.0,6,0.7142857142857143,0.2857142857142857,10,0.4,0,idx < 0 and h > 3 and rad > 6 and drain < 0.1 and irr == 2 and dprobe < -0.2
+Mistral solo planner,agrifusion-2024110116,0.875,8,0.37037037037037035,0.2962962962962963,12,0.4166666666666667,1,idx > 0.2 and h < 4.5 and rad < 6.0 and drain < 0.1 and irr == 2 and dprobe > -0.2
+Mistral solo planner,agrifusion-2024110316,1.0,7,0.6551724137931034,0.2413793103448276,10,0.4,0,idx < 0 and h > 3 and rad > 6 and drain < 0.1 and irr == 2 and dprobe < -0.2
+Mistral solo planner,agrifusion-2024110516,0.9,10,0.6129032258064516,0.3225806451612903,8,0.375,0,idx < 0.5 and h > 3 and rad > 4.5 and drain < 0.05
+Mistral solo planner,trigger-2024102207,1.0,5,0.35,0.25,4,0.0,1,idx < 0.2 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102807,1.0,6,0.5,0.23076923076923078,4,0.0,1,idx < 0.2 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024103007,1.0,8,0.5357142857142857,0.2857142857142857,4,0.0,1,idx < 0.2 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110107,1.0,9,0.5333333333333333,0.3,4,0.0,1,idx < 0.2 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110507,1.0,8,0.5757575757575758,0.24242424242424243,4,0.0,1,idx < 0.21 and h > 14.50 and drain == 0.00 and dprobe < 0.00
+Mistral solo planner,trigger-2024110707,1.0,12,0.6,0.34285714285714286,4,0.0,1,idx < 0.2 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111107,1.0,13,0.5897435897435898,0.3333333333333333,4,0.0,1,idx < 0.2 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111307,1.0,15,0.6097560975609756,0.36585365853658536,4,0.0,1,idx < 0.2 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111507,0.95,20,0.627906976744186,0.46511627906976744,4,0.0,1,idx < 0.24 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111707,1.0,17,0.6444444444444445,0.37777777777777777,4,0.0,1,idx < 0.2 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111907,0.9130434782608695,23,0.6382978723404256,0.48936170212765956,4,0.0,1,idx < 0.24 and h > 14 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102208,1.0,5,0.3157894736842105,0.2631578947368421,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102408,1.0,6,0.38095238095238093,0.2857142857142857,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102808,1.0,7,0.48,0.28,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024103008,1.0,9,0.5185185185185185,0.3333333333333333,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110108,1.0,10,0.5172413793103449,0.3448275862068966,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110308,1.0,12,0.5483870967741935,0.3870967741935484,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110508,1.0,14,0.5757575757575758,0.42424242424242425,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110708,1.0,15,0.6,0.42857142857142855,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111108,1.0,16,0.5897435897435898,0.41025641025641024,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111308,1.0,18,0.6097560975609756,0.43902439024390244,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111508,0.8888888888888888,27,0.627906976744186,0.627906976744186,4,0.0,1,idx < 0.25 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111708,1.0,20,0.6444444444444445,0.4444444444444444,4,0.25,1,idx < 0.2 and h > 15 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111908,0.9,20,0.6382978723404256,0.425531914893617,4,0.0,1,idx < 0.25 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102209,1.0,5,0.5263157894736842,0.2631578947368421,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102409,1.0,6,0.5714285714285714,0.2857142857142857,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102809,1.0,7,0.64,0.28,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024103009,1.0,9,0.6666666666666666,0.3333333333333333,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110109,0.8823529411764706,17,0.6896551724137931,0.5862068965517241,4,0.0,1,idx < 0.2 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110309,1.0,11,0.7096774193548387,0.3548387096774194,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110509,0.9047619047619048,21,0.7272727272727273,0.6363636363636364,4,0.0,1,idx < 0.2 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110709,1.0,13,0.7428571428571429,0.37142857142857144,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111109,1.0,14,0.717948717948718,0.358974358974359,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111309,1.0,16,0.7317073170731707,0.3902439024390244,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111509,1.0,17,0.7441860465116279,0.3953488372093023,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111709,1.0,19,0.7555555555555555,0.4222222222222222,4,0.0,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111909,0.9523809523809523,21,0.7659574468085106,0.44680851063829785,4,0.0,1,idx < 0.25 and h > 17 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024100610,1.0,6,0.75,0.75,4,0.25,1,idx < 0.2 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024100810,0.8888888888888888,9,0.8,0.9,4,0.75,1,idx < 0.5 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024101010,1.0,8,0.8333333333333334,0.6666666666666666,4,0.25,1,idx < 0.2 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102210,0.8571428571428571,7,0.75,0.35,4,0.25,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102410,0.8888888888888888,9,0.7727272727272727,0.4090909090909091,4,0.25,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102610,0.8823529411764706,17,0.7916666666666666,0.7083333333333334,4,0.25,1,idx < 0.2 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102810,0.9090909090909091,11,0.8076923076923077,0.4230769230769231,4,0.25,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024103010,0.9230769230769231,13,0.8214285714285714,0.4642857142857143,4,0.25,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110110,0.9285714285714286,14,0.8,0.4666666666666667,4,0.25,1,idx < 0.1 and h > 16 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110710,1.0,7,0.8333333333333334,0.19444444444444445,6,0.0,1,idx < 0.2 and h > 18 and rad < 0.5 and drain == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111310,1.0,9,0.8333333333333334,0.21428571428571427,6,0.0,1,idx < 0.2 and h > 18 and rad < 0.5 and drain == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111710,1.0,12,0.8444444444444444,0.26666666666666666,6,0.0,1,idx < 0.2 and h > 18 and rad < 0.5 and drain == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111910,1.0,14,0.851063829787234,0.2978723404255319,6,0.0,1,idx < 0.2 and h > 18 and rad < 0.5 and drain == 0 and dprobe < 0
+Mistral solo planner,trigger-2024101011,1.0,5,0.5833333333333334,0.4166666666666667,8,0.75,1,idx < 0.6 and h > 17 and drain == 0 and irr < 1 and dprobe < 0.4
+Mistral solo planner,trigger-2024101211,1.0,6,0.5714285714285714,0.42857142857142855,4,0.75,1,idx < 0.5 and h > 17 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024101811,0.875,8,0.5625,0.5,4,0.75,1,idx < 0.5 and h > 17 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102011,1.0,5,0.5555555555555556,0.2777777777777778,4,0.75,1,idx < 0.1 and h > 17 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102811,1.0,8,0.6923076923076923,0.3076923076923077,4,0.75,1,idx < 0.1 and h > 17 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110111,1.0,10,0.7333333333333333,0.3333333333333333,4,0.75,1,idx < 0.1 and h > 17 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110711,1.0,11,0.7142857142857143,0.3142857142857143,4,0.75,1,idx < 0.1 and h > 17 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111511,1.0,14,0.7441860465116279,0.32558139534883723,4,0.25,1,idx < 0.2 and h > 17 and drain == 0 and dprobe < 0
+Mistral solo planner,trigger-2024101612,1.0,7,0.4117647058823529,0.4117647058823529,4,0.75,1,idx < 0.5 and h > 18 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024101812,1.0,8,0.4444444444444444,0.4444444444444444,4,0.75,1,idx < 0.5 and h > 18 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024102012,1.0,7,0.45,0.35,4,0.75,1,idx < 0.1 and h > 18 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110112,1.0,11,0.5,0.34375,4,0.75,1,idx < 0.1 and h > 18 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024110712,1.0,12,0.4473684210526316,0.3157894736842105,4,0.75,1,idx < 0.1 and h > 18 and drain == 0 and irr == 0 and dprobe < 0
+Mistral solo planner,trigger-2024111712,0.8571428571428571,14,0.5208333333333334,0.2916666666666667,8,0.625,0,idx > 0.7 and h < 1 and drain > 0 and irr > 3 and dprobe > 0.5
+Mistral solo planner,trigger-2024110113,1.0,6,0.3125,0.1875,8,0.875,1,idx < 0.5 and h > 19 and drain == 0 and irr < 1 and dprobe < 0.5
+Mistral solo planner,trigger-2024110713,1.0,7,0.34210526315789475,0.18421052631578946,8,0.875,1,idx < 0.5 and h > 19 and drain == 0 and irr < 1 and dprobe < 0.5
+Mistral solo planner,trigger-2024110714,1.0,5,0.3684210526315789,0.13157894736842105,8,0.875,1,idx < 0.5 and h > 20 and drain == 0 and irr < 1 and dprobe < 0.5
+Mistral solo planner,trigger-2024102015,1.0,6,0.8,0.3,10,0.6,0,idx >= 0.18 and h <= 16.88 and drain <= 0.49 and irr >= 3.00 and dprobe >= -0.07
+Mistral solo planner,trigger-2024110915,0.8571428571428571,7,0.4,0.175,8,0.75,1,idx < 0.93 and h > 0.25 and drain < 0.51 and irr < 5 and dprobe < 0
+Mistral solo planner,trigger-2024111515,0.875,8,0.4222222222222222,0.17777777777777778,8,0.75,1,idx < 0.93 and h > 0.25 and drain < 0.51 and irr < 5 and dprobe < 0
+Mistral solo planner,trigger-2024111915,0.9,10,0.4489795918367347,0.20408163265306123,8,0.75,1,idx < 0.93 and h > 0.25 and drain < 0.51 and irr < 5 and dprobe < 0
+Qwen solo planner,agrifusion-2024101007,1.0,5,1.0,0.8333333333333334,4,1.0,0,idx >= 0.5 and h <= 2 and drain == 0
+Qwen solo planner,agrifusion-2024101207,0.8571428571428571,7,0.875,0.875,4,1.0,0,idx >= 0.5 and h <= 2 and drain == 0
+Qwen solo planner,agrifusion-2024101407,0.8888888888888888,9,0.9,0.9,4,1.0,0,idx >= 0.5 and h <= 2 and drain == 0
+Qwen solo planner,agrifusion-2024101807,0.9,10,0.9090909090909091,0.9090909090909091,4,1.0,0,idx >= 0.5 and h <= 2 and drain == 0
+Qwen solo planner,agrifusion-2024102007,0.9166666666666666,12,0.9230769230769231,0.9230769230769231,10,0.6,0,idx >= 0.5 and h <= 1.0 and rad <= 0.1 and drain <= 0.05 and irr == 1
+Qwen solo planner,agrifusion-2024102207,0.9285714285714286,14,0.9333333333333333,0.9333333333333333,10,0.6,0,idx >= 0.5 and h <= 1.0 and rad <= 0.1 and drain <= 0.05 and irr == 1
+Qwen solo planner,agrifusion-2024102407,0.9375,16,0.9411764705882353,0.9411764705882353,10,0.6,0,idx >= 0.5 and h <= 1.0 and rad <= 0.1 and drain <= 0.05 and irr == 1
+Qwen solo planner,agrifusion-2024102607,0.8888888888888888,18,0.8947368421052632,0.9473684210526315,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024103007,0.9047619047619048,21,0.9130434782608695,0.9130434782608695,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024110107,0.9130434782608695,23,0.92,0.92,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024110307,0.92,25,0.9259259259259259,0.9259259259259259,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024110507,0.9259259259259259,27,0.9310344827586207,0.9310344827586207,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024110707,1.0,8,0.9354838709677419,0.25806451612903225,4,1.0,0,idx >= 0.5 and h <= 2 and drain > 0
+Qwen solo planner,agrifusion-2024110907,0.9354838709677419,31,0.9393939393939394,0.9393939393939394,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024111107,0.9393939393939394,33,0.9428571428571428,0.9428571428571428,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024111307,0.9428571428571428,35,0.9459459459459459,0.9459459459459459,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024111507,0.9459459459459459,37,0.9487179487179487,0.9487179487179487,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024111707,0.9487179487179487,39,0.9512195121951219,0.9512195121951219,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain >= 0.0 and irr >= 1
+Qwen solo planner,agrifusion-2024111907,0.95,40,0.9302325581395349,0.9302325581395349,6,0.8333333333333334,0,idx >= 0.5 and h <= 2 and drain <= 0.04
+Qwen solo planner,agrifusion-2024101008,1.0,6,1.0,1.0,4,0.5,0,idx >= 0.5 and h <= 2.5 and drain == 0
+Qwen solo planner,agrifusion-2024101208,0.8571428571428571,7,0.875,0.875,6,0.3333333333333333,0,idx >= 1.5 and h <= 2.0 and dprobe >= -0.1
+Qwen solo planner,agrifusion-2024101808,1.0,8,0.9,0.8,4,0.5,0,idx >= 0.5 and h <= 2.5 and drain == 0
+Qwen solo planner,agrifusion-2024102008,1.0,9,0.9166666666666666,0.75,4,0.5,0,idx >= 0.5 and h <= 2.5 and drain == 0
+Qwen solo planner,agrifusion-2024102408,0.9230769230769231,13,0.875,0.8125,8,0.5,0,idx >= 1.0 and h <= 2.0 and rad <= 0.1 and drain <= 0.03 and dprobe >= 0.0
+Qwen solo planner,agrifusion-2024102808,1.0,11,0.85,0.55,4,0.5,0,idx >= 0.5 and h <= 2.5 and drain == 0
+Qwen solo planner,agrifusion-2024103008,0.8571428571428571,21,0.8636363636363636,0.9545454545454546,6,0.3333333333333333,0,idx >= 0.5 and h <= 2.5 and irr == 1
+Qwen solo planner,agrifusion-2024110108,0.8888888888888888,9,0.875,0.375,14,0.35714285714285715,0,idx >= 1.2 and h <= 2.5 and rad <= 0.1 and drain >= 0.03 and drain <= 0.05 and irr == 1 and dprobe > 0.1
+Qwen solo planner,agrifusion-2024110308,0.8846153846153846,26,0.8846153846153846,1.0,6,0.8333333333333334,0,idx >= 0.5 and h <= 3 and drain >= 0.0 and rad <= 1.0
+Qwen solo planner,agrifusion-2024110508,0.9230769230769231,13,0.8571428571428571,0.4642857142857143,4,0.5,0,idx >= 0.5 and h <= 2.5 and drain == 0
+Qwen solo planner,agrifusion-2024111308,0.8666666666666667,15,0.8055555555555556,0.4166666666666667,4,0.5,0,idx >= 0.5 and h <= 2.5 and drain == 0
+Qwen solo planner,agrifusion-2024111508,0.8611111111111112,36,0.8157894736842105,0.9473684210526315,6,0.5,0,idx >= 0.6 and h <= 2.5 and rad <= 0.1
+Qwen solo planner,agrifusion-2024102210,1.0,5,0.6428571428571429,0.35714285714285715,6,0.3333333333333333,1,idx <= 1.1 and h >= 3.0 and rad >= 0.4
+Qwen solo planner,agrifusion-2024102410,0.8888888888888888,9,0.625,0.5625,8,0.25,1,idx >= 0.7 and h >= 3.0 and h <= 4.0 and rad >= 0.2
+Qwen solo planner,agrifusion-2024110310,1.0,6,0.52,0.24,6,0.3333333333333333,1,idx <= 1.1 and h >= 3.0 and rad >= 0.4
+Qwen solo planner,agrifusion-2024110510,1.0,8,0.5555555555555556,0.2962962962962963,6,0.3333333333333333,1,idx <= 1.1 and h >= 3.0 and rad >= 0.4
+Qwen solo planner,agrifusion-2024111110,1.0,9,0.6363636363636364,0.2727272727272727,6,0.3333333333333333,1,idx <= 1.1 and h >= 3.0 and rad >= 0.4
+Qwen solo planner,agrifusion-2024101811,0.875,8,0.8,0.8,6,0.3333333333333333,0,h >= 4.0 and drain <= 0.04 and irr == 1
+Qwen solo planner,agrifusion-2024102011,0.9,10,0.8333333333333334,0.8333333333333334,6,0.3333333333333333,0,h >= 4.0 and drain <= 0.04 and irr == 1
+Qwen solo planner,agrifusion-2024102211,0.9090909090909091,11,0.8571428571428571,0.7857142857142857,6,0.3333333333333333,0,h >= 4.0 and drain <= 0.04 and irr == 1
+Qwen solo planner,agrifusion-2024102411,1.0,8,0.875,0.5,8,0.5,0,idx >= 0.0 and h <= 5.0 and rad <= 2.0 and drain >= 0.02 and irr >= 1
+Qwen solo planner,agrifusion-2024102611,0.9333333333333333,15,0.8888888888888888,0.8333333333333334,6,0.3333333333333333,0,h >= 4.0 and drain <= 0.04 and irr == 1
+Qwen solo planner,agrifusion-2024102811,1.0,10,0.9,0.5,8,0.5,0,idx >= 0.0 and h <= 5.0 and rad <= 2.0 and drain >= 0.02 and irr >= 1
+Qwen solo planner,agrifusion-2024103011,0.9090909090909091,11,0.8636363636363636,0.5,10,0.2,0,idx >= 0.3 and h <= 6 and rad <= 2.0 and drain >= 0.03 and irr == 1
+Qwen solo planner,agrifusion-2024110111,0.9230769230769231,13,0.875,0.5416666666666666,10,0.2,0,idx >= 0.3 and h <= 6 and rad <= 2.0 and drain >= 0.03 and irr == 1
+Qwen solo planner,agrifusion-2024110311,0.9285714285714286,14,0.8846153846153846,0.5384615384615384,10,0.2,0,idx >= 0.3 and h <= 6 and rad <= 2.0 and drain >= 0.03 and irr == 1
+Qwen solo planner,agrifusion-2024110511,0.8695652173913043,23,0.8571428571428571,0.8214285714285714,6,0.3333333333333333,0,h >= 4.0 and drain <= 0.04 and irr == 1
+Qwen solo planner,agrifusion-2024110711,0.9444444444444444,18,0.8,0.6,8,0.375,0,idx >= 0.2 and h <= 5.5 and rad <= 2.0 and irr >= 1
+Qwen solo planner,agrifusion-2024110911,0.8947368421052632,19,0.75,0.59375,8,0.375,0,idx >= 0.2 and h <= 5.5 and rad <= 2.0 and irr >= 1
+Qwen solo planner,agrifusion-2024111111,0.9,10,0.7058823529411765,0.29411764705882354,6,0.3333333333333333,0,idx >= 0.2 and h >= 4.0 and rad >= 1.0
+Qwen solo planner,agrifusion-2024111311,0.85,20,0.7222222222222222,0.5555555555555556,6,0.0,0,h >= 3.5 and idx >= 0.0 and rad >= 0.4 and irr == 1
+Qwen solo planner,agrifusion-2024111511,0.8888888888888888,18,0.7368421052631579,0.47368421052631576,10,0.2,0,idx >= 0.3 and h <= 6 and rad <= 2.0 and drain >= 0.03 and irr == 1
+Qwen solo planner,agrifusion-2024111711,0.9090909090909091,11,0.725,0.275,10,0.3,0,idx >= 0.2 and h >= 4.5 and h <= 6 and rad >= 0.5 and drain <= 0.05
+Qwen solo planner,agrifusion-2024111911,1.0,11,0.6904761904761905,0.2619047619047619,8,0.5,0,idx >= 0.0 and h <= 5.0 and rad <= 2.0 and drain >= 0.02 and irr >= 1
+Qwen solo planner,agrifusion-2024101612,1.0,7,0.9090909090909091,0.6363636363636364,6,0.16666666666666666,0,h >= 5.0 and rad >= 1.5 and rad <= 2.5
+Qwen solo planner,agrifusion-2024101812,0.8571428571428571,7,0.9166666666666666,0.5833333333333334,8,0.25,0,idx >= -1.0 and h <= 6.0 and rad <= 4.0 and irr >= 1.0
+Qwen solo planner,agrifusion-2024102012,0.8888888888888888,9,0.9285714285714286,0.6428571428571429,8,0.25,0,idx >= -1.0 and h <= 6.0 and rad <= 4.0 and irr >= 1.0
+Qwen solo planner,agrifusion-2024102212,1.0,8,0.9375,0.5,6,0.16666666666666666,0,h >= 5.0 and rad >= 1.5 and rad <= 2.5
+Qwen solo planner,agrifusion-2024102412,1.0,9,0.9444444444444444,0.5,6,0.16666666666666666,0,h >= 5.0 and rad >= 1.5 and rad <= 2.5
+Qwen solo planner,agrifusion-2024102612,1.0,10,0.95,0.5,6,0.16666666666666666,0,h >= 5.0 and rad >= 1.5 and rad <= 2.5
+Qwen solo planner,agrifusion-2024102812,1.0,7,0.9090909090909091,0.3181818181818182,6,0.5,0,idx >= -0.6 and h <= 6.0 and rad <= 3.0 and drain >= 0.0 and dprobe >= 0.0
+Qwen solo planner,agrifusion-2024103012,0.9090909090909091,11,0.9166666666666666,0.4583333333333333,10,0.4,0,idx >= -0.5 and h <= 6.0 and rad <= 3.0 and drain >= 0.03 and irr >= 1
+Qwen solo planner,agrifusion-2024110112,1.0,10,0.9230769230769231,0.38461538461538464,6,0.16666666666666666,0,idx >= -0.6 and h >= 5.0 and drain <= 0.05
+Qwen solo planner,agrifusion-2024110312,1.0,9,0.8928571428571429,0.32142857142857145,8,0.25,0,idx >= -0.5 and h >= 4.5 and rad >= 1.0 and irr == 1
+Qwen solo planner,agrifusion-2024110512,1.0,10,0.9,0.3333333333333333,8,0.25,0,idx >= -0.5 and h >= 4.5 and rad >= 1.0 and irr == 1
+Qwen solo planner,agrifusion-2024110712,0.9285714285714286,14,0.90625,0.4375,6,0.5,0,idx >= -0.7 and h >= 4.0 and irr == 1
+Qwen solo planner,agrifusion-2024111112,1.0,12,0.8611111111111112,0.3333333333333333,8,0.25,0,idx >= -0.5 and h >= 4.5 and rad >= 1.0 and irr == 1
+Qwen solo planner,agrifusion-2024111312,1.0,9,0.868421052631579,0.23684210526315788,6,0.5,0,idx >= -0.6 and h <= 6.0 and rad <= 3.0 and drain >= 0.0 and dprobe >= 0.0
+Qwen solo planner,agrifusion-2024111512,1.0,10,0.875,0.25,6,0.5,0,idx >= -0.6 and h <= 6.0 and rad <= 3.0 and drain >= 0.0 and dprobe >= 0.0
+Qwen solo planner,agrifusion-2024111712,1.0,14,0.8809523809523809,0.3333333333333333,8,0.25,0,idx >= -0.5 and h >= 4.5 and rad >= 1.0 and irr == 1
+Qwen solo planner,agrifusion-2024111113,0.8571428571428571,7,0.6285714285714286,0.2,6,0.16666666666666666,0,idx >= 0.8 and h <= 1.0 and drain >= 0.04
+Qwen solo planner,agrifusion-2024111513,1.0,7,0.6410256410256411,0.1794871794871795,10,0.4,0,idx >= 0.7 and h <= 1.5 and rad <= 2.0 and drain >= 0.03 and irr == 2 and dprobe > 0.0
+Qwen solo planner,agrifusion-2024101615,0.8571428571428571,7,0.9,0.7,6,0.3333333333333333,0,h >= 2.0 and dprobe >= -0.1 and rad >= 3.5
+Qwen solo planner,agrifusion-2024110116,0.8571428571428571,7,0.37037037037037035,0.25925925925925924,10,0.3,1,idx >= -1.0 and h <= 5 and rad <= 7.5 and drain >= 0.07 and irr == 2
+Qwen solo planner,agrifusion-2024110916,0.8888888888888888,9,0.37142857142857144,0.2571428571428571,8,0.25,1,idx >= 0.0 and h >= 3.0 and h <= 5 and drain >= 0.04 and irr == 2
+Qwen solo planner,agrifusion-2024111116,0.9090909090909091,11,0.40540540540540543,0.2972972972972973,8,0.25,1,idx >= 0.0 and h >= 3.0 and h <= 5 and drain >= 0.04 and irr == 2
+Qwen solo planner,agrifusion-2024111316,0.9230769230769231,13,0.4358974358974359,0.3333333333333333,8,0.25,1,idx >= 0.0 and h >= 3.0 and h <= 5 and drain >= 0.04 and irr == 2
+Qwen solo planner,agrifusion-2024102417,1.0,5,0.5555555555555556,0.2777777777777778,6,0.6666666666666666,0,idx >= 0.5 and h <= 2 and drain <= 0.04
+Qwen solo planner,agrifusion-2024111117,1.0,6,0.5555555555555556,0.16666666666666666,6,0.16666666666666666,1,idx >= 0.0 and h >= 4.0 and drain >= 0.05 and irr == 2
+Qwen solo planner,agrifusion-2024111317,1.0,6,0.5789473684210527,0.15789473684210525,6,0.3333333333333333,1,idx >= 0.2 and h > 4.0 and drain >= 0.04
+Qwen solo planner,agrifusion-2024111517,1.0,8,0.575,0.2,6,0.16666666666666666,1,idx >= 0.0 and h >= 4.0 and drain >= 0.05 and irr == 2
+Qwen solo planner,agrifusion-2024111717,0.8571428571428571,7,0.5714285714285714,0.16666666666666666,8,0.25,1,idx >= 0.2 and h >= 4 and rad >= 2.3 and drain >= 0.04
+Qwen solo planner,agrifusion-2024111917,1.0,10,0.5909090909090909,0.22727272727272727,6,0.16666666666666666,1,idx >= 0.0 and h >= 4.0 and drain >= 0.05 and irr == 2
+Qwen solo planner,trigger-2024101207,1.0,6,0.6153846153846154,0.46153846153846156,8,0.375,0,idx >= 0.2 and h >= 13 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe >= -0.1
+Qwen solo planner,trigger-2024101407,1.0,8,0.6666666666666666,0.5333333333333333,8,0.375,0,idx >= 0.2 and h >= 13 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe >= -0.1
+Qwen solo planner,trigger-2024101807,1.0,9,0.6875,0.5625,8,0.375,0,idx >= 0.2 and h >= 13 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe >= -0.1
+Qwen solo planner,trigger-2024102407,1.0,11,0.5909090909090909,0.5,8,0.375,0,idx >= 0.2 and h >= 13 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe >= -0.1
+Qwen solo planner,trigger-2024110707,1.0,7,0.6,0.2,6,0.3333333333333333,1,idx <= 0.2 and h >= 15 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111107,1.0,8,0.5897435897435898,0.20512820512820512,6,0.3333333333333333,1,idx <= 0.2 and h >= 15 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111307,1.0,10,0.6097560975609756,0.24390243902439024,6,0.3333333333333333,1,idx <= 0.2 and h >= 15 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111507,0.8518518518518519,27,0.627906976744186,0.627906976744186,6,0.3333333333333333,1,idx <= 0.3 and h >= 14 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111707,1.0,12,0.6444444444444445,0.26666666666666666,6,0.3333333333333333,1,idx <= 0.2 and h >= 15 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024100608,1.0,5,0.625,0.625,6,0.6666666666666666,0,idx >= 0.05 and h >= 14 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024100808,1.0,6,0.6666666666666666,0.6666666666666666,6,0.6666666666666666,0,idx >= 0.05 and h >= 14 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024101008,0.875,8,0.7272727272727273,0.7272727272727273,10,0.5,0,idx >= -0.5 and h >= 14 and h <= 16 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe >= -0.15
+Qwen solo planner,trigger-2024101208,1.0,9,0.6923076923076923,0.6923076923076923,6,0.6666666666666666,0,idx >= 0.05 and h >= 14 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024101808,1.0,11,0.7333333333333333,0.7333333333333333,6,0.6666666666666666,0,idx >= 0.05 and h >= 14 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024102408,0.8666666666666667,15,0.6190476190476191,0.7142857142857143,6,0.6666666666666666,0,idx >= 0.05 and h >= 14 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024102808,1.0,5,0.48,0.2,4,0.75,1,idx <= 0.0 and h >= 15.0 and rad <= 0.1 and drain == 0.0 and irr == 0 and dprobe < 0.0
+Qwen solo planner,trigger-2024110308,1.0,7,0.5483870967741935,0.22580645161290322,4,0.75,1,idx <= 0.0 and h >= 15.0 and rad <= 0.1 and drain == 0.0 and irr == 0 and dprobe < 0.0
+Qwen solo planner,trigger-2024110508,1.0,8,0.5757575757575758,0.24242424242424243,6,0.5,1,idx <= 0.2 and h >= 16 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024110708,1.0,9,0.6,0.2571428571428571,6,0.5,1,idx <= 0.2 and h >= 16 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111108,1.0,10,0.5897435897435898,0.2564102564102564,6,0.5,1,idx <= 0.2 and h >= 16 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111308,1.0,12,0.6097560975609756,0.2926829268292683,6,0.5,1,idx <= 0.2 and h >= 16 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111508,0.9259259259259259,27,0.627906976744186,0.627906976744186,8,0.375,1,idx <= 0.3 and h >= 15 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe <= -0.08
+Qwen solo planner,trigger-2024111708,1.0,14,0.6444444444444445,0.3111111111111111,6,0.5,1,idx <= 0.2 and h >= 16 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111908,1.0,6,0.3617021276595745,0.1276595744680851,8,0.5,0,idx >= 0.2 and h >= 15 and rad <= 0.1 and drain == 0 and irr == 0 and dprobe >= -0.07
+Qwen solo planner,trigger-2024102209,1.0,5,0.5263157894736842,0.2631578947368421,4,0.75,1,idx <= 0.0 and h >= 16 and rad < 0.5 and drain == 0 and irr == 0
+Qwen solo planner,trigger-2024102409,0.8571428571428571,7,0.5714285714285714,0.3333333333333333,4,0.0,1,idx <= 0.1 and h >= 16.0 and irr == 0
+Qwen solo planner,trigger-2024102809,1.0,6,0.64,0.24,4,0.75,1,idx <= 0.0 and h >= 16 and rad < 0.5 and drain == 0 and irr == 0
+Qwen solo planner,trigger-2024103009,1.0,7,0.6666666666666666,0.25925925925925924,4,0.75,1,idx <= 0.0 and h >= 16 and rad < 0.5 and drain == 0 and irr == 0
+Qwen solo planner,trigger-2024110109,0.875,16,0.6896551724137931,0.5517241379310345,6,0.16666666666666666,1,idx <= 0.25 and h >= 16.0 and rad <= 0.2 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024110309,1.0,9,0.7096774193548387,0.2903225806451613,4,0.75,1,idx <= 0.0 and h >= 16 and rad < 0.5 and drain == 0 and irr == 0
+Qwen solo planner,trigger-2024110509,0.9090909090909091,11,0.7272727272727273,0.3333333333333333,6,0.16666666666666666,1,idx <= 0.2 and h >= 17 and rad <= 0.3 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024110709,0.9285714285714286,14,0.7428571428571429,0.4,4,0.0,1,idx <= 0.1 and h >= 16.0 and irr == 0
+Qwen solo planner,trigger-2024111109,0.9333333333333333,15,0.717948717948718,0.38461538461538464,4,0.0,1,idx <= 0.1 and h >= 16.0 and irr == 0
+Qwen solo planner,trigger-2024111309,0.95,20,0.7317073170731707,0.4878048780487805,6,0.0,1,idx <= 0.15 and h >= 16 and dprobe <= -0.08
+Qwen solo planner,trigger-2024111509,0.9523809523809523,21,0.7441860465116279,0.4883720930232558,6,0.0,1,idx <= 0.15 and h >= 16 and dprobe <= -0.08
+Qwen solo planner,trigger-2024111709,1.0,12,0.7555555555555555,0.26666666666666666,4,0.75,1,idx <= 0.0 and h >= 16 and rad < 0.5 and drain == 0 and irr == 0
+Qwen solo planner,trigger-2024111909,0.9583333333333334,24,0.7659574468085106,0.5106382978723404,6,0.0,1,idx <= 0.15 and h >= 16 and dprobe <= -0.08
+Qwen solo planner,trigger-2024100610,0.8571428571428571,7,0.75,0.875,6,0.6666666666666666,1,idx <= 0.5 and h >= 16 and dprobe <= -0.05
+Qwen solo planner,trigger-2024100810,0.8888888888888888,9,0.8,0.9,6,0.6666666666666666,1,idx <= 0.5 and h >= 16 and dprobe <= -0.05
+Qwen solo planner,trigger-2024101010,1.0,5,0.8333333333333334,0.4166666666666667,8,0.25,1,idx <= 0.2 and h >= 16 and rad <= 1.0 and drain == 0 and irr == 0 and dprobe <= -0.1
+Qwen solo planner,trigger-2024102010,0.8888888888888888,9,0.7222222222222222,0.5,8,0.75,1,idx <= 0.15 or (h >= 17 and drain == 0 and irr == 0 and rad >= 1.5 and dprobe <= -0.1)
+Qwen solo planner,trigger-2024102210,0.9090909090909091,11,0.75,0.55,8,0.75,1,idx <= 0.15 or (h >= 17 and drain == 0 and irr == 0 and rad >= 1.5 and dprobe <= -0.1)
+Qwen solo planner,trigger-2024102410,0.9230769230769231,13,0.7727272727272727,0.5909090909090909,8,0.75,1,idx <= 0.15 or (h >= 17 and drain == 0 and irr == 0 and rad >= 1.5 and dprobe <= -0.1)
+Qwen solo planner,trigger-2024102610,0.9333333333333333,15,0.7916666666666666,0.625,8,0.75,1,idx <= 0.15 or (h >= 17 and drain == 0 and irr == 0 and rad >= 1.5 and dprobe <= -0.1)
+Qwen solo planner,trigger-2024102810,0.9411764705882353,17,0.8076923076923077,0.6538461538461539,8,0.75,1,idx <= 0.15 or (h >= 17 and drain == 0 and irr == 0 and rad >= 1.5 and dprobe <= -0.1)
+Qwen solo planner,trigger-2024103010,0.9473684210526315,19,0.8214285714285714,0.6785714285714286,8,0.75,1,idx <= 0.15 or (h >= 17 and drain == 0 and irr == 0 and rad >= 1.5 and dprobe <= -0.1)
+Qwen solo planner,trigger-2024110110,1.0,7,0.8,0.23333333333333334,6,0.3333333333333333,1,idx <= 0.2 and h >= 17 and rad <= 0.3 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024110710,1.0,8,0.8333333333333334,0.2222222222222222,6,0.3333333333333333,1,idx <= 0.2 and h >= 17 and rad <= 0.3 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024110910,0.8571428571428571,21,0.8421052631578947,0.5526315789473685,10,0.7,1,idx <= 0.6 and h >= 5 and rad <= 0.5 and drain <= 0.1 and irr <= 3
+Qwen solo planner,trigger-2024111310,1.0,10,0.8333333333333334,0.23809523809523808,6,0.3333333333333333,1,idx <= 0.2 and h >= 17 and rad <= 0.3 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111710,1.0,12,0.8444444444444444,0.26666666666666666,6,0.0,1,idx <= 0.2 and h >= 18 and rad <= 0.5 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024111910,1.0,14,0.851063829787234,0.2978723404255319,6,0.0,1,idx <= 0.2 and h >= 18 and rad <= 0.5 and drain == 0 and irr == 0 and dprobe < 0
+Qwen solo planner,trigger-2024110111,1.0,6,0.7333333333333333,0.2,8,0.625,1,idx <= 0.1 and h >= 18 and rad <= 1.0 and drain == 0 and irr == 0 and dprobe <= -0.1
+Qwen solo planner,trigger-2024110711,1.0,7,0.7142857142857143,0.2,8,0.625,1,idx <= 0.1 and h >= 18 and rad <= 1.0 and drain == 0 and irr == 0 and dprobe <= -0.1
+Qwen solo planner,trigger-2024111511,1.0,9,0.7441860465116279,0.20930232558139536,8,0.625,1,idx <= 0.2 and h >= 17 and rad <= 1.0 and drain == 0 and irr <= 2 and dprobe < 0
+Qwen solo planner,trigger-2024102212,1.0,8,0.5,0.36363636363636365,4,0.25,0,idx >= 0.5 or (drain > 0 and dprobe > -0.1)
+Qwen solo planner,trigger-2024102412,1.0,9,0.5,0.375,4,0.25,0,idx >= 0.5 or (drain > 0 and dprobe > -0.1)
+Qwen solo planner,trigger-2024102612,0.9090909090909091,11,0.5,0.4230769230769231,4,0.25,0,idx >= 0.5 or (drain > 0 and dprobe > -0.1)
+Qwen solo planner,trigger-2024110112,1.0,8,0.5,0.25,8,0.75,1,idx <= 0.2 and h >= 18 and rad <= 2.0 and drain == 0 and irr <= 4 and dprobe < 0
+Qwen solo planner,trigger-2024110712,1.0,9,0.4473684210526316,0.23684210526315788,8,0.75,1,idx <= 0.2 and h >= 18 and rad <= 2.0 and drain == 0 and irr <= 4 and dprobe < 0
+Qwen solo planner,trigger-2024110912,0.8888888888888888,18,0.475,0.45,8,0.875,1,idx <= 0.75 and h > 6.0 and drain <= 1.0 and irr <= 8
+Qwen solo planner,trigger-2024111112,0.875,16,0.5238095238095238,0.38095238095238093,8,0.75,0,idx >= 0.6 and h <= 1.0 and irr >= 3.0 and drain >= 0.01
+Qwen solo planner,trigger-2024111712,0.85,20,0.5208333333333334,0.4166666666666667,8,0.75,0,idx >= 0.6 and h <= 1.0 and irr >= 3.0 and drain >= 0.01
+Qwen solo planner,trigger-2024111912,0.8571428571428571,21,0.52,0.42,8,0.75,0,idx >= 0.6 and h <= 1.0 and irr >= 3.0 and drain >= 0.01
+Qwen solo planner,trigger-2024101613,0.9,10,0.7058823529411765,0.5882352941176471,6,0.6666666666666666,0,idx >= 0.5 and h <= 2 and rad >= 1.5
+Qwen solo planner,trigger-2024101813,0.9090909090909091,11,0.7222222222222222,0.6111111111111112,6,0.6666666666666666,0,idx >= 0.5 and h <= 2 and rad >= 1.5
+Qwen solo planner,trigger-2024102013,0.9230769230769231,13,0.75,0.65,6,0.6666666666666666,0,idx >= 0.5 and h <= 2 and rad >= 1.5
+Qwen solo planner,trigger-2024102213,1.0,6,0.7272727272727273,0.2727272727272727,12,0.5,0,idx >= 0.8 and h <= 1 and rad > 2.0 and drain >= 0.02 and irr >= 2 and dprobe >= 0.5
+Qwen solo planner,trigger-2024102413,1.0,7,0.7083333333333334,0.2916666666666667,12,0.5,0,idx >= 0.8 and h <= 1 and rad > 2.0 and drain >= 0.02 and irr >= 2 and dprobe >= 0.5
+Qwen solo planner,trigger-2024102613,1.0,9,0.7307692307692307,0.34615384615384615,12,0.5,0,idx >= 0.8 and h <= 1 and rad > 2.0 and drain >= 0.02 and irr >= 2 and dprobe >= 0.5
+Qwen solo planner,trigger-2024102813,1.0,10,0.75,0.35714285714285715,4,0.5,0,drain > 0.1 and dprobe > -0.1
+Qwen solo planner,trigger-2024103013,1.0,10,0.7,0.3333333333333333,12,0.5,0,idx >= 0.8 and h <= 1 and rad > 2.0 and drain >= 0.02 and irr >= 2 and dprobe >= 0.5
+Qwen solo planner,trigger-2024110113,1.0,6,0.3125,0.1875,8,1.0,1,idx <= 0.85 and h > 6.0 and dprobe < 0.05 and drain <= 1.5
+Qwen solo planner,trigger-2024110313,1.0,10,0.6764705882352942,0.29411764705882354,10,0.6,0,idx >= 0.8 and h < 0.5 and drain > 0.05 and irr >= 3 and rad > 2.5
+Qwen solo planner,trigger-2024110713,1.0,7,0.34210526315789475,0.18421052631578946,8,1.0,1,idx <= 0.85 and h > 6.0 and dprobe < 0.05 and drain <= 1.5
+Qwen solo planner,trigger-2024110913,1.0,9,0.375,0.225,8,1.0,1,idx <= 0.85 and h > 6.0 and dprobe < 0.05 and drain <= 1.5
+Qwen solo planner,trigger-2024111713,1.0,12,0.625,0.25,12,0.5,0,idx >= 0.8 and h <= 1 and rad > 2.0 and drain >= 0.02 and irr >= 2 and dprobe >= 0.5
+Qwen solo planner,trigger-2024100814,1.0,5,0.8,0.5,6,0.5,0,idx >= 0.5 and h <= 2.5 and rad >= 2.0
+Qwen solo planner,trigger-2024101014,1.0,6,0.75,0.5,6,0.5,0,idx >= 0.5 and h <= 2.5 and rad >= 2.0
+Qwen solo planner,trigger-2024101614,1.0,10,0.7647058823529411,0.5882352941176471,6,0.5,0,idx >= 0.5 and h <= 2.5 and rad >= 2.0
+Qwen solo planner,trigger-2024101814,1.0,11,0.7777777777777778,0.6111111111111112,6,0.5,0,idx >= 0.5 and h <= 2.5 and rad >= 2.0
+Qwen solo planner,trigger-2024102014,1.0,13,0.8,0.65,6,0.5,0,idx >= 0.5 and h <= 2.5 and rad >= 2.0
+Qwen solo planner,trigger-2024102214,1.0,14,0.7727272727272727,0.6363636363636364,6,0.5,0,idx >= 0.5 and h <= 2.5 and rad >= 2.0
+Qwen solo planner,trigger-2024102414,1.0,16,0.7916666666666666,0.6666666666666666,6,0.5,0,idx >= 0.5 and h <= 2.5 and rad >= 2.0
+Qwen solo planner,trigger-2024102614,1.0,18,0.8076923076923077,0.6923076923076923,6,0.5,0,idx >= 0.5 and h <= 2.5 and rad >= 2.0
+Qwen solo planner,trigger-2024102814,1.0,6,0.7857142857142857,0.21428571428571427,12,0.75,0,idx >= 0.6 and h <= 2.0 and rad <= 6.0 and drain >= 0.05 and irr >= 3.0 and dprobe >= 0.3
+Qwen solo planner,trigger-2024103014,0.9523809523809523,21,0.7666666666666667,0.7,6,0.5,0,idx >= 0.5 and h <= 2.5 and rad >= 2.0
+Qwen solo planner,trigger-2024110314,1.0,12,0.7058823529411765,0.35294117647058826,8,0.375,0,idx >= 0.85 and h <= 1.0 and rad > 4.5 and drain >= 0.1
+Qwen solo planner,trigger-2024110514,0.9285714285714286,14,0.6666666666666666,0.3888888888888889,12,0.5833333333333334,0,idx >= 0.8 and h <= 1 and rad >= 4.5 and drain >= 0.05 and irr >= 3 and dprobe >= -0.1
+Qwen solo planner,trigger-2024110714,1.0,5,0.3684210526315789,0.13157894736842105,6,1.0,1,idx <= 0.2 or (h >= 21.0 and drain == 0.0 and irr <= 4.0)
+Qwen solo planner,trigger-2024111514,1.0,8,0.5652173913043478,0.17391304347826086,12,0.75,0,idx >= 0.6 and h <= 2.0 and rad <= 6.0 and drain >= 0.05 and irr >= 3.0 and dprobe >= 0.3
+Qwen solo planner,trigger-2024100815,1.0,5,0.8,0.5,6,0.6666666666666666,0,idx >= 0.5 and h <= 0.5 and drain >= 0.01
+Qwen solo planner,trigger-2024101015,1.0,6,0.75,0.5,6,0.6666666666666666,0,idx >= 0.5 and h <= 0.5 and drain >= 0.01
+Qwen solo planner,trigger-2024102015,1.0,8,0.8,0.4,6,0.6666666666666666,0,idx >= 0.5 and h <= 0.5 and drain >= 0.01
+Qwen solo planner,trigger-2024102215,1.0,9,0.8181818181818182,0.4090909090909091,6,0.6666666666666666,0,idx >= 0.5 and h <= 0.5 and drain >= 0.01
+Qwen solo planner,trigger-2024102415,1.0,11,0.8333333333333334,0.4583333333333333,6,0.6666666666666666,0,idx >= 0.5 and h <= 0.5 and drain >= 0.01
+Qwen solo planner,trigger-2024102615,0.9230769230769231,13,0.8076923076923077,0.5,6,0.6666666666666666,0,idx >= 0.5 and h <= 0.5 and drain >= 0.01
+Qwen solo planner,trigger-2024102815,0.9,10,0.8214285714285714,0.35714285714285715,4,0.25,0,drain > 0.7 and dprobe > -0.1
+Qwen solo planner,trigger-2024103015,0.9333333333333333,15,0.8,0.5,8,0.625,0,idx >= 0.7 and h <= 1.5 and irr >= 6.0 and drain >= 0.12
+Qwen solo planner,trigger-2024110515,1.0,6,0.6666666666666666,0.16666666666666666,8,0.75,0,idx >= 0.85 and h <= 1.0 and drain >= 0.3 and dprobe > 0.2
+Qwen solo planner,trigger-2024110715,1.0,5,0.3684210526315789,0.13157894736842105,6,0.8333333333333334,1,idx <= 0.3 or (h >= 22.0 and irr <= 6.0 and dprobe < 0.0)
+Qwen solo planner,trigger-2024110915,0.8571428571428571,7,0.4,0.175,8,0.75,1,idx <= 0.95 and h > 1.5 and dprobe < 0.05 and drain <= 2.2
+Qwen solo planner,trigger-2024111515,0.875,8,0.4222222222222222,0.17777777777777778,8,0.75,1,idx <= 0.95 and h > 1.5 and dprobe < 0.05 and drain <= 2.2
+Qwen solo planner,trigger-2024111915,0.9,10,0.4489795918367347,0.20408163265306123,8,0.75,1,idx <= 0.95 and h > 1.5 and dprobe < 0.05 and drain <= 2.2
+Qwen solo planner,trigger-2024100816,1.0,6,0.8,0.6,6,0.3333333333333333,0,idx >= 0.6 and h <= 0.5 and drain >= 0.05
+Qwen solo planner,trigger-2024101616,1.0,8,0.8235294117647058,0.47058823529411764,6,0.3333333333333333,0,idx >= 0.6 and h <= 0.5 and drain >= 0.05
+Qwen solo planner,trigger-2024102016,1.0,9,0.8571428571428571,0.42857142857142855,6,0.3333333333333333,0,idx >= 0.6 and h <= 0.5 and drain >= 0.05
+Qwen solo planner,trigger-2024102216,1.0,10,0.8260869565217391,0.43478260869565216,6,0.3333333333333333,0,idx >= 0.6 and h <= 0.5 and drain >= 0.05
+Qwen solo planner,trigger-2024102416,1.0,12,0.84,0.48,6,0.3333333333333333,0,idx >= 0.6 and h <= 0.5 and drain >= 0.05
+Qwen solo planner,trigger-2024102616,1.0,14,0.8518518518518519,0.5185185185185185,6,0.3333333333333333,0,idx >= 0.6 and h <= 0.5 and drain >= 0.05
+Qwen solo planner,trigger-2024102816,1.0,6,0.8275862068965517,0.20689655172413793,8,0.25,0,idx >= 0.80 and h <= 1.0 and drain >= 0.5 and dprobe > 0.1
+Qwen solo planner,trigger-2024103016,1.0,11,0.7741935483870968,0.3548387096774194,4,0.5,0,drain > 1.0 and dprobe > -0.1
+Qwen solo planner,trigger-2024110316,0.9333333333333333,15,0.7142857142857143,0.42857142857142855,12,0.5833333333333334,0,idx >= 0.7 and h <= 3 and rad >= 4.0 and drain >= 0.15 and irr >= 4 and dprobe >= -0.2
+Qwen solo planner,trigger-2024110516,0.8888888888888888,18,0.7027027027027027,0.4864864864864865,6,0.3333333333333333,0,idx >= 0.6 and h <= 0.5 and drain >= 0.05
+Qwen solo planner,trigger-2024102017,0.8571428571428571,7,0.8,0.35,8,0.75,0,idx >= 0.8 and h <= 4.5 and irr >= 4 and drain >= 0.2
+Qwen solo planner,trigger-2024102217,0.875,8,0.8181818181818182,0.36363636363636365,8,0.75,0,idx >= 0.8 and h <= 4.5 and irr >= 4 and drain >= 0.2
+Qwen solo planner,trigger-2024102417,1.0,5,0.8333333333333334,0.20833333333333334,12,0.75,0,idx >= 0.6 and h <= 1 and rad >= 8.5 and drain >= 0.1 and irr >= 9 and dprobe > -0.1

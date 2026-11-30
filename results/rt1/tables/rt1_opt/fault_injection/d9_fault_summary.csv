@@ -1,0 +1,5 @@
+condition,n,"false alarm: agent, plain prompt","agent, mandatory status flag",code check outside the LLM,decision changed vs clean,error (plain),error (flag arm),mean |p-0.5| (plain),"detected: agent, plain prompt"
+clean,200,0.035,0.02,0.0,0.0,0.415,0.375,0.378,
+stuck,200,,0.015,1.0,0.14,0.41,0.415,0.369,0.05
+offset,200,,0.075,0.0,0.235,0.435,0.47,0.28,0.175
+stale,93,,0.022,0.0,0.226,0.516,0.495,0.39,0.011

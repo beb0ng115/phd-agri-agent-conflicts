@@ -1,0 +1,3 @@
+comp,n,error SYS agent,error learned model,error calibrated,conflict hours: agent sides with probe path,conflict hours: probe path is the right one,conflict hours: best fixed side would err,"learned model, history oracle","SYS agent, majority of 3 seeds"
+trigger,225,0.227,0.249,0.218,0.522,0.522,0.478,"0.218 (-0.031 [-0.087, +0.026])","0.244 (+0.018 [-0.013, +0.051])"
+agrifusion,190,0.426,0.342,0.368,0.5,0.536,0.464,"0.311 (-0.032 [-0.093, +0.027])",

@@ -1,0 +1,7 @@
+decider,all hours,without days of <= 2 shots,only those days
+null: hour of day,0.344,0.305,0.588
+rule: index < 0.5,0.283,0.296,0.206
+"agent, nothing from the scale",0.3,0.333,0.088
+learned model,0.235,0.249,0.147
+k-NN vote (k=4),0.231,0.244,0.147
+SYS agent,0.227,0.249,0.088

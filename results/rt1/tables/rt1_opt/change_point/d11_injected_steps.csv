@@ -1,0 +1,856 @@
+comp,stream,detector,size,detected,delay,alarm before step
+agrifusion,probe index,CP,1,False,,0
+agrifusion,probe index,FIXED,1,False,,0
+agrifusion,probe index,ROLL,1,False,,0
+agrifusion,probe index,CP,1,False,,0
+agrifusion,probe index,FIXED,1,False,,0
+agrifusion,probe index,ROLL,1,False,,0
+agrifusion,probe index,CP,1,False,,0
+agrifusion,probe index,FIXED,1,False,,0
+agrifusion,probe index,ROLL,1,False,,0
+agrifusion,probe index,CP,1,False,,0
+agrifusion,probe index,FIXED,1,False,,0
+agrifusion,probe index,ROLL,1,True,0.0,0
+agrifusion,probe index,CP,1,False,,0
+agrifusion,probe index,FIXED,1,False,,0
+agrifusion,probe index,ROLL,1,True,0.0,0
+agrifusion,probe index,CP,1,False,,0
+agrifusion,probe index,FIXED,1,False,,0
+agrifusion,probe index,ROLL,1,True,0.0,0
+agrifusion,probe index,CP,1,False,,0
+agrifusion,probe index,FIXED,1,False,,0
+agrifusion,probe index,ROLL,1,True,0.0,0
+agrifusion,probe index,CP,1,False,,0
+agrifusion,probe index,FIXED,1,False,,0
+agrifusion,probe index,ROLL,1,True,0.0,0
+agrifusion,probe index,CP,2,True,2.0,0
+agrifusion,probe index,FIXED,2,False,,0
+agrifusion,probe index,ROLL,2,False,,0
+agrifusion,probe index,CP,2,False,,0
+agrifusion,probe index,FIXED,2,False,,0
+agrifusion,probe index,ROLL,2,False,,0
+agrifusion,probe index,CP,2,True,2.0,0
+agrifusion,probe index,FIXED,2,False,,0
+agrifusion,probe index,ROLL,2,False,,0
+agrifusion,probe index,CP,2,False,,0
+agrifusion,probe index,FIXED,2,False,,0
+agrifusion,probe index,ROLL,2,True,0.0,0
+agrifusion,probe index,CP,2,False,,0
+agrifusion,probe index,FIXED,2,False,,0
+agrifusion,probe index,ROLL,2,True,0.0,0
+agrifusion,probe index,CP,2,False,,0
+agrifusion,probe index,FIXED,2,False,,0
+agrifusion,probe index,ROLL,2,True,0.0,0
+agrifusion,probe index,CP,2,True,2.0,0
+agrifusion,probe index,FIXED,2,False,,0
+agrifusion,probe index,ROLL,2,True,0.0,0
+agrifusion,probe index,CP,2,True,2.0,0
+agrifusion,probe index,FIXED,2,False,,0
+agrifusion,probe index,ROLL,2,True,0.0,0
+agrifusion,probe index,CP,3,True,2.0,0
+agrifusion,probe index,FIXED,3,False,,0
+agrifusion,probe index,ROLL,3,False,,0
+agrifusion,probe index,CP,3,False,,0
+agrifusion,probe index,FIXED,3,False,,0
+agrifusion,probe index,ROLL,3,False,,0
+agrifusion,probe index,CP,3,True,3.0,0
+agrifusion,probe index,FIXED,3,False,,0
+agrifusion,probe index,ROLL,3,False,,0
+agrifusion,probe index,CP,3,False,,0
+agrifusion,probe index,FIXED,3,False,,0
+agrifusion,probe index,ROLL,3,True,0.0,0
+agrifusion,probe index,CP,3,False,,0
+agrifusion,probe index,FIXED,3,False,,0
+agrifusion,probe index,ROLL,3,True,0.0,0
+agrifusion,probe index,CP,3,True,4.0,0
+agrifusion,probe index,FIXED,3,False,,0
+agrifusion,probe index,ROLL,3,True,0.0,0
+agrifusion,probe index,CP,3,True,2.0,0
+agrifusion,probe index,FIXED,3,False,,0
+agrifusion,probe index,ROLL,3,True,0.0,0
+agrifusion,probe index,CP,3,True,4.0,0
+agrifusion,probe index,FIXED,3,False,,0
+agrifusion,probe index,ROLL,3,True,0.0,0
+agrifusion,hours since shot,CP,1,True,2.0,0
+agrifusion,hours since shot,FIXED,1,False,,0
+agrifusion,hours since shot,ROLL,1,True,1.0,0
+agrifusion,hours since shot,CP,1,False,,0
+agrifusion,hours since shot,FIXED,1,False,,0
+agrifusion,hours since shot,ROLL,1,True,4.0,0
+agrifusion,hours since shot,CP,1,False,,0
+agrifusion,hours since shot,FIXED,1,False,,0
+agrifusion,hours since shot,ROLL,1,True,3.0,0
+agrifusion,hours since shot,CP,1,True,1.0,0
+agrifusion,hours since shot,FIXED,1,False,,0
+agrifusion,hours since shot,ROLL,1,True,0.0,0
+agrifusion,hours since shot,CP,1,False,,0
+agrifusion,hours since shot,FIXED,1,False,,0
+agrifusion,hours since shot,ROLL,1,False,,0
+agrifusion,hours since shot,CP,1,False,,0
+agrifusion,hours since shot,FIXED,1,False,,0
+agrifusion,hours since shot,ROLL,1,True,0.0,0
+agrifusion,hours since shot,CP,1,False,,0
+agrifusion,hours since shot,FIXED,1,False,,0
+agrifusion,hours since shot,ROLL,1,False,,0
+agrifusion,hours since shot,CP,1,False,,0
+agrifusion,hours since shot,FIXED,1,False,,0
+agrifusion,hours since shot,ROLL,1,False,,0
+agrifusion,hours since shot,CP,2,False,,0
+agrifusion,hours since shot,FIXED,2,False,,0
+agrifusion,hours since shot,ROLL,2,False,,0
+agrifusion,hours since shot,CP,2,True,2.0,0
+agrifusion,hours since shot,FIXED,2,True,4.0,0
+agrifusion,hours since shot,ROLL,2,True,0.0,0
+agrifusion,hours since shot,CP,2,False,,0
+agrifusion,hours since shot,FIXED,2,False,,0
+agrifusion,hours since shot,ROLL,2,False,,0
+agrifusion,hours since shot,CP,2,True,0.0,0
+agrifusion,hours since shot,FIXED,2,True,2.0,0
+agrifusion,hours since shot,ROLL,2,True,0.0,0
+agrifusion,hours since shot,CP,2,False,,0
+agrifusion,hours since shot,FIXED,2,True,1.0,0
+agrifusion,hours since shot,ROLL,2,True,0.0,0
+agrifusion,hours since shot,CP,2,False,,0
+agrifusion,hours since shot,FIXED,2,True,0.0,0
+agrifusion,hours since shot,ROLL,2,True,0.0,0
+agrifusion,hours since shot,CP,2,False,,0
+agrifusion,hours since shot,FIXED,2,False,,0
+agrifusion,hours since shot,ROLL,2,False,,0
+agrifusion,hours since shot,CP,2,False,,0
+agrifusion,hours since shot,FIXED,2,False,,0
+agrifusion,hours since shot,ROLL,2,False,,0
+agrifusion,hours since shot,CP,3,True,2.0,0
+agrifusion,hours since shot,FIXED,3,True,1.0,0
+agrifusion,hours since shot,ROLL,3,False,,0
+agrifusion,hours since shot,CP,3,True,2.0,0
+agrifusion,hours since shot,FIXED,3,True,0.0,0
+agrifusion,hours since shot,ROLL,3,True,0.0,0
+agrifusion,hours since shot,CP,3,True,2.0,0
+agrifusion,hours since shot,FIXED,3,True,0.0,0
+agrifusion,hours since shot,ROLL,3,True,0.0,0
+agrifusion,hours since shot,CP,3,True,0.0,0
+agrifusion,hours since shot,FIXED,3,True,0.0,0
+agrifusion,hours since shot,ROLL,3,True,0.0,0
+agrifusion,hours since shot,CP,3,True,0.0,0
+agrifusion,hours since shot,FIXED,3,True,0.0,0
+agrifusion,hours since shot,ROLL,3,True,0.0,0
+agrifusion,hours since shot,CP,3,False,,0
+agrifusion,hours since shot,FIXED,3,False,,0
+agrifusion,hours since shot,ROLL,3,True,1.0,0
+agrifusion,hours since shot,CP,3,False,,0
+agrifusion,hours since shot,FIXED,3,True,0.0,0
+agrifusion,hours since shot,ROLL,3,True,0.0,0
+agrifusion,hours since shot,CP,3,True,4.0,1
+agrifusion,hours since shot,FIXED,3,True,0.0,0
+agrifusion,hours since shot,ROLL,3,True,0.0,0
+agrifusion,drain,CP,1,True,3.0,0
+agrifusion,drain,FIXED,1,False,,0
+agrifusion,drain,ROLL,1,False,,0
+agrifusion,drain,CP,1,False,,0
+agrifusion,drain,FIXED,1,False,,0
+agrifusion,drain,ROLL,1,True,3.0,0
+agrifusion,drain,CP,1,False,,0
+agrifusion,drain,FIXED,1,False,,0
+agrifusion,drain,ROLL,1,True,2.0,0
+agrifusion,drain,CP,1,False,,0
+agrifusion,drain,FIXED,1,False,,0
+agrifusion,drain,ROLL,1,True,1.0,0
+agrifusion,drain,CP,1,False,,0
+agrifusion,drain,FIXED,1,False,,0
+agrifusion,drain,ROLL,1,False,,0
+agrifusion,drain,CP,1,False,,0
+agrifusion,drain,FIXED,1,True,4.0,0
+agrifusion,drain,ROLL,1,False,,1
+agrifusion,drain,CP,1,False,,0
+agrifusion,drain,FIXED,1,True,3.0,0
+agrifusion,drain,ROLL,1,False,,1
+agrifusion,drain,CP,1,False,,0
+agrifusion,drain,FIXED,1,False,,0
+agrifusion,drain,ROLL,1,False,,1
+agrifusion,drain,CP,2,True,2.0,0
+agrifusion,drain,FIXED,2,True,0.0,0
+agrifusion,drain,ROLL,2,True,0.0,0
+agrifusion,drain,CP,2,True,2.0,0
+agrifusion,drain,FIXED,2,True,0.0,0
+agrifusion,drain,ROLL,2,True,0.0,0
+agrifusion,drain,CP,2,True,4.0,0
+agrifusion,drain,FIXED,2,True,2.0,0
+agrifusion,drain,ROLL,2,True,2.0,0
+agrifusion,drain,CP,2,False,,0
+agrifusion,drain,FIXED,2,True,0.0,0
+agrifusion,drain,ROLL,2,True,0.0,0
+agrifusion,drain,CP,2,False,,0
+agrifusion,drain,FIXED,2,False,,0
+agrifusion,drain,ROLL,2,False,,0
+agrifusion,drain,CP,2,False,,0
+agrifusion,drain,FIXED,2,True,4.0,0
+agrifusion,drain,ROLL,2,False,,1
+agrifusion,drain,CP,2,True,4.0,0
+agrifusion,drain,FIXED,2,True,3.0,0
+agrifusion,drain,ROLL,2,False,,1
+agrifusion,drain,CP,2,False,,0
+agrifusion,drain,FIXED,2,False,,0
+agrifusion,drain,ROLL,2,False,,1
+agrifusion,drain,CP,3,True,1.0,0
+agrifusion,drain,FIXED,3,True,0.0,0
+agrifusion,drain,ROLL,3,True,0.0,0
+agrifusion,drain,CP,3,True,2.0,0
+agrifusion,drain,FIXED,3,True,0.0,0
+agrifusion,drain,ROLL,3,True,0.0,0
+agrifusion,drain,CP,3,True,2.0,0
+agrifusion,drain,FIXED,3,True,0.0,0
+agrifusion,drain,ROLL,3,True,0.0,0
+agrifusion,drain,CP,3,True,3.0,0
+agrifusion,drain,FIXED,3,True,1.0,0
+agrifusion,drain,ROLL,3,True,1.0,0
+agrifusion,drain,CP,3,True,2.0,0
+agrifusion,drain,FIXED,3,True,0.0,0
+agrifusion,drain,ROLL,3,True,0.0,0
+agrifusion,drain,CP,3,True,1.0,0
+agrifusion,drain,FIXED,3,True,0.0,0
+agrifusion,drain,ROLL,3,False,,1
+agrifusion,drain,CP,3,True,3.0,0
+agrifusion,drain,FIXED,3,True,1.0,0
+agrifusion,drain,ROLL,3,False,,1
+agrifusion,drain,CP,3,True,2.0,0
+agrifusion,drain,FIXED,3,True,0.0,0
+agrifusion,drain,ROLL,3,False,,1
+agrifusion,irrigation,CP,1,False,,0
+agrifusion,irrigation,FIXED,1,False,,0
+agrifusion,irrigation,ROLL,1,False,,0
+agrifusion,irrigation,CP,1,False,,0
+agrifusion,irrigation,FIXED,1,False,,0
+agrifusion,irrigation,ROLL,1,False,,0
+agrifusion,irrigation,CP,1,False,,0
+agrifusion,irrigation,FIXED,1,False,,0
+agrifusion,irrigation,ROLL,1,False,,0
+agrifusion,irrigation,CP,1,False,,0
+agrifusion,irrigation,FIXED,1,False,,0
+agrifusion,irrigation,ROLL,1,False,,0
+agrifusion,irrigation,CP,1,False,,0
+agrifusion,irrigation,FIXED,1,False,,0
+agrifusion,irrigation,ROLL,1,False,,0
+agrifusion,irrigation,CP,1,False,,0
+agrifusion,irrigation,FIXED,1,False,,0
+agrifusion,irrigation,ROLL,1,False,,0
+agrifusion,irrigation,CP,1,False,,0
+agrifusion,irrigation,FIXED,1,False,,0
+agrifusion,irrigation,ROLL,1,False,,0
+agrifusion,irrigation,CP,1,False,,0
+agrifusion,irrigation,FIXED,1,False,,0
+agrifusion,irrigation,ROLL,1,False,,0
+agrifusion,irrigation,CP,2,False,,0
+agrifusion,irrigation,FIXED,2,False,,0
+agrifusion,irrigation,ROLL,2,False,,0
+agrifusion,irrigation,CP,2,False,,0
+agrifusion,irrigation,FIXED,2,False,,0
+agrifusion,irrigation,ROLL,2,False,,0
+agrifusion,irrigation,CP,2,False,,0
+agrifusion,irrigation,FIXED,2,False,,0
+agrifusion,irrigation,ROLL,2,False,,0
+agrifusion,irrigation,CP,2,False,,0
+agrifusion,irrigation,FIXED,2,False,,0
+agrifusion,irrigation,ROLL,2,False,,0
+agrifusion,irrigation,CP,2,True,3.0,0
+agrifusion,irrigation,FIXED,2,False,,0
+agrifusion,irrigation,ROLL,2,False,,0
+agrifusion,irrigation,CP,2,False,,0
+agrifusion,irrigation,FIXED,2,False,,0
+agrifusion,irrigation,ROLL,2,False,,0
+agrifusion,irrigation,CP,2,False,,0
+agrifusion,irrigation,FIXED,2,False,,0
+agrifusion,irrigation,ROLL,2,False,,0
+agrifusion,irrigation,CP,2,False,,0
+agrifusion,irrigation,FIXED,2,False,,0
+agrifusion,irrigation,ROLL,2,False,,0
+agrifusion,irrigation,CP,3,False,,0
+agrifusion,irrigation,FIXED,3,False,,0
+agrifusion,irrigation,ROLL,3,False,,0
+agrifusion,irrigation,CP,3,True,3.0,0
+agrifusion,irrigation,FIXED,3,False,,0
+agrifusion,irrigation,ROLL,3,True,0.0,0
+agrifusion,irrigation,CP,3,True,3.0,0
+agrifusion,irrigation,FIXED,3,False,,0
+agrifusion,irrigation,ROLL,3,True,0.0,0
+agrifusion,irrigation,CP,3,False,,0
+agrifusion,irrigation,FIXED,3,False,,0
+agrifusion,irrigation,ROLL,3,False,,0
+agrifusion,irrigation,CP,3,True,3.0,0
+agrifusion,irrigation,FIXED,3,False,,0
+agrifusion,irrigation,ROLL,3,True,0.0,0
+agrifusion,irrigation,CP,3,True,3.0,0
+agrifusion,irrigation,FIXED,3,False,,0
+agrifusion,irrigation,ROLL,3,True,0.0,0
+agrifusion,irrigation,CP,3,False,,0
+agrifusion,irrigation,FIXED,3,False,,0
+agrifusion,irrigation,ROLL,3,True,0.0,0
+agrifusion,irrigation,CP,3,True,2.0,0
+agrifusion,irrigation,FIXED,3,False,,0
+agrifusion,irrigation,ROLL,3,False,,0
+agrifusion,advice rate,CP,1,False,,0
+agrifusion,advice rate,FIXED,1,True,1.0,0
+agrifusion,advice rate,ROLL,1,False,,0
+agrifusion,advice rate,CP,1,False,,0
+agrifusion,advice rate,FIXED,1,False,,0
+agrifusion,advice rate,ROLL,1,False,,0
+agrifusion,advice rate,CP,1,False,,0
+agrifusion,advice rate,FIXED,1,False,,0
+agrifusion,advice rate,ROLL,1,False,,0
+agrifusion,advice rate,CP,1,False,,0
+agrifusion,advice rate,FIXED,1,False,,0
+agrifusion,advice rate,ROLL,1,False,,0
+agrifusion,advice rate,CP,1,False,,0
+agrifusion,advice rate,FIXED,1,True,4.0,0
+agrifusion,advice rate,ROLL,1,False,,0
+agrifusion,advice rate,CP,1,False,,0
+agrifusion,advice rate,FIXED,1,False,,0
+agrifusion,advice rate,ROLL,1,False,,0
+agrifusion,advice rate,CP,1,False,,0
+agrifusion,advice rate,FIXED,1,True,2.0,0
+agrifusion,advice rate,ROLL,1,False,,0
+agrifusion,advice rate,CP,1,False,,0
+agrifusion,advice rate,FIXED,1,False,,0
+agrifusion,advice rate,ROLL,1,False,,0
+agrifusion,advice rate,CP,2,True,4.0,0
+agrifusion,advice rate,FIXED,2,True,0.0,0
+agrifusion,advice rate,ROLL,2,True,0.0,0
+agrifusion,advice rate,CP,2,False,,0
+agrifusion,advice rate,FIXED,2,True,0.0,0
+agrifusion,advice rate,ROLL,2,True,0.0,0
+agrifusion,advice rate,CP,2,True,3.0,0
+agrifusion,advice rate,FIXED,2,True,0.0,0
+agrifusion,advice rate,ROLL,2,True,0.0,0
+agrifusion,advice rate,CP,2,False,,0
+agrifusion,advice rate,FIXED,2,True,4.0,0
+agrifusion,advice rate,ROLL,2,False,,0
+agrifusion,advice rate,CP,2,False,,0
+agrifusion,advice rate,FIXED,2,True,1.0,0
+agrifusion,advice rate,ROLL,2,False,,0
+agrifusion,advice rate,CP,2,True,4.0,0
+agrifusion,advice rate,FIXED,2,True,2.0,0
+agrifusion,advice rate,ROLL,2,False,,0
+agrifusion,advice rate,CP,2,True,4.0,0
+agrifusion,advice rate,FIXED,2,True,1.0,0
+agrifusion,advice rate,ROLL,2,False,,0
+agrifusion,advice rate,CP,2,False,,0
+agrifusion,advice rate,FIXED,2,False,,0
+agrifusion,advice rate,ROLL,2,False,,0
+agrifusion,advice rate,CP,3,False,,0
+agrifusion,advice rate,FIXED,3,True,2.0,0
+agrifusion,advice rate,ROLL,3,True,2.0,0
+agrifusion,advice rate,CP,3,True,3.0,0
+agrifusion,advice rate,FIXED,3,True,1.0,0
+agrifusion,advice rate,ROLL,3,True,1.0,0
+agrifusion,advice rate,CP,3,True,2.0,0
+agrifusion,advice rate,FIXED,3,True,0.0,0
+agrifusion,advice rate,ROLL,3,True,0.0,0
+agrifusion,advice rate,CP,3,True,2.0,0
+agrifusion,advice rate,FIXED,3,True,2.0,0
+agrifusion,advice rate,ROLL,3,False,,0
+agrifusion,advice rate,CP,3,True,2.0,0
+agrifusion,advice rate,FIXED,3,True,1.0,0
+agrifusion,advice rate,ROLL,3,False,,0
+agrifusion,advice rate,CP,3,True,3.0,0
+agrifusion,advice rate,FIXED,3,True,1.0,0
+agrifusion,advice rate,ROLL,3,False,,0
+agrifusion,advice rate,CP,3,True,4.0,0
+agrifusion,advice rate,FIXED,3,True,0.0,0
+agrifusion,advice rate,ROLL,3,False,,0
+agrifusion,advice rate,CP,3,True,2.0,0
+agrifusion,advice rate,FIXED,3,True,0.0,0
+agrifusion,advice rate,ROLL,3,False,,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,False,,0
+trigger,probe index,ROLL,1,False,,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,False,,0
+trigger,probe index,ROLL,1,True,2.0,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,False,,0
+trigger,probe index,ROLL,1,True,1.0,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,False,,0
+trigger,probe index,ROLL,1,False,,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,False,,0
+trigger,probe index,ROLL,1,False,,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,True,3.0,0
+trigger,probe index,ROLL,1,False,,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,True,2.0,0
+trigger,probe index,ROLL,1,False,,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,False,,0
+trigger,probe index,ROLL,1,False,,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,False,,0
+trigger,probe index,ROLL,1,False,,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,False,,0
+trigger,probe index,ROLL,1,False,,0
+trigger,probe index,CP,1,False,,0
+trigger,probe index,FIXED,1,False,,0
+trigger,probe index,ROLL,1,False,,0
+trigger,probe index,CP,2,True,2.0,0
+trigger,probe index,FIXED,2,False,,0
+trigger,probe index,ROLL,2,False,,0
+trigger,probe index,CP,2,False,,0
+trigger,probe index,FIXED,2,True,2.0,0
+trigger,probe index,ROLL,2,True,2.0,0
+trigger,probe index,CP,2,False,,0
+trigger,probe index,FIXED,2,False,,0
+trigger,probe index,ROLL,2,True,0.0,0
+trigger,probe index,CP,2,True,4.0,0
+trigger,probe index,FIXED,2,True,4.0,0
+trigger,probe index,ROLL,2,False,,0
+trigger,probe index,CP,2,False,,0
+trigger,probe index,FIXED,2,True,3.0,0
+trigger,probe index,ROLL,2,False,,0
+trigger,probe index,CP,2,False,,0
+trigger,probe index,FIXED,2,True,2.0,0
+trigger,probe index,ROLL,2,True,1.0,0
+trigger,probe index,CP,2,True,3.0,0
+trigger,probe index,FIXED,2,True,2.0,0
+trigger,probe index,ROLL,2,True,2.0,0
+trigger,probe index,CP,2,True,4.0,0
+trigger,probe index,FIXED,2,True,0.0,0
+trigger,probe index,ROLL,2,True,0.0,0
+trigger,probe index,CP,2,True,3.0,0
+trigger,probe index,FIXED,2,False,,0
+trigger,probe index,ROLL,2,False,,0
+trigger,probe index,CP,2,True,3.0,0
+trigger,probe index,FIXED,2,False,,0
+trigger,probe index,ROLL,2,False,,0
+trigger,probe index,CP,2,True,4.0,0
+trigger,probe index,FIXED,2,False,,0
+trigger,probe index,ROLL,2,False,,0
+trigger,probe index,CP,3,True,3.0,0
+trigger,probe index,FIXED,3,True,0.0,0
+trigger,probe index,ROLL,3,False,,0
+trigger,probe index,CP,3,True,2.0,0
+trigger,probe index,FIXED,3,True,0.0,0
+trigger,probe index,ROLL,3,True,0.0,0
+trigger,probe index,CP,3,True,3.0,0
+trigger,probe index,FIXED,3,True,0.0,0
+trigger,probe index,ROLL,3,True,0.0,0
+trigger,probe index,CP,3,True,3.0,0
+trigger,probe index,FIXED,3,True,1.0,0
+trigger,probe index,ROLL,3,True,1.0,0
+trigger,probe index,CP,3,True,1.0,0
+trigger,probe index,FIXED,3,True,0.0,0
+trigger,probe index,ROLL,3,True,1.0,0
+trigger,probe index,CP,3,True,2.0,0
+trigger,probe index,FIXED,3,True,1.0,0
+trigger,probe index,ROLL,3,True,1.0,0
+trigger,probe index,CP,3,True,2.0,0
+trigger,probe index,FIXED,3,True,0.0,0
+trigger,probe index,ROLL,3,True,0.0,0
+trigger,probe index,CP,3,True,2.0,0
+trigger,probe index,FIXED,3,True,0.0,0
+trigger,probe index,ROLL,3,True,0.0,0
+trigger,probe index,CP,3,True,3.0,0
+trigger,probe index,FIXED,3,True,2.0,0
+trigger,probe index,ROLL,3,False,,0
+trigger,probe index,CP,3,True,1.0,0
+trigger,probe index,FIXED,3,True,0.0,0
+trigger,probe index,ROLL,3,False,,0
+trigger,probe index,CP,3,True,2.0,0
+trigger,probe index,FIXED,3,True,0.0,0
+trigger,probe index,ROLL,3,True,0.0,0
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,False,,0
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,True,4.0,0
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,True,3.0,0
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,False,,0
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,False,,0
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,True,1.0,0
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,False,,1
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,False,,1
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,False,,1
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,False,,1
+trigger,hours since shot,CP,1,False,,0
+trigger,hours since shot,FIXED,1,False,,0
+trigger,hours since shot,ROLL,1,False,,1
+trigger,hours since shot,CP,2,False,,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,False,,0
+trigger,hours since shot,CP,2,True,2.0,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,False,,0
+trigger,hours since shot,CP,2,False,,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,True,3.0,0
+trigger,hours since shot,CP,2,True,4.0,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,False,,0
+trigger,hours since shot,CP,2,False,,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,True,0.0,0
+trigger,hours since shot,CP,2,False,,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,True,0.0,0
+trigger,hours since shot,CP,2,True,4.0,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,False,,1
+trigger,hours since shot,CP,2,True,3.0,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,False,,1
+trigger,hours since shot,CP,2,False,,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,True,0.0,1
+trigger,hours since shot,CP,2,False,,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,False,,1
+trigger,hours since shot,CP,2,False,,0
+trigger,hours since shot,FIXED,2,False,,0
+trigger,hours since shot,ROLL,2,False,,1
+trigger,hours since shot,CP,3,True,2.0,0
+trigger,hours since shot,FIXED,3,True,0.0,0
+trigger,hours since shot,ROLL,3,True,0.0,0
+trigger,hours since shot,CP,3,True,2.0,0
+trigger,hours since shot,FIXED,3,True,0.0,0
+trigger,hours since shot,ROLL,3,True,0.0,0
+trigger,hours since shot,CP,3,True,3.0,0
+trigger,hours since shot,FIXED,3,True,0.0,0
+trigger,hours since shot,ROLL,3,True,0.0,0
+trigger,hours since shot,CP,3,True,4.0,0
+trigger,hours since shot,FIXED,3,True,1.0,0
+trigger,hours since shot,ROLL,3,False,,0
+trigger,hours since shot,CP,3,True,2.0,0
+trigger,hours since shot,FIXED,3,True,0.0,0
+trigger,hours since shot,ROLL,3,True,0.0,0
+trigger,hours since shot,CP,3,True,4.0,0
+trigger,hours since shot,FIXED,3,True,0.0,0
+trigger,hours since shot,ROLL,3,True,0.0,0
+trigger,hours since shot,CP,3,True,2.0,0
+trigger,hours since shot,FIXED,3,True,2.0,0
+trigger,hours since shot,ROLL,3,True,2.0,1
+trigger,hours since shot,CP,3,True,2.0,0
+trigger,hours since shot,FIXED,3,True,0.0,0
+trigger,hours since shot,ROLL,3,True,0.0,1
+trigger,hours since shot,CP,3,True,2.0,0
+trigger,hours since shot,FIXED,3,True,2.0,0
+trigger,hours since shot,ROLL,3,False,,1
+trigger,hours since shot,CP,3,True,3.0,0
+trigger,hours since shot,FIXED,3,False,,0
+trigger,hours since shot,ROLL,3,False,,1
+trigger,hours since shot,CP,3,True,3.0,0
+trigger,hours since shot,FIXED,3,False,,0
+trigger,hours since shot,ROLL,3,False,,1
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,False,,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,False,,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,True,2.0,0
+trigger,drain,FIXED,1,True,0.0,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,False,,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,True,2.0,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,True,1.0,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,False,,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,False,,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,False,,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,False,,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,1,False,,0
+trigger,drain,FIXED,1,False,,0
+trigger,drain,ROLL,1,False,,0
+trigger,drain,CP,2,True,2.0,0
+trigger,drain,FIXED,2,True,0.0,0
+trigger,drain,ROLL,2,True,0.0,0
+trigger,drain,CP,2,True,1.0,0
+trigger,drain,FIXED,2,True,0.0,0
+trigger,drain,ROLL,2,True,0.0,0
+trigger,drain,CP,2,True,2.0,0
+trigger,drain,FIXED,2,True,0.0,0
+trigger,drain,ROLL,2,True,0.0,0
+trigger,drain,CP,2,False,,0
+trigger,drain,FIXED,2,True,1.0,0
+trigger,drain,ROLL,2,False,,0
+trigger,drain,CP,2,False,,0
+trigger,drain,FIXED,2,True,0.0,0
+trigger,drain,ROLL,2,False,,0
+trigger,drain,CP,2,False,,0
+trigger,drain,FIXED,2,True,1.0,0
+trigger,drain,ROLL,2,True,1.0,0
+trigger,drain,CP,2,False,,0
+trigger,drain,FIXED,2,True,0.0,0
+trigger,drain,ROLL,2,False,,0
+trigger,drain,CP,2,False,,0
+trigger,drain,FIXED,2,True,0.0,0
+trigger,drain,ROLL,2,False,,0
+trigger,drain,CP,2,True,4.0,0
+trigger,drain,FIXED,2,True,0.0,0
+trigger,drain,ROLL,2,True,0.0,0
+trigger,drain,CP,2,False,,0
+trigger,drain,FIXED,2,True,1.0,0
+trigger,drain,ROLL,2,False,,0
+trigger,drain,CP,2,True,4.0,0
+trigger,drain,FIXED,2,True,2.0,0
+trigger,drain,ROLL,2,False,,0
+trigger,drain,CP,3,True,2.0,0
+trigger,drain,FIXED,3,True,0.0,0
+trigger,drain,ROLL,3,True,0.0,0
+trigger,drain,CP,3,True,4.0,0
+trigger,drain,FIXED,3,True,2.0,0
+trigger,drain,ROLL,3,False,,0
+trigger,drain,CP,3,True,3.0,0
+trigger,drain,FIXED,3,True,1.0,0
+trigger,drain,ROLL,3,False,,0
+trigger,drain,CP,3,False,,0
+trigger,drain,FIXED,3,True,0.0,0
+trigger,drain,ROLL,3,False,,0
+trigger,drain,CP,3,True,2.0,0
+trigger,drain,FIXED,3,True,0.0,0
+trigger,drain,ROLL,3,True,0.0,0
+trigger,drain,CP,3,True,3.0,0
+trigger,drain,FIXED,3,True,0.0,0
+trigger,drain,ROLL,3,True,0.0,0
+trigger,drain,CP,3,True,2.0,0
+trigger,drain,FIXED,3,True,0.0,0
+trigger,drain,ROLL,3,True,0.0,0
+trigger,drain,CP,3,True,2.0,0
+trigger,drain,FIXED,3,True,1.0,0
+trigger,drain,ROLL,3,True,1.0,0
+trigger,drain,CP,3,True,2.0,0
+trigger,drain,FIXED,3,True,0.0,0
+trigger,drain,ROLL,3,True,0.0,0
+trigger,drain,CP,3,True,2.0,0
+trigger,drain,FIXED,3,True,0.0,0
+trigger,drain,ROLL,3,True,0.0,0
+trigger,drain,CP,3,True,2.0,0
+trigger,drain,FIXED,3,True,0.0,0
+trigger,drain,ROLL,3,True,0.0,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,1,False,,0
+trigger,irrigation,FIXED,1,False,,0
+trigger,irrigation,ROLL,1,False,,0
+trigger,irrigation,CP,2,True,2.0,0
+trigger,irrigation,FIXED,2,True,0.0,0
+trigger,irrigation,ROLL,2,True,0.0,0
+trigger,irrigation,CP,2,False,,0
+trigger,irrigation,FIXED,2,True,4.0,0
+trigger,irrigation,ROLL,2,False,,0
+trigger,irrigation,CP,2,True,2.0,0
+trigger,irrigation,FIXED,2,True,0.0,0
+trigger,irrigation,ROLL,2,True,0.0,0
+trigger,irrigation,CP,2,False,,0
+trigger,irrigation,FIXED,2,True,2.0,0
+trigger,irrigation,ROLL,2,False,,0
+trigger,irrigation,CP,2,False,,0
+trigger,irrigation,FIXED,2,True,0.0,0
+trigger,irrigation,ROLL,2,False,,0
+trigger,irrigation,CP,2,True,4.0,0
+trigger,irrigation,FIXED,2,True,0.0,0
+trigger,irrigation,ROLL,2,True,0.0,0
+trigger,irrigation,CP,2,False,,0
+trigger,irrigation,FIXED,2,True,2.0,0
+trigger,irrigation,ROLL,2,True,2.0,0
+trigger,irrigation,CP,2,False,,0
+trigger,irrigation,FIXED,2,True,0.0,0
+trigger,irrigation,ROLL,2,False,,0
+trigger,irrigation,CP,2,False,,0
+trigger,irrigation,FIXED,2,True,2.0,0
+trigger,irrigation,ROLL,2,False,,0
+trigger,irrigation,CP,2,False,,0
+trigger,irrigation,FIXED,2,True,1.0,0
+trigger,irrigation,ROLL,2,False,,0
+trigger,irrigation,CP,2,False,,0
+trigger,irrigation,FIXED,2,True,0.0,0
+trigger,irrigation,ROLL,2,False,,0
+trigger,irrigation,CP,3,False,,0
+trigger,irrigation,FIXED,3,False,,0
+trigger,irrigation,ROLL,3,False,,0
+trigger,irrigation,CP,3,True,3.0,0
+trigger,irrigation,FIXED,3,True,0.0,0
+trigger,irrigation,ROLL,3,True,0.0,0
+trigger,irrigation,CP,3,True,3.0,0
+trigger,irrigation,FIXED,3,True,3.0,0
+trigger,irrigation,ROLL,3,False,,0
+trigger,irrigation,CP,3,False,,0
+trigger,irrigation,FIXED,3,True,0.0,0
+trigger,irrigation,ROLL,3,False,,0
+trigger,irrigation,CP,3,True,3.0,0
+trigger,irrigation,FIXED,3,True,1.0,0
+trigger,irrigation,ROLL,3,True,1.0,0
+trigger,irrigation,CP,3,True,2.0,0
+trigger,irrigation,FIXED,3,True,0.0,0
+trigger,irrigation,ROLL,3,True,0.0,0
+trigger,irrigation,CP,3,True,2.0,0
+trigger,irrigation,FIXED,3,True,0.0,0
+trigger,irrigation,ROLL,3,True,0.0,0
+trigger,irrigation,CP,3,True,3.0,0
+trigger,irrigation,FIXED,3,True,0.0,0
+trigger,irrigation,ROLL,3,True,0.0,0
+trigger,irrigation,CP,3,True,3.0,0
+trigger,irrigation,FIXED,3,True,2.0,0
+trigger,irrigation,ROLL,3,True,2.0,0
+trigger,irrigation,CP,3,True,2.0,0
+trigger,irrigation,FIXED,3,True,0.0,0
+trigger,irrigation,ROLL,3,True,0.0,0
+trigger,irrigation,CP,3,True,2.0,0
+trigger,irrigation,FIXED,3,True,0.0,0
+trigger,irrigation,ROLL,3,True,0.0,0
+trigger,advice rate,CP,1,False,,0
+trigger,advice rate,FIXED,1,False,,0
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,1,False,,0
+trigger,advice rate,FIXED,1,True,4.0,0
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,1,True,3.0,0
+trigger,advice rate,FIXED,1,True,1.0,0
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,1,False,,0
+trigger,advice rate,FIXED,1,True,2.0,0
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,1,True,1.0,0
+trigger,advice rate,FIXED,1,False,,1
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,1,True,0.0,0
+trigger,advice rate,FIXED,1,True,0.0,1
+trigger,advice rate,ROLL,1,True,0.0,0
+trigger,advice rate,CP,1,False,,1
+trigger,advice rate,FIXED,1,True,2.0,2
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,1,False,,0
+trigger,advice rate,FIXED,1,True,1.0,2
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,1,False,,1
+trigger,advice rate,FIXED,1,True,2.0,3
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,1,False,,1
+trigger,advice rate,FIXED,1,True,2.0,3
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,1,False,,1
+trigger,advice rate,FIXED,1,True,0.0,3
+trigger,advice rate,ROLL,1,False,,0
+trigger,advice rate,CP,2,True,2.0,0
+trigger,advice rate,FIXED,2,True,0.0,0
+trigger,advice rate,ROLL,2,True,0.0,0
+trigger,advice rate,CP,2,True,2.0,0
+trigger,advice rate,FIXED,2,True,0.0,0
+trigger,advice rate,ROLL,2,False,,0
+trigger,advice rate,CP,2,True,2.0,0
+trigger,advice rate,FIXED,2,True,0.0,0
+trigger,advice rate,ROLL,2,True,1.0,0
+trigger,advice rate,CP,2,True,2.0,0
+trigger,advice rate,FIXED,2,True,0.0,0
+trigger,advice rate,ROLL,2,True,0.0,0
+trigger,advice rate,CP,2,True,1.0,0
+trigger,advice rate,FIXED,2,False,,1
+trigger,advice rate,ROLL,2,True,0.0,0
+trigger,advice rate,CP,2,False,,0
+trigger,advice rate,FIXED,2,True,4.0,1
+trigger,advice rate,ROLL,2,False,,0
+trigger,advice rate,CP,2,False,,0
+trigger,advice rate,FIXED,2,False,,2
+trigger,advice rate,ROLL,2,False,,0
+trigger,advice rate,CP,2,False,,0
+trigger,advice rate,FIXED,2,True,0.0,2
+trigger,advice rate,ROLL,2,False,,0
+trigger,advice rate,CP,2,False,,1
+trigger,advice rate,FIXED,2,False,,3
+trigger,advice rate,ROLL,2,True,0.0,0
+trigger,advice rate,CP,2,False,,1
+trigger,advice rate,FIXED,2,False,,3
+trigger,advice rate,ROLL,2,True,0.0,0
+trigger,advice rate,CP,2,False,,1
+trigger,advice rate,FIXED,2,True,0.0,3
+trigger,advice rate,ROLL,2,False,,0
+trigger,advice rate,CP,3,True,2.0,0
+trigger,advice rate,FIXED,3,True,0.0,0
+trigger,advice rate,ROLL,3,False,,0
+trigger,advice rate,CP,3,True,2.0,0
+trigger,advice rate,FIXED,3,True,0.0,0
+trigger,advice rate,ROLL,3,True,0.0,0
+trigger,advice rate,CP,3,True,2.0,0
+trigger,advice rate,FIXED,3,True,0.0,0
+trigger,advice rate,ROLL,3,True,0.0,0
+trigger,advice rate,CP,3,False,,0
+trigger,advice rate,FIXED,3,True,3.0,0
+trigger,advice rate,ROLL,3,False,,0
+trigger,advice rate,CP,3,False,,0
+trigger,advice rate,FIXED,3,True,2.0,1
+trigger,advice rate,ROLL,3,False,,0
+trigger,advice rate,CP,3,True,1.0,0
+trigger,advice rate,FIXED,3,True,0.0,1
+trigger,advice rate,ROLL,3,True,0.0,0
+trigger,advice rate,CP,3,False,,0
+trigger,advice rate,FIXED,3,True,3.0,2
+trigger,advice rate,ROLL,3,True,0.0,0
+trigger,advice rate,CP,3,False,,0
+trigger,advice rate,FIXED,3,True,2.0,2
+trigger,advice rate,ROLL,3,False,,0
+trigger,advice rate,CP,3,True,3.0,1
+trigger,advice rate,FIXED,3,True,1.0,3
+trigger,advice rate,ROLL,3,True,1.0,0
+trigger,advice rate,CP,3,True,3.0,1
+trigger,advice rate,FIXED,3,False,,3
+trigger,advice rate,ROLL,3,True,0.0,0
+trigger,advice rate,CP,3,True,3.0,1
+trigger,advice rate,FIXED,3,True,0.0,3
+trigger,advice rate,ROLL,3,False,,0
